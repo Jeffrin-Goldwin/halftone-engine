@@ -1,0 +1,77 @@
+{
+  "episode": "night-01-v3.1",
+  "base_episode": "night-01",
+  "status": "pending_gpu_generation",
+  "note": "Non-destructive separate retake assets for v3.1. Existing audio/generated/night-01/*.wav files are NEVER overwritten.",
+  "model_base": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+  "target_output_dir": "Trial/Platform Zero/audio/generated/night-01-v3.1",
+  "retakes": [
+    {
+      "id": "nar-020",
+      "sceneId": "NIGHT_01_V31_S25_JUNE_KNOCKS",
+      "priority": "p1_high",
+      "reason": "Narration contradiction: existing nar-020.wav says 'The doors slide open' while S25 shows closed reflective glass.",
+      "previous_asset": "Trial/Platform Zero/audio/generated/night-01/narrator/nar-020.wav",
+      "retake_asset": "Trial/Platform Zero/audio/generated/night-01-v3.1/narrator/nar-020_v31.wav",
+      "character": "narrator",
+      "emotion": "quiet_dread",
+      "delivery": "intimate_slow",
+      "text": "The doors don't open. Behind the dark glass, a little girl lifts her hand. Three times.",
+      "generated": true,
+      "duration_s": 6.4,
+      "spliced_atempo": 1.2
+    },
+    {
+      "id": "nar-003",
+      "sceneId": "NIGHT_01_V31_S04_KEY_HANDOFF",
+      "priority": "p2_medium",
+      "reason": "Optional continuity polish: introduces brass key explicitly before Mr. Rook warns Noah.",
+      "previous_asset": "Trial/Platform Zero/audio/generated/night-01/narrator/nar-003.wav",
+      "retake_asset": "Trial/Platform Zero/audio/generated/night-01-v3.1/narrator/nar-003_v31.wav",
+      "character": "narrator",
+      "emotion": "ominous",
+      "delivery": "quiet_measured",
+      "text": "Your supervisor hands you a heavy brass key, stamped with a zero, and gives you one warning.",
+      "generated": false
+    },
+    {
+      "id": "nar-002",
+      "sceneId": "NIGHT_01_V31_S02_NOAH_BADGE_ARRIVAL",
+      "priority": "p3_optional",
+      "reason": "Optional oral flow polish (second-person framing).",
+      "previous_asset": "Trial/Platform Zero/audio/generated/night-01/narrator/nar-002.wav",
+      "retake_asset": "Trial/Platform Zero/audio/generated/night-01-v3.1/narrator/nar-002_v31.wav",
+      "character": "narrator",
+      "emotion": "calm",
+      "delivery": "natural_second_person",
+      "text": "It's eleven forty-seven PM. Your first night on shift.",
+      "generated": false
+    },
+    {
+      "id": "nar-004a",
+      "sceneId": "NIGHT_01_V31_S05_ABANDONED_1998",
+      "priority": "p3_optional",
+      "reason": "Optional split of 10.48s nar-004 to pair cleanly with abandoned 1998 bench shot.",
+      "previous_asset": "Trial/Platform Zero/audio/generated/night-01/narrator/nar-004.wav",
+      "retake_asset": "Trial/Platform Zero/audio/generated/night-01-v3.1/narrator/nar-004a_v31.wav",
+      "character": "narrator",
+      "emotion": "somber",
+      "delivery": "slow_atmospheric",
+      "text": "Twenty-eight years ago, seven passengers vanished from this platform. No bodies. No trace.",
+      "generated": false
+    },
+    {
+      "id": "nar-004b",
+      "sceneId": "NIGHT_01_V31_S06_LIGHTS_BACK_ON",
+      "priority": "p3_optional",
+      "reason": "Optional split of 10.48s nar-004 to pair cleanly with sequential lights-on test run shot.",
+      "previous_asset": "Trial/Platform Zero/audio/generated/night-01/narrator/nar-004.wav",
+      "retake_asset": "Trial/Platform Zero/audio/generated/night-01-v3.1/narrator/nar-004b_v31.wav",
+      "character": "narrator",
+      "emotion": "calm",
+      "delivery": "measured",
+      "text": "Last month, the city quietly turned the lights back on for overnight test runs.",
+      "generated": false
+    }
+  ]
+}

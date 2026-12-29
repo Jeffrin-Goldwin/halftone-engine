@@ -1,0 +1,47 @@
+{
+  "episode": "night-01-v3-retakes",
+  "note": "Optional 5-line Qwen3-TTS retake pack matching NIGHT_1_STORYBOARD_AND_QC_V3.md. Reuses all 17 other approved WAVs untouched!",
+  "model_base": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+  "dialogue": [
+    {
+      "id": "nar-002",
+      "character": "narrator",
+      "emotion": "calm",
+      "delivery": "natural_second_person",
+      "text": "It's eleven forty-seven PM. Your first night on shift.",
+      "output": "narrator/nar-002_v3.wav"
+    },
+    {
+      "id": "nar-003",
+      "character": "narrator",
+      "emotion": "ominous",
+      "delivery": "quiet_measured",
+      "text": "Your supervisor hands you a heavy brass key, stamped with a zero, and gives you one warning.",
+      "output": "narrator/nar-003_v3.wav"
+    },
+    {
+      "id": "nar-004a",
+      "character": "narrator",
+      "emotion": "somber",
+      "delivery": "slow_atmospheric",
+      "text": "Twenty-eight years ago, seven passengers vanished from this platform. No bodies. No trace.",
+      "output": "narrator/nar-004a_v3.wav"
+    },
+    {
+      "id": "nar-004b",
+      "character": "narrator",
+      "emotion": "calm",
+      "delivery": "measured",
+      "text": "Last month, the city quietly turned the lights back on for overnight test runs.",
+      "output": "narrator/nar-004b_v3.wav"
+    },
+    {
+      "id": "nar-020",
+      "character": "narrator",
+      "emotion": "quiet_dread",
+      "delivery": "intimate_slow",
+      "text": "The doors don't open. Behind the dark glass, a little girl lifts her hand. Three times.",
+      "output": "narrator/nar-020_v3.wav"
+    }
+  ]
+}

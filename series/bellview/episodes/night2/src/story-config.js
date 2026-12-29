@@ -1,0 +1,37 @@
+// Auto-locked from Scripts/episodes/bellview-night-02/script.lock.json (SHA-256: c4f6834784cb)
+// Exact durations measured from Qwen3-TTS WAVs (narrator @ 1.28x, Maren pitched -2.5st cold-glass FX)
+window.BELLVIEW_N2 = {
+  duration: 70.0,
+  fps: 24,
+  lockSha256: 'c4f6834784cb',
+  shots: [
+    { id: 1,  beatId: 'n2_b01', kind: 'branch_b_press_call',       start: 0.00,  end: 4.72,  clock: '2:17 AM',  loc: 'BELLVIEW HOTEL · ELEVATOR', b1: 'RULE 2: BROKEN', b2: 'CAR: MOVING',    danger: true,  forbiddenVisibleIds: ['rule_5_text', 'dial_blank_plate_lit'] },
+    { id: 2,  beatId: 'n2_b02', kind: 'empty_car_pin',             start: 4.72,  end: 11.51, clock: '2:18 AM',  loc: 'BELLVIEW HOTEL · ELEVATOR', b1: 'RULE 2: BROKEN', b2: 'CAR: EMPTY',     danger: true,  forbiddenVisibleIds: ['rule_5_text', 'dial_blank_plate_lit'] },
+    { id: 3,  beatId: 'n2_b03', kind: 'daylight_lobby',            start: 11.51, end: 17.68, clock: '12:00 PM', loc: 'BELLVIEW HOTEL · LOBBY',    b1: 'RULE 2: BROKEN', b2: 'KEYS: 12 / 12',  danger: false, forbiddenVisibleIds: ['rule_5_text', 'dial_blank_plate_lit'] },
+    { id: 4,  beatId: 'n2_b04', kind: 'folio_1989',                start: 17.68, end: 25.33, clock: '12:04 PM', loc: 'BELLVIEW HOTEL · DESK',     b1: 'RULE 2: BROKEN', b2: '1989 BLUEPRINT', danger: false, forbiddenVisibleIds: ['rule_5_text', 'dial_blank_plate_lit'] },
+    { id: 5,  beatId: 'n2_b05', kind: 'maren_note_1989',           start: 25.33, end: 33.80, clock: '12:06 PM', loc: 'BELLVIEW HOTEL · DESK',     b1: 'RULE 2: BROKEN', b2: "MAREN'S NOTE",   danger: false, forbiddenVisibleIds: ['rule_5_text', 'dial_blank_plate_lit'] },
+    { id: 6,  beatId: 'n2_b06', kind: 'ritual_lock_door',          start: 33.80, end: 35.81, clock: '12:00 AM', loc: 'BELLVIEW HOTEL · ENTRANCE', b1: 'RULE 2: BROKEN', b2: 'DOOR: LOCKED',   danger: false, forbiddenVisibleIds: ['rule_5_text', 'dial_blank_plate_lit'] },
+    { id: 7,  beatId: 'n2_b07', kind: 'ritual_count_keys',         start: 35.81, end: 38.20, clock: '12:00 AM', loc: 'BELLVIEW HOTEL · KEY WALL', b1: 'RULE 2: BROKEN', b2: 'KEYS: 12 / 12',  danger: false, forbiddenVisibleIds: ['rule_5_text', 'dial_blank_plate_lit'] },
+    { id: 8,  beatId: 'n2_b08', kind: 'ritual_lamp',               start: 38.20, end: 39.46, clock: '12:01 AM', loc: 'BELLVIEW HOTEL · DESK',     b1: 'RULE 2: BROKEN', b2: 'KEYS: 12 / 12',  danger: false, forbiddenVisibleIds: ['rule_5_text', 'dial_blank_plate_lit'] },
+    { id: 9,  beatId: 'n2_b09', kind: 'ritual_ledger_n2',          start: 39.46, end: 44.17, clock: '12:01 AM', loc: 'BELLVIEW HOTEL · DESK',     b1: 'RULE 2: BROKEN', b2: 'NIGHT 2 LOGGED', danger: false, forbiddenVisibleIds: ['rule_5_text', 'dial_blank_plate_lit'] },
+    { id: 10, beatId: 'n2_b10', kind: 'anomaly_facedown_photo',    start: 44.17, end: 49.18, clock: '2:31 AM',  loc: 'BELLVIEW HOTEL · DESK',     b1: 'RULE 2: BROKEN', b2: 'PIN: MISSING',   danger: true,  forbiddenVisibleIds: ['rule_5_text', 'dial_blank_plate_lit'] },
+    { id: 11, beatId: 'n2_b11', kind: 'dead_air_door_shadow',      start: 49.18, end: 52.98, clock: '2:31 AM',  loc: 'BELLVIEW HOTEL · ENTRANCE', b1: 'RULE 2: BROKEN', b2: 'DOOR: LOCKED',   danger: true,  forbiddenVisibleIds: ['rule_5_text', 'dial_blank_plate_lit'] },
+    { id: 12, beatId: 'n2_b12', kind: 'door_maren_voice',          start: 52.98, end: 58.64, clock: '2:31 AM',  loc: 'BELLVIEW HOTEL · ENTRANCE', b1: 'RULE 2: BROKEN', b2: 'OUTSIDE: MAREN?', danger: true, forbiddenVisibleIds: ['rule_5_text', 'dial_blank_plate_lit'] },
+    { id: 13, beatId: 'n2_b13', kind: 'narrated_dilemma_lobby_n2', start: 58.64, end: 65.00, clock: '2:31 AM',  loc: 'BELLVIEW HOTEL · LOBBY',    b1: 'RULE 2: BROKEN', b2: 'RULE 1 AT RISK', danger: true,  forbiddenVisibleIds: ['rule_5_text', 'dial_blank_plate_lit'] },
+    { id: 14, beatId: 'n2_b14', kind: 'choice_modal',              start: 65.00, end: 70.00, clock: '2:31 AM',  loc: 'BELLVIEW HOTEL · ENTRANCE', b1: '',               b2: '',               danger: true,  forbiddenVisibleIds: ['rule_5_text', 'dial_blank_plate_lit'] },
+  ],
+  captions: [
+    { s: 0.25,  e: 4.40,  sp: null,           html: `YOU CHOSE TO CALL IT. <span class='red'>RULE 2: BROKEN.</span>` },
+    { s: 4.72,  e: 11.10, sp: null,           html: `EMPTY CAR. JUST <span class='amber'>MAREN’S PIN.</span>` },
+    { s: 11.51, e: 17.35, sp: null,           html: `<span class='amber'>12:00 PM.</span> 407 IS BACK ON THE WALL.` },
+    { s: 17.68, e: 25.00, sp: null,           html: `1989 BLUEPRINT: <span class='amber'>FLOOR 13 CIRCLED.</span>` },
+    { s: 25.33, e: 33.40, sp: null,           html: `“BREAK A RULE, AND IT <span class='red'>LEARNS YOUR DOOR.</span>”` },
+    { s: 33.80, e: 35.60, sp: null,           html: `MIDNIGHT. <span class='amber'>LOCK THE DOOR.</span>` },
+    { s: 35.81, e: 37.95, sp: null,           html: `<span class='amber'>TWELVE</span> BRASS KEYS.` },
+    { s: 38.20, e: 39.25, sp: null,           html: `PULL THE <span class='amber'>LAMP.</span>` },
+    { s: 39.46, e: 43.75, sp: null,           html: `NIGHT TWO. <span class='amber'>QUIET.</span>` },
+    { s: 44.17, e: 48.65, sp: null,           html: `<span class='red'>2:31 AM.</span> PHOTO FACE DOWN. <span class='red'>PIN GONE.</span>` },
+    { s: 52.98, e: 58.30, sp: 'OUTSIDE GLASS', html: `“PLEASE, OPEN UP. IT’S <span class='red'>MAREN.</span> I’M FREEZING OUT HERE.”` },
+    { s: 58.64, e: 64.65, sp: null,           html: `<span class='red'>MAREN’S WARNING</span> vs <span class='amber'>MAREN’S VOICE.</span> UNLOCK IT?` },
+  ],
+};

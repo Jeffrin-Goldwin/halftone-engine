@@ -1,0 +1,400 @@
+{
+  "providerId": "recorded-visual-qc-review-v1",
+  "reviewedSource": "Direct visual inspection of Trial/Platform Zero/night1-animatic/qc_full/qc_grid_1.jpg and qc_grid_2.jpg (22 rendered Night 1 frames)",
+  "reviewedAt": "2026-12-27T19:14:00+05:30",
+  "scenes": {
+    "NIGHT_01_S01_STATION_OPEN": {
+      "sceneId": "NIGHT_01_S01_STATION_OPEN",
+      "framePaths": [],
+      "providerId": "recorded-visual-qc-review-v1",
+      "modelConfidence": 0.91,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 88, "notes": "Establishes Meridian Station closed in 1998; second sentence teases train arrival later." },
+        "storyboardVsVisual": { "aligned": true, "score": 94, "notes": "Noah holds flashlight in back view; board displays CLOSED 1998 / TEST RUNS: 6/6 PASSED." },
+        "narrationVsVisual": { "aligned": true, "score": 90, "notes": "Atmosphere matches opening hook clearly." }
+      },
+      "defects": [],
+      "observedCharacters": ["noah"],
+      "observedActions": ["establish", "sweep_flashlight"],
+      "observedProps": ["flashlight", "departure-board", "fluorescent-lights"],
+      "observedEnvironment": "meridian-station",
+      "observedEmotion": "calm",
+      "cached": false
+    },
+    "NIGHT_01_S02_ROOK_INTRO": {
+      "sceneId": "NIGHT_01_S02_ROOK_INTRO",
+      "framePaths": [],
+      "providerId": "recorded-visual-qc-review-v1",
+      "modelConfidence": 0.93,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 90, "notes": "Two-shot planned with Rook warning Noah and badge card." },
+        "storyboardVsVisual": { "aligned": false, "score": 58, "notes": "In qc_01.jpg and qc_02.jpg, Noah is cropped off-frame to the left; only Mr. Rook and floating badge card are visible." },
+        "narrationVsVisual": { "aligned": false, "score": 68, "notes": "Viewer sees Rook and badge text but misses the physical two-shot interaction." }
+      },
+      "defects": [
+        {
+          "id": "VIS_S02_001",
+          "type": "missing_character",
+          "severity": "major",
+          "comparison": "storyboard_vs_visual",
+          "evidence": "qc_01.jpg and qc_02.jpg frame Mr. Rook centered with Noah pushed outside the left camera crop.",
+          "why": "The storyboard specifies a tight 2-shot of Rook and Noah, and Rook is addressing Noah directly.",
+          "whatToChange": "Pull camera back or shift Noah rig position right (e.g. x=-0.85 instead of -1.35) so Noah's shoulder silhouette shares the 9:16 frame with Mr. Rook.",
+          "resolved": false
+        }
+      ],
+      "observedCharacters": ["mr-rook"],
+      "observedActions": ["warn", "speak"],
+      "observedProps": ["badge"],
+      "observedEnvironment": "meridian-station",
+      "observedEmotion": "calm",
+      "cached": false
+    },
+    "NIGHT_01_S03_KEY_HANDOFF": {
+      "sceneId": "NIGHT_01_S03_KEY_HANDOFF",
+      "framePaths": [],
+      "providerId": "recorded-visual-qc-review-v1",
+      "modelConfidence": 0.95,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 98, "notes": "Macro stamped-0 key matches narration directly." },
+        "storyboardVsVisual": { "aligned": true, "score": 97, "notes": "qc_03.jpg cleanly displays the brass key stamped 0 with CLINK! callout and two hands." },
+        "narrationVsVisual": { "aligned": true, "score": 98, "notes": "Reads instantly even on mute." }
+      },
+      "defects": [],
+      "observedCharacters": ["noah", "mr-rook"],
+      "observedActions": ["hand_off", "receive"],
+      "observedProps": ["brass-key"],
+      "observedEnvironment": "meridian-station",
+      "observedEmotion": "ominous",
+      "cached": false
+    },
+    "NIGHT_01_S04_LORE_TUNNEL": {
+      "sceneId": "NIGHT_01_S04_LORE_TUNNEL",
+      "framePaths": [],
+      "providerId": "recorded-visual-qc-review-v1",
+      "modelConfidence": 0.90,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 94, "notes": "Tunnel pan + split-screen eyes cover 1998 vanishing and tension." },
+        "storyboardVsVisual": { "aligned": true, "score": 92, "notes": "qc_04.jpg shows dark tunnel and 1998 incident sign (slightly cropped on right edge); qc_05.jpg shows crisp Rook/Noah eye split panel." },
+        "narrationVsVisual": { "aligned": true, "score": 91, "notes": "Strong mood; minor edge crop on 1998 sign." }
+      },
+      "defects": [
+        {
+          "id": "VIS_S04_001",
+          "type": "missing_prop",
+          "severity": "minor",
+          "comparison": "storyboard_vs_visual",
+          "evidence": "In qc_04.jpg, the red board text '1998 INCIDENT / 7 MISSING PASSENGERS' clips off the right frame border.",
+          "why": "Clipped signage reduces mute readability of the 1998 backstory clue.",
+          "whatToChange": "Pan camera target slightly right or keep board centered at x=0.4 during Shot 04's tunnel glide.",
+          "resolved": false
+        }
+      ],
+      "observedCharacters": ["noah", "mr-rook"],
+      "observedActions": ["pan_tunnel", "react"],
+      "observedProps": ["departure-board"],
+      "observedEnvironment": "meridian-station",
+      "observedEmotion": "somber",
+      "cached": false
+    },
+    "NIGHT_01_S05_CONTROL_REVEAL": {
+      "sceneId": "NIGHT_01_S05_CONTROL_REVEAL",
+      "framePaths": [],
+      "providerId": "recorded-visual-qc-review-v1",
+      "modelConfidence": 0.92,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 95, "notes": "Narration introduces monitors and yellowed rule sheet." },
+        "storyboardVsVisual": { "aligned": false, "score": 66, "notes": "qc_06.jpg frames the green CRT tightly; the pinned yellowed rule sheet mentioned in narration is barely visible on the right edge." },
+        "narrationVsVisual": { "aligned": false, "score": 70, "notes": "Caption banner says 'SEVEN RULES' while the physical sheet isn't clearly pointed out in the room." }
+      },
+      "defects": [
+        {
+          "id": "VIS_S05_001",
+          "type": "missing_prop",
+          "severity": "major",
+          "comparison": "narration_vs_visual",
+          "evidence": "qc_06.jpg shows CRT monitors and desk lamp clearly, while the pinned yellowed sheet on the wall is outside/barely touching the frame edge.",
+          "why": "Narration specifically states 'Beside the monitors, you find a yellowed sheet. Seven rules.'",
+          "whatToChange": "Adjust control_reveal camera framing right/wider (or lower pinnedSheet X coordinate from 2.15 toward 1.15) so the yellowed paper is unmistakably visible beside the monitors.",
+          "resolved": false
+        }
+      ],
+      "observedCharacters": [],
+      "observedActions": ["reveal"],
+      "observedProps": ["monitors", "desk-lamp"],
+      "observedEnvironment": "control-room",
+      "observedEmotion": "calm",
+      "cached": false
+    },
+    "NIGHT_01_S06_RULES_1_TO_6": {
+      "sceneId": "NIGHT_01_S06_RULES_1_TO_6",
+      "framePaths": [],
+      "providerId": "recorded-visual-qc-review-v1",
+      "modelConfidence": 0.96,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 97, "notes": "Rules 1-6 sequence matches narration verbatim." },
+        "storyboardVsVisual": { "aligned": true, "score": 96, "notes": "qc_07.jpg renders readable lined newsprint card with highlighted Rule 6 and 00:00 mini-panel." },
+        "narrationVsVisual": { "aligned": true, "score": 97, "notes": "Excellent mute legibility on 9:16." }
+      },
+      "defects": [],
+      "observedCharacters": [],
+      "observedActions": ["display_rules", "read"],
+      "observedProps": ["rule-sheet", "monitors"],
+      "observedEnvironment": "control-room",
+      "observedEmotion": "serious",
+      "cached": false
+    },
+    "NIGHT_01_S07_RULE_7_SCRATCH": {
+      "sceneId": "NIGHT_01_S07_RULE_7_SCRATCH",
+      "framePaths": [],
+      "providerId": "recorded-visual-qc-review-v1",
+      "modelConfidence": 0.89,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 94, "notes": "Matches scratched-out Rule 7 and faint red ink reveal." },
+        "storyboardVsVisual": { "aligned": false, "score": 76, "notes": "In qc_08.jpg, the heavy black zig-zag scribble reads well, but the faint red-brown ink underneath is too dim to notice at phone size." },
+        "narrationVsVisual": { "aligned": false, "score": 78, "notes": "Narration calls out 'Just faint red ink underneath' — needs slightly higher contrast." }
+      },
+      "defects": [
+        {
+          "id": "VIS_S07_001",
+          "type": "missing_prop",
+          "severity": "minor",
+          "comparison": "narration_vs_visual",
+          "evidence": "qc_08.jpg shows thick black scribble covering Rule 7 with minimal visible red-ink contrast.",
+          "why": "Chekhov's Rule 7 clue depends on viewers noticing the red-brown ink glint underneath.",
+          "whatToChange": "Increase red-glint contrast or add a brief rim-light/magnifying highlight pass across Rule 7 after the scratch lands.",
+          "resolved": false
+        }
+      ],
+      "observedCharacters": [],
+      "observedActions": ["scratch_out"],
+      "observedProps": ["rule-sheet"],
+      "observedEnvironment": "control-room",
+      "observedEmotion": "uneasy",
+      "cached": false
+    },
+    "NIGHT_01_S08_RITUAL_BOARD": {
+      "sceneId": "NIGHT_01_S08_RITUAL_BOARD",
+      "framePaths": [],
+      "providerId": "recorded-visual-qc-review-v1",
+      "modelConfidence": 0.94,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 92, "notes": "6/6 test runs passed matches narration; minor 11:59 PM vs 'Midnight' wording." },
+        "storyboardVsVisual": { "aligned": true, "score": 95, "notes": "qc_09.jpg shows TEST RUNS: 6 / 6 / ALL PASSED · 11:59 PM cleanly centered." },
+        "narrationVsVisual": { "aligned": true, "score": 92, "notes": "Strong legibility and framing." }
+      },
+      "defects": [],
+      "observedCharacters": [],
+      "observedActions": ["pass_tests", "display_status"],
+      "observedProps": ["departure-board"],
+      "observedEnvironment": "meridian-station",
+      "observedEmotion": "calm",
+      "cached": false
+    },
+    "NIGHT_01_S09_RITUAL_GATE": {
+      "sceneId": "NIGHT_01_S09_RITUAL_GATE",
+      "framePaths": [],
+      "providerId": "recorded-visual-qc-review-v1",
+      "modelConfidence": 0.96,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 98, "notes": "Matches 'Lock Gate Four.'" },
+        "storyboardVsVisual": { "aligned": true, "score": 96, "notes": "qc_10.jpg shows iron bars, brass padlock, and CLANK! callout cleanly centered." },
+        "narrationVsVisual": { "aligned": true, "score": 97, "notes": "Instant comprehension on mute." }
+      },
+      "defects": [],
+      "observedCharacters": [],
+      "observedActions": ["lock_gate"],
+      "observedProps": ["gate-4", "padlock"],
+      "observedEnvironment": "gate-4",
+      "observedEmotion": "calm",
+      "cached": false
+    },
+    "NIGHT_01_S10_RITUAL_CRT": {
+      "sceneId": "NIGHT_01_S10_RITUAL_CRT",
+      "framePaths": [],
+      "providerId": "recorded-visual-qc-review-v1",
+      "modelConfidence": 0.96,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 98, "notes": "Matches 'Check the empty feeds.'" },
+        "storyboardVsVisual": { "aligned": true, "score": 96, "notes": "qc_11.jpg clearly shows PLAT 1-4 EMPTY green CRT quad grid." },
+        "narrationVsVisual": { "aligned": true, "score": 97, "notes": "Crisp ritual beat." }
+      },
+      "defects": [],
+      "observedCharacters": [],
+      "observedActions": ["check_monitors"],
+      "observedProps": ["monitors"],
+      "observedEnvironment": "control-room",
+      "observedEmotion": "calm",
+      "cached": false
+    },
+    "NIGHT_01_S11_RITUAL_LOGBOOK": {
+      "sceneId": "NIGHT_01_S11_RITUAL_LOGBOOK",
+      "framePaths": [],
+      "providerId": "recorded-visual-qc-review-v1",
+      "modelConfidence": 0.95,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 96, "notes": "Matches logbook writing beat." },
+        "storyboardVsVisual": { "aligned": true, "score": 94, "notes": "qc_12.jpg shows 'Night 1. Q' mid-typewriter animation cleanly over dimmed CRT." },
+        "narrationVsVisual": { "aligned": true, "score": 94, "notes": "Reads well; animation timing holds cleanly." }
+      },
+      "defects": [],
+      "observedCharacters": [],
+      "observedActions": ["write_log"],
+      "observedProps": ["logbook", "monitors"],
+      "observedEnvironment": "control-room",
+      "observedEmotion": "calm",
+      "cached": false
+    },
+    "NIGHT_01_S12_PLATFORM_ZERO": {
+      "sceneId": "NIGHT_01_S12_PLATFORM_ZERO",
+      "framePaths": [],
+      "providerId": "recorded-visual-qc-review-v1",
+      "modelConfidence": 0.94,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 95, "notes": "Key Platform Zero reveal at 12:16 AM." },
+        "storyboardVsVisual": { "aligned": false, "score": 56, "notes": "qc_13.jpg puts the huge clock insert card directly over the PLATFORM ZERO / 00:00 board so only '...RO / ED' peeks out, and the train silhouette already shows in the tunnel behind it." },
+        "narrationVsVisual": { "aligned": false, "score": 60, "notes": "Viewer sees 12:16 AM clock clearly but cannot read the actual PLATFORM ZERO board reveal." }
+      },
+      "defects": [
+        {
+          "id": "VIS_S12_001",
+          "type": "missing_prop",
+          "severity": "major",
+          "comparison": "storyboard_vs_visual",
+          "evidence": "In qc_13.jpg, #clock-panel occludes the center of the departure board, leaving only '...RO / ED' visible.",
+          "why": "PLATFORM ZERO / 00:00 is the primary visual twist of this shot and must be unobstructed.",
+          "whatToChange": "Split Shot 12 into unobstructed board reveal + corner/lower clock insert (or scale/reposition #clock-panel below the board).",
+          "resolved": false
+        },
+        {
+          "id": "VIS_S12_002",
+          "type": "contradictory_visual",
+          "severity": "major",
+          "comparison": "narration_vs_visual",
+          "evidence": "qc_13.jpg shows the subway train nose faintly inside the tunnel during Shot 12, two shots before Shot 14 announces its arrival.",
+          "why": "Revealing the train early weakens the suspense of 'The seventh train glides out of the dark' in Shot 14.",
+          "whatToChange": "Set trainZ further back behind the tunnel black plane (or hide train mesh) during platform_zero.",
+          "resolved": false
+        }
+      ],
+      "observedCharacters": [],
+      "observedActions": ["display_anomaly"],
+      "observedProps": ["clock", "train"],
+      "observedEnvironment": "meridian-station",
+      "observedEmotion": "tense",
+      "cached": false
+    },
+    "NIGHT_01_S13_OVERRIDE_FAIL": {
+      "sceneId": "NIGHT_01_S13_OVERRIDE_FAIL",
+      "framePaths": [],
+      "providerId": "recorded-visual-qc-review-v1",
+      "modelConfidence": 0.93,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 92, "notes": "Storyboard says Noah lunges and slams the lever forward." },
+        "storyboardVsVisual": { "aligned": false, "score": 68, "notes": "qc_14.jpg shows the red-tipped lever moving with no character hand/arm grabbing it." },
+        "narrationVsVisual": { "aligned": false, "score": 72, "notes": "Banner clarifies OVERRIDE FAILED, but the physical act of 'You slam the pass lever forward' lacks an actor." }
+      },
+      "defects": [
+        {
+          "id": "VIS_S13_001",
+          "type": "incorrect_action",
+          "severity": "major",
+          "comparison": "narration_vs_visual",
+          "evidence": "qc_14.jpg shows the lever pivoting autonomously without Noah's hand/arm visible.",
+          "why": "Second-person narration emphasizes agency ('You slam the pass lever forward'); a disembodied lever feels passive.",
+          "whatToChange": "Add a comic foreground hand/forearm sleeve grabbing the red knob during the pull animation.",
+          "resolved": false
+        }
+      ],
+      "observedCharacters": [],
+      "observedActions": ["override_fail"],
+      "observedProps": ["pass-lever", "monitors"],
+      "observedEnvironment": "control-room",
+      "observedEmotion": "urgent",
+      "cached": false
+    },
+    "NIGHT_01_S14_TRAIN_ARRIVAL": {
+      "sceneId": "NIGHT_01_S14_TRAIN_ARRIVAL",
+      "framePaths": [],
+      "providerId": "recorded-visual-qc-review-v1",
+      "modelConfidence": 0.91,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 96, "notes": "Strong match to seventh train arrival, pitch-black windows, no driver." },
+        "storyboardVsVisual": { "aligned": true, "score": 90, "notes": "qc_15.jpg displays PLATFORM ZERO / 00:00, red signal lamp, RUMBLE..., and emerging dark steel train." },
+        "narrationVsVisual": { "aligned": true, "score": 91, "notes": "Dramatic tension reads clearly; train nose slightly tight to bottom caption." }
+      },
+      "defects": [],
+      "observedCharacters": [],
+      "observedActions": ["train_arrive"],
+      "observedProps": ["train", "signal-lamp", "departure-board"],
+      "observedEnvironment": "platform-zero",
+      "observedEmotion": "dread",
+      "cached": false
+    },
+    "NIGHT_01_S15_JUNE_KNOCKS": {
+      "sceneId": "NIGHT_01_S15_JUNE_KNOCKS",
+      "framePaths": [],
+      "providerId": "recorded-visual-qc-review-v1",
+      "modelConfidence": 0.92,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 95, "notes": "Matches June knocking three times with mustard cardigan, yellow star clip, paper star." },
+        "storyboardVsVisual": { "aligned": true, "score": 84, "notes": "qcb_00-qcb_02 show 3 escalating expressions and knock ripples clearly; yellow star clip sits on viewer left (= June's right side). However, the detached circular hand overlay slightly breaks window realism and sliding doors aren't depicted." },
+        "narrationVsVisual": { "aligned": true, "score": 86, "notes": "Emotional beat hits strongly even on mute." }
+      },
+      "defects": [
+        {
+          "id": "VIS_S15_001",
+          "type": "incorrect_action",
+          "severity": "minor",
+          "comparison": "narration_vs_visual",
+          "evidence": "qcb_00.jpg-qcb_02.jpg depict a floating hand inside a separate red circle rather than June's attached arm knocking on the carriage glass, and no opening door edge is shown.",
+          "why": "Keeping the hand anatomically anchored and framing subtle carriage door seams strengthens visual grounding.",
+          "whatToChange": "Attach June's raised forearm behind the glass reflection and add a brief opening-door edge transition at shot start.",
+          "resolved": false
+        }
+      ],
+      "observedCharacters": ["june"],
+      "observedActions": ["knock_glass"],
+      "observedProps": ["train-windows", "paper-star"],
+      "observedEnvironment": "train-interior",
+      "observedEmotion": "quiet_dread",
+      "cached": false
+    },
+    "NIGHT_01_S16_PA_WELCOME_BACK": {
+      "sceneId": "NIGHT_01_S16_PA_WELCOME_BACK",
+      "framePaths": [],
+      "providerId": "recorded-visual-qc-review-v1",
+      "modelConfidence": 0.96,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 98, "notes": "PA announcement + Noah stunned reaction matches final twist." },
+        "storyboardVsVisual": { "aligned": true, "score": 95, "notes": "qcb_03.jpg nails red radiating PA waves + shocked Noah inset reflecting emergency red." },
+        "narrationVsVisual": { "aligned": true, "score": 97, "notes": "Maximum cliffhanger impact." }
+      },
+      "defects": [],
+      "observedCharacters": ["noah", "station-pa"],
+      "observedActions": ["pa_announce", "react"],
+      "observedProps": ["pa-speaker"],
+      "observedEnvironment": "meridian-station",
+      "observedEmotion": "eerily_calm",
+      "cached": false
+    },
+    "NIGHT_01_S17_VOTE_MODAL": {
+      "sceneId": "NIGHT_01_S17_VOTE_MODAL",
+      "framePaths": [],
+      "providerId": "recorded-visual-qc-review-v1",
+      "modelConfidence": 0.97,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 98, "notes": "Intentional interactive ending modal with zero narration." },
+        "storyboardVsVisual": { "aligned": true, "score": 97, "notes": "qcb_04.jpg and qcb_05.jpg show crisp mobile-readable A/B choice modal and delayed follow pill." },
+        "narrationVsVisual": { "aligned": true, "score": 98, "notes": "Clean zero-overlap ending CTA." }
+      },
+      "defects": [],
+      "observedCharacters": [],
+      "observedActions": ["prompt_vote"],
+      "observedProps": ["monitors"],
+      "observedEnvironment": "control-room",
+      "observedEmotion": "tense",
+      "cached": false
+    }
+  }
+}

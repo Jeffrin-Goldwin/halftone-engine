@@ -1,0 +1,65 @@
+{
+  "episode": "night-01-v3.1",
+  "generatedAt": "2026-12-27T20:16:00+05:30",
+  "validationModes": {
+    "deterministic": "EXECUTED (schemas, narration event extraction, 5-mode evidence storyboard validation, continuity engine, weighted scoring)",
+    "recordedVisualReview": "EXECUTED (recorded-visual-qc-review-v3.1 derived from direct inspection of night1-animatic-v3.1/qc/v31_grid_1.jpg & v31_grid_2.jpg)",
+    "liveGeminiVision": "NOT_EXECUTED (GEMINI_API_KEY unset; run `npm run check:night1:v3.1:gemini` once key is configured)"
+  },
+  "preservationPolicy": "Existing audio/generated/night-01/*.wav files are preserved untouched; all retakes write to audio/generated/night-01-v3.1/.",
+  "sourceManifest": "Trial/Platform Zero/audio/manifests/night-01-v3.1-retakes.json",
+  "retakes": [
+    {
+      "id": "nar-020",
+      "sceneId": "NIGHT_01_V3_1_S25_JUNE_KNOCKS",
+      "priority": "p1_high",
+      "status": "generated_and_spliced",
+      "duration_s": 6.4,
+      "spliced_atempo": 1.2,
+      "previousAsset": "Trial/Platform Zero/audio/generated/night-01/narrator/nar-020.wav",
+      "retakeAsset": "Trial/Platform Zero/audio/generated/night-01-v3.1/narrator/nar-020_v31.wav",
+      "oldText": "The doors slide open. A little girl knocks on the glass. Three times.",
+      "newText": "The doors don't open. Behind the dark glass, a little girl lifts her hand. Three times."
+    },
+    {
+      "id": "nar-003",
+      "sceneId": "NIGHT_01_V3_1_S04_KEY_HANDOFF",
+      "priority": "p2_medium",
+      "status": "pending_gpu_generation_optional",
+      "previousAsset": "Trial/Platform Zero/audio/generated/night-01/narrator/nar-003.wav",
+      "retakeAsset": "Trial/Platform Zero/audio/generated/night-01-v3.1/narrator/nar-003_v31.wav",
+      "oldText": "Stamped with a zero.",
+      "newText": "Your supervisor hands you a heavy brass key, stamped with a zero, and gives you one warning."
+    },
+    {
+      "id": "nar-002",
+      "sceneId": "NIGHT_01_V3_1_S02_NOAH_BADGE_ARRIVAL",
+      "priority": "p3_optional",
+      "status": "pending_gpu_generation_optional",
+      "previousAsset": "Trial/Platform Zero/audio/generated/night-01/narrator/nar-002.wav",
+      "retakeAsset": "Trial/Platform Zero/audio/generated/night-01-v3.1/narrator/nar-002_v31.wav",
+      "oldText": "Eleven forty-seven PM. First shift.",
+      "newText": "It's eleven forty-seven PM. Your first night on shift."
+    },
+    {
+      "id": "nar-004a",
+      "sceneId": "NIGHT_01_V3_1_S05_ABANDONED_1998",
+      "priority": "p3_optional",
+      "status": "pending_gpu_generation_optional",
+      "previousAsset": "Trial/Platform Zero/audio/generated/night-01/narrator/nar-004.wav",
+      "retakeAsset": "Trial/Platform Zero/audio/generated/night-01-v3.1/narrator/nar-004a_v31.wav",
+      "oldText": "Seven passengers vanished here twenty-eight years ago. No bodies. No explanation.",
+      "newText": "Twenty-eight years ago, seven passengers vanished from this platform. No bodies. No trace."
+    },
+    {
+      "id": "nar-004b",
+      "sceneId": "NIGHT_01_V3_1_S06_LIGHTS_BACK_ON",
+      "priority": "p3_optional",
+      "status": "pending_gpu_generation_optional",
+      "previousAsset": "Trial/Platform Zero/audio/generated/night-01/narrator/nar-004.wav",
+      "retakeAsset": "Trial/Platform Zero/audio/generated/night-01-v3.1/narrator/nar-004b_v31.wav",
+      "oldText": "Last month, the city quietly reopened it for overnight test runs.",
+      "newText": "Last month, the city quietly turned the lights back on for overnight test runs."
+    }
+  ]
+}

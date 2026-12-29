@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Platform Zero — Night 1 v4 (97.2s High-Stakes Cut)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1080px; height: 1920px; overflow: hidden;
+      background: #101116; font-family: 'Impact', 'Arial Black', sans-serif;
+    }
+    #gl-canvas { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; }
+    #panel-canvas { position: absolute; inset: 0; width: 1080px; height: 1920px; display: none; z-index: 20; }
+
+    #halftone-vignette {
+      position: absolute; inset: 0; pointer-events: none; z-index: 42;
+      background-image: radial-gradient(rgba(16,17,22,0.26) 2.1px, transparent 2.3px);
+      background-size: 16px 16px;
+      -webkit-mask-image: radial-gradient(ellipse 72% 72% at 50% 48%, transparent 54%, black 100%);
+      mask-image: radial-gradient(ellipse 72% 72% at 50% 48%, transparent 54%, black 100%);
+      border: 16px solid #101116;
+    }
+    #speed-lines {
+      position: absolute; inset: 0; z-index: 16; pointer-events: none; opacity: 0;
+      background: repeating-conic-gradient(
+        from 0deg at 58% 48%,
+        rgba(216,224,217,0) 0deg 4deg,
+        rgba(232,230,208,0.34) 4deg 5.2deg,
+        rgba(216,224,217,0) 5.2deg 9.5deg,
+        rgba(16,17,22,0.28) 9.5deg 10.6deg,
+        rgba(216,224,217,0) 10.6deg 14deg
+      );
+      -webkit-mask-image: radial-gradient(circle at 58% 48%, transparent 22%, black 66%);
+      mask-image: radial-gradient(circle at 58% 48%, transparent 22%, black 66%);
+    }
+    #gutter-wipe {
+      position: absolute; left: 0; top: -160px; width: 420px; height: 2240px;
+      z-index: 39; pointer-events: none; opacity: 0;
+      background: #101116;
+      border-left: 24px solid #D8E0D9; border-right: 24px solid #D8E0D9;
+      transform: skewX(-12deg) translateX(1500px);
+    }
+    #scene-dim { position: absolute; inset: 0; z-index: 18; pointer-events: none; opacity: 0; background: rgba(16,17,22,0.80); }
+
+    #tunnel-glint {
+      position: absolute; left: 465px; top: 760px; width: 150px; height: 150px;
+      border-radius: 50%; z-index: 15; pointer-events: none; opacity: 0;
+      background: radial-gradient(circle, rgba(255,220,140,0.92) 0%, rgba(217,154,66,0.45) 35%, rgba(217,154,66,0) 72%);
+    }
+
+    #key-panel {
+      position: absolute; inset: 52px; width: 976px; height: 1816px; z-index: 22;
+      border: 12px solid #101116; box-shadow: 0 0 0 8px #D8E0D9; display: none;
+    }
+    #inset-panel {
+      position: absolute; right: 54px; top: 382px; width: 328px; height: 328px;
+      z-index: 29; border: 11px solid #101116;
+      box-shadow: 0 0 0 7px #D8E0D9, 14px 14px 0 #101116;
+      background: #172338; overflow: hidden;
+      transform: rotate(2.5deg); opacity: 0;
+    }
+    #inset-panel canvas { width: 100%; height: 100%; display: block; }
+
+    #clock-panel {
+      position: absolute; left: 56px; top: 382px; width: 368px; height: 368px;
+      z-index: 26; border: 12px solid #101116;
+      box-shadow: 0 0 0 8px #D8E0D9, 18px 18px 0 #101116;
+      background: #172338; opacity: 0; transform: rotate(-1.5deg);
+    }
+    #clock-panel canvas { width: 100%; height: 100%; display: block; }
+
+    /* Rule 7 zoomed paper (ONLY shown during Shot 14 — positioned cleanly below HUD clock!) */
+    #rules-card {
+      position: absolute; left: 54px; right: 54px; top: 382px; z-index: 28;
+      background: #D8CFAF; border: 10px solid #101116; border-radius: 8px;
+      box-shadow: 16px 16px 0 #101116; padding: 26px 32px 24px;
+      background-image: repeating-linear-gradient(to bottom, transparent 0px 58px, rgba(23,35,56,0.16) 58px 61px);
+      opacity: 0; transform-origin: center top;
+    }
+    .pin {
+      position: absolute; left: 50%; top: -22px; transform: translateX(-50%);
+      width: 42px; height: 42px; border-radius: 50%;
+      background: #C83B35; border: 7px solid #101116; box-shadow: 4px 4px 0 #101116;
+    }
+    .rules-header {
+      font-family: 'Georgia', serif; font-style: italic; font-weight: 700;
+      font-size: 48px; color: #101116; text-align: center;
+      border-bottom: 5px solid #101116; padding-bottom: 8px; margin-bottom: 16px;
+    }
+    .rule-row {
+      position: relative; font-family: 'Georgia', serif; font-style: italic; font-weight: 700;
+      font-size: 30px; line-height: 1.2; color: #101116;
+      margin-bottom: 10px; padding: 4px 8px 4px 50px; border-radius: 6px; opacity: 0.45;
+    }
+    .rule-row.r7-active { opacity: 1; background: rgba(200,59,53,0.18); }
+    .rule-num { position: absolute; left: 8px; top: 3px; color: #C83B35; font-family: 'Impact', sans-serif; font-style: normal; font-size: 34px; }
+    .red-glint { color: #7C2B26; opacity: 0.42; font-weight: 900; letter-spacing: -1px; }
+    #rule-scribble { position: absolute; left: -6px; right: -6px; top: -6px; height: 68px; opacity: 1; pointer-events: none; }
+
+    #r7-hand {
+      position: absolute; right: 56px; top: 760px; width: 420px; height: 420px;
+      z-index: 30; pointer-events: none; opacity: 0;
+    }
+
+    #rule-tag {
+      position: absolute; left: 56px; right: 56px; top: 404px; z-index: 31;
+      text-align: left; opacity: 0;
+    }
+    #rule-tag > span {
+      display: inline-block; background: #D99A42; color: #101116;
+      border: 6px solid #101116; box-shadow: 8px 8px 0 #101116;
+      padding: 8px 20px; font-family: 'Arial Black', sans-serif;
+      font-size: 23px; letter-spacing: 1px; transform: rotate(-1.2deg);
+    }
+
+    /* High-Stakes Red Rule Reminder Card (re-anchors Rules 5 & 6 right before Choice Modal!) */
+    #rule-reminder {
+      position: absolute; left: 66px; right: 66px; top: 525px; z-index: 32;
+      background: #EAE4D3; border: 11px solid #C83B35; border-radius: 18px;
+      box-shadow: 0 0 0 8px #101116, 22px 22px 0 #101116;
+      padding: 36px 38px 34px; transform: rotate(1.4deg); opacity: 0;
+    }
+    .rr-eye {
+      display: inline-block; background: #C83B35; color: #FFFFFF;
+      border: 5px solid #101116; padding: 6px 18px;
+      font-family: 'Arial Black', sans-serif; font-size: 24px; letter-spacing: 2px;
+      margin-bottom: 22px; box-shadow: 5px 5px 0 #101116;
+    }
+    .rr-row {
+      background: #D8CFAF; border: 6px solid #101116; border-radius: 10px;
+      padding: 18px 22px; margin-bottom: 18px; box-shadow: 7px 7px 0 #101116;
+    }
+    .rr-num { font-family: 'Arial Black', sans-serif; font-size: 24px; color: #C83B35; letter-spacing: 1.5px; margin-bottom: 4px; }
+    .rr-txt { font-family: 'Georgia', serif; font-style: italic; font-weight: 700; font-size: 32px; line-height: 1.18; color: #101116; }
+    .rr-vs { text-align: center; font-size: 34px; color: #C83B35; letter-spacing: 3px; margin: 4px 0 10px; -webkit-text-stroke: 3px #101116; paint-order: stroke fill; }
+
+    /* High-Stakes Choice Modal (REPLAY THE FEED vs CUT POWER & RUN) — canon red/ink palette + safe side margins! */
+    #choice-modal {
+      position: absolute; left: 74px; right: 74px; top: 438px; z-index: 33;
+      background: #EAE4D3; border: 11px solid #101116; border-radius: 22px;
+      box-shadow: 0 0 0 7px #FFFFFF, 18px 18px 0 #C83B35;
+      padding: 38px 30px 30px; text-align: center;
+      transform: rotate(-1.2deg); opacity: 0;
+    }
+    .vm-eye { font-family: 'Arial Black', sans-serif; font-size: 25px; letter-spacing: 2px; color: #C83B35; margin-bottom: 8px; }
+    .vm-q { font-size: 80px; line-height: 0.96; color: #101116; margin-bottom: 26px; }
+    .vm-btns { display: flex; flex-direction: column; gap: 18px; margin-bottom: 22px; }
+    .vm-btn {
+      padding: 20px 18px 18px; border: 8px solid #101116; border-radius: 16px;
+      color: #FFFFFF; box-shadow: 8px 8px 0 #101116;
+    }
+    .vm-btn.a { background: #2A7B6F; }
+    .vm-btn.b { background: #C83B35; }
+    .vm-label { font-size: 46px; letter-spacing: 1.5px; line-height: 1.02; }
+    .vm-cost {
+      display: inline-block; margin-top: 8px;
+      background: #101116; color: #FFD166;
+      border: 3px solid #EAE4D3; border-radius: 6px;
+      padding: 4px 14px; font-family: 'Arial Black', sans-serif;
+      font-size: 19px; letter-spacing: 1.4px;
+    }
+    .vm-foot { font-family: 'Arial Black', sans-serif; font-size: 22px; letter-spacing: 1.4px; color: #2B323A; }
+    #follow-pill { position: absolute; left: 0; right: 0; top: 1098px; z-index: 34; text-align: center; opacity: 0; }
+    #follow-pill > span {
+      display: inline-block; background: #D99A42; color: #101116;
+      border: 7px solid #101116; border-radius: 999px; padding: 13px 36px;
+      font-size: 35px; letter-spacing: 2px; box-shadow: 9px 9px 0 #101116; transform: rotate(1.5deg);
+    }
+
+    #hud { position: absolute; left: 56px; top: 152px; z-index: 32; color: #D8E0D9; }
+    .hud-night { display: inline-flex; align-items: center; gap: 10px; background: #101116; border: 4px solid #B8B2A4; padding: 5px 15px; font-family: 'Arial Black', sans-serif; font-size: 21px; letter-spacing: 2px; box-shadow: 5px 5px 0 #101116; }
+    .hud-dot { width: 11px; height: 11px; border-radius: 50%; background: #C83B35; }
+    .hud-clock { font-size: 76px; line-height: 0.96; letter-spacing: 1px; margin-top: 7px; color: #D8E0D9; -webkit-text-stroke: 6.5px #101116; paint-order: stroke fill; text-shadow: 6px 6px 0 #101116; }
+    .hud-clock.danger { color: #E2524C; }
+    .hud-loc { display: inline-block; margin-top: 5px; font-family: 'Arial Black', sans-serif; font-size: 18px; letter-spacing: 2px; color: #D99A42; background: rgba(16,17,22,0.90); padding: 4px 12px; border: 3px solid #101116; box-shadow: 4px 4px 0 #101116; }
+    .hud-badges { display: flex; gap: 8px; margin-top: 8px; }
+    .hud-badge { font-family: 'Arial Black', sans-serif; font-size: 20px; letter-spacing: 1px; padding: 6px 14px; border: 4px solid #101116; box-shadow: 4px 4px 0 #101116; background: #172338; color: #D8E0D9; }
+    .hud-badge.alert { background: #C83B35; color: #FFFFFF; }
+
+    #narr-box {
+      position: absolute; left: 56px; top: 1068px; max-width: 820px; z-index: 31;
+      background: #D99A42; color: #101116; border: 7px solid #101116; box-shadow: 9px 9px 0 #101116;
+      padding: 13px 26px; font-size: 35px; letter-spacing: 1.5px; line-height: 1.1; text-transform: uppercase; transform: rotate(-1.5deg); opacity: 0;
+    }
+    #narr-box.red { background: #C83B35; color: #FFFFFF; }
+    #narr-box.cream { background: #D8E0D9; color: #101116; }
+
+    #speech-bubble {
+      position: absolute; left: 68px; top: 418px; max-width: 680px; z-index: 31;
+      background: #EAEFE8; color: #101116; border: 8px solid #101116; border-radius: 34px; box-shadow: 10px 10px 0 #101116;
+      padding: 18px 28px; font-family: 'Arial Black', sans-serif; font-size: 32px; line-height: 1.18; text-transform: uppercase; opacity: 0;
+    }
+    #speech-bubble::after { content: ''; position: absolute; right: 78px; bottom: -32px; border-width: 30px 18px 0 26px; border-style: solid; border-color: #101116 transparent transparent transparent; }
+    #speech-bubble::before { content: ''; position: absolute; right: 86px; bottom: -19px; z-index: 2; border-width: 22px 12px 0 18px; border-style: solid; border-color: #EAEFE8 transparent transparent transparent; }
+
+    #sfx-word { position: absolute; left: 0; right: 0; top: 940px; z-index: 30; text-align: center; font-size: 92px; letter-spacing: 4px; color: #D99A42; -webkit-text-stroke: 11px #101116; paint-order: stroke fill; text-shadow: 8px 8px 0 #101116; transform: rotate(-6deg); opacity: 0; }
+    #speaker-tag { position: absolute; left: 0; right: 0; top: 1158px; z-index: 35; text-align: center; opacity: 0; }
+    #speaker-tag > span { display: inline-block; font-family: 'Arial Black', sans-serif; font-size: 22px; letter-spacing: 2px; padding: 5px 16px; border: 4px solid #101116; background: #D99A42; color: #101116; box-shadow: 4px 4px 0 #101116; }
+    #speaker-tag.pa > span { background: #C83B35; color: #FFFFFF; }
+    #caption-bar { position: absolute; left: 48px; right: 48px; top: 1212px; z-index: 35; text-align: center; opacity: 0; }
+    #caption-bar > span { display: inline-block; font-family: 'Arial Black', 'Impact', sans-serif; font-weight: 900; font-size: 42px; line-height: 1.14; color: #D8E0D9; background: rgba(16,17,22,0.92); padding: 11px 24px; border: 5px solid #101116; border-radius: 10px; box-shadow: 7px 7px 0 #101116; text-transform: uppercase; }
+    #caption-bar .amber { color: #D99A42; }
+    #caption-bar .red   { color: #E2524C; }
+  </style>
+</head>
+<body>
+  <canvas id="gl-canvas" width="1080" height="1920"></canvas>
+  <canvas id="panel-canvas" width="1080" height="1920"></canvas>
+  <canvas id="key-panel" width="976" height="1816"></canvas>
+
+  <div id="tunnel-glint"></div>
+  <div id="inset-panel"><canvas id="c-inset" width="410" height="410"></canvas></div>
+  <div id="clock-panel"><canvas id="c-clock" width="700" height="700"></canvas></div>
+  <canvas id="r7-hand" width="420" height="420"></canvas>
+
+  <div id="speed-lines"></div>
+  <div id="scene-dim"></div>
+  <div id="gutter-wipe"></div>
+  <div id="halftone-vignette"></div>
+
+  <div id="hud">
+    <div class="hud-night"><span class="hud-dot"></span> NIGHT 1 / 7</div>
+    <div class="hud-clock" id="hud-clock">11:47 PM</div>
+    <div class="hud-loc">MERIDIAN STATION · PLATFORM 4</div>
+    <div class="hud-badges">
+      <div class="hud-badge" id="hud-b1"></div>
+      <div class="hud-badge" id="hud-b2"></div>
+    </div>
+  </div>
+
+  <div id="rule-tag"><span id="rule-tag-text"></span></div>
+
+  <div id="rules-card">
+    <div class="pin"></div>
+    <div class="rules-header">Seven Rules</div>
+    <div id="rules-list"></div>
+  </div>
+
+  <div id="rule-reminder">
+    <div class="rr-eye">12:16 AM · TWO TERRIBLE OPTIONS</div>
+    <div class="rr-row">
+      <div class="rr-num">CAM 4 · RULE 5 WARNING</div>
+      <div class="rr-txt">Check who spoke on the PA &amp; knocked — and let it know you saw it.</div>
+    </div>
+    <div class="rr-vs">— OR —</div>
+    <div class="rr-row">
+      <div class="rr-num">OBEY RULE 6 · 00:00 ALERT</div>
+      <div class="rr-txt">Shut down the control room — leaving the tracks dark so the next train runs&nbsp;blind.</div>
+    </div>
+  </div>
+
+  <div id="choice-modal">
+    <div class="vm-eye">12:16 AM · IT CALLED YOUR NAME</div>
+    <div class="vm-q">WHAT DO YOU RISK?</div>
+    <div class="vm-btns">
+      <div class="vm-btn a">
+        <div class="vm-label">A · REPLAY THE FEED</div>
+        <div class="vm-cost">COST · CAMERA: WATCHING</div>
+      </div>
+      <div class="vm-btn b">
+        <div class="vm-label">B · CUT POWER &amp; RUN</div>
+        <div class="vm-cost">COST · SIGNALS: OFF</div>
+      </div>
+    </div>
+    <div class="vm-foot">COMMENT YOUR CHOICE · MOST COMMENTS DECIDE</div>
+  </div>
+  <div id="follow-pill"><span>FOLLOW FOR NIGHT 2</span></div>
+
+  <div id="narr-box"></div>
+  <div id="speech-bubble"></div>
+  <div id="sfx-word"></div>
+  <div id="speaker-tag"><span id="speaker-text"></span></div>
+  <div id="caption-bar"><span id="caption-text"></span></div>
+
+  <script src="vendor/three.min.js"></script>
+  <script src="../../shared/qa-probe.js"></script>
+  <script src="src/halftone-shader.js"></script>
+  <script src="src/character-rigs.js"></script>
+  <script src="src/env-comic.js"></script>
+  <script src="src/night1-panels.js"></script>
+  <script src="src/v3-story-panels.js"></script>
+  <script src="src/story-config.js"></script>
+  <script>
+    const W = 1080, H = 1920;
+    const STORY = window.PZ_NIGHT1;
+    const RIGS = window.PZ_RIGS;
+    const PANELS = window.PZ_NIGHT1_PANELS;
+    const V3 = window.PZ_V3_PANELS;
+    const SURFACES = { platformDeck: 0.0, trackBed: -1.05, controlFloor: 0.0, deskTop: 1.15 };
+
+    const canvas = document.getElementById('gl-canvas');
+    const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, preserveDrawingBuffer: true });
+    renderer.setSize(W, H, false); renderer.setPixelRatio(1);
+    renderer.setClearColor('#101116', 1);
+
+    const scene = new THREE.Scene();
+    scene.fog = new THREE.Fog('#101116', 10, 32);
+    const camera = new THREE.PerspectiveCamera(42, W / H, 0.1, 70);
+
+    const world = window.PZ_WORLD.createSubwayWorld();
+    const ctrl  = PANELS.createControlRoomSet();
+    scene.add(world.group);
+    scene.add(ctrl.group);
+
+    // Feet-pivoted rig group with mandatory coplanar contact shadow disc at local y = 0.015!
+    function makeRigActor(cw, ch, hWorld) {
+      const group = new THREE.Group();
+      const c = document.createElement('canvas'); c.width = cw; c.height = ch;
+      const ctx = c.getContext('2d');
+      const tx = new THREE.CanvasTexture(c);
+      tx.minFilter = THREE.LinearFilter; tx.magFilter = THREE.LinearFilter;
+      const wWorld = hWorld * (cw / ch);
+      const geo = new THREE.PlaneGeometry(wWorld, hWorld);
+      geo.translate(0, hWorld / 2, 0); // pivot strictly at feet (y = 0)
+      const mesh = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ map: tx, transparent: true, alphaTest: 0.05, side: THREE.DoubleSide }));
+      group.add(mesh);
+
+      const sGeo = new THREE.CircleGeometry(wWorld * 0.40, 20);
+      sGeo.rotateX(-Math.PI / 2);
+      sGeo.scale(1.0, 1.0, 0.48);
+      const shadow = new THREE.Mesh(sGeo, new THREE.MeshBasicMaterial({ color: '#101116', transparent: true, opacity: 0.42, depthWrite: false }));
+      shadow.position.set(0, 0.015, 0);
+      shadow.userData.isContactShadow = true;
+      group.add(shadow);
+
+      return { c, ctx, tx, group, mesh, shadow };
+    }
+    const noahRig = makeRigActor(520, 820, 2.35); scene.add(noahRig.group);
+    const rookRig = makeRigActor(520, 860, 2.55); scene.add(rookRig.group);
+
+    const flGeo = new THREE.ConeGeometry(1.15, 6.2, 14, 1, true);
+    flGeo.translate(0, -3.1, 0); flGeo.rotateX(Math.PI * 0.48);
+    const flCone = new THREE.Mesh(flGeo, new THREE.MeshBasicMaterial({ color: '#D99A42', transparent: true, opacity: 0.18, side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending }));
+    scene.add(flCone);
+
+    // Register surfaces & actors with window.ComicQA!
+    if (window.ComicQA) {
+      window.ComicQA.registerSurface('platformDeck', SURFACES.platformDeck);
+      window.ComicQA.registerSurface('trackBed', SURFACES.trackBed);
+      window.ComicQA.registerActor('noah', noahRig.group, { surface: 'platformDeck', shadow: noahRig.shadow, role: 'character', heightHint: 2.35 });
+      window.ComicQA.registerActor('rook', rookRig.group, { surface: 'platformDeck', shadow: rookRig.shadow, role: 'character', heightHint: 2.55 });
+      window.ComicQA.registerActor('seventh_train', world.train, { surface: 'trackBed', role: 'prop', checkShadow: false, checkCrop: false, allowFloating: true });
+    }
+
+    const rulesList = document.getElementById('rules-list');
+    STORY.rules.forEach((r, i) => {
+      const row = document.createElement('div');
+      row.className = 'rule-row' + (i === 6 ? ' r7-active' : '');
+      row.innerHTML = `<span class="rule-num">${r.num}</span>` +
+        (r.scratchedAt ? `<span class="red-glint">··· f·nt r·d ···</span><svg id="rule-scribble" viewBox="0 0 760 72" preserveAspectRatio="none"><rect x="2" y="10" width="756" height="50" rx="8" fill="#101116" opacity="0.90"/><path d="M 4 22 L 88 12 L 160 54 L 245 10 L 330 56 L 415 12 L 500 54 L 585 10 L 670 56 L 756 18" fill="none" stroke="#101116" stroke-width="18" stroke-linecap="round"/><path d="M 10 46 L 112 18 L 210 56 L 315 14 L 420 56 L 525 14 L 630 56 L 748 24" fill="none" stroke="#101116" stroke-width="15" stroke-linecap="round"/><path d="M 42 36 L 260 32 L 490 38 L 690 33" fill="none" stroke="#7C2B26" stroke-width="3.5" opacity="0.34" stroke-dasharray="18 28"/></svg>` : r.text);
+      rulesList.appendChild(row);
+    });
+    const scribbleEl = document.getElementById('rule-scribble');
+
+    const r7HandEl = document.getElementById('r7-hand');
+    const r7h = r7HandEl.getContext('2d');
+    function drawR7Hand(tremble) {
+      r7h.clearRect(0, 0, 420, 420);
+      // Soft radial beam aimed UP directly onto scratched Rule 7 (no hard rectangular box!)
+      const beam = r7h.createRadialGradient(130 + tremble * 0.5, 40, 12, 100, -10, 175);
+      beam.addColorStop(0, 'rgba(217,154,66,0.42)'); beam.addColorStop(0.6, 'rgba(217,154,66,0.14)'); beam.addColorStop(1, 'rgba(217,154,66,0)');
+      r7h.fillStyle = beam; r7h.beginPath(); r7h.arc(120 + tremble * 0.5, 40, 175, 0, Math.PI * 2); r7h.fill();
+      r7h.save(); r7h.translate(225 + tremble, 225 + tremble * 0.5); r7h.rotate(1.05);
+      // Sleeve extending cleanly off-frame right/bottom
+      r7h.fillStyle = '#24354C'; r7h.beginPath(); r7h.roundRect(58, -42, 260, 88, 18); r7h.fill(); r7h.strokeStyle = '#101116'; r7h.lineWidth = 10; r7h.stroke();
+      // Detailed cylindrical flashlight body & lens bezel
+      r7h.fillStyle = '#2E343B'; r7h.beginPath(); r7h.roundRect(-105, -28, 180, 56, 10); r7h.fill(); r7h.stroke();
+      r7h.fillStyle = '#D99A42'; r7h.beginPath(); r7h.roundRect(-122, -34, 24, 68, 6); r7h.fill(); r7h.stroke();
+      // Hand with curled gripping fingers
+      r7h.fillStyle = '#C89B7B'; r7h.beginPath(); r7h.roundRect(-18, -44, 88, 86, 26); r7h.fill(); r7h.stroke();
+      for (const fx of [-2, 18, 38]) {
+        r7h.fillStyle = '#966D50'; r7h.beginPath(); r7h.roundRect(fx, -46, 16, 44, 8); r7h.fill(); r7h.lineWidth = 5; r7h.stroke();
+      }
+      r7h.restore();
+    }
+
+    const panelCanvas = document.getElementById('panel-canvas');
+    const pCtx = panelCanvas.getContext('2d');
+    const keyCanvas = document.getElementById('key-panel');
+    const keyCtx = keyCanvas.getContext('2d');
+    const insetEl = document.getElementById('inset-panel');
+    const insetCtx = document.getElementById('c-inset').getContext('2d');
+    const clockEl = document.getElementById('clock-panel');
+    const clockCtx = document.getElementById('c-clock').getContext('2d');
+    const tunnelGlint = document.getElementById('tunnel-glint');
+    const rulesCard = document.getElementById('rules-card');
+    const ruleReminder = document.getElementById('rule-reminder');
+    const ruleTag = document.getElementById('rule-tag');
+    const ruleTagText = document.getElementById('rule-tag-text');
+    const choiceModal = document.getElementById('choice-modal');
+    const followPill = document.getElementById('follow-pill');
+    const hud = document.getElementById('hud');
+    const hudClock = document.getElementById('hud-clock');
+    const hudB1 = document.getElementById('hud-b1');
+    const hudB2 = document.getElementById('hud-b2');
+    const narrBox = document.getElementById('narr-box');
+    const speech = document.getElementById('speech-bubble');
+    const sfxWord = document.getElementById('sfx-word');
+    const speedLines = document.getElementById('speed-lines');
+    const sceneDim = document.getElementById('scene-dim');
+    const gutterWipe = document.getElementById('gutter-wipe');
+    const speakerTag = document.getElementById('speaker-tag');
+    const speakerText = document.getElementById('speaker-text');
+    const capBar = document.getElementById('caption-bar');
+    const capText = document.getElementById('caption-text');
+
+    const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+    const lerp = (a, b, k) => a + (b - a) * k;
+    const smooth = (k) => k * k * (3 - 2 * k);
+    const onTwos = (t) => Math.floor(t * 12) / 12;
+    const easeOutBack = (x) => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+    const blinkAt = (t, period = 2.6, offset = 0.7) => {
+      const m = (t + offset) % period;
+      return m < 0.08 ? m / 0.08 : (m < 0.16 ? 1 - (m - 0.08) / 0.08 : 0);
+    };
+    const stripHtml = (s) => (s || '').replace(/<[^>]+>/g, '');
+
+    function drawClockFace(ctx, w, h, hr, mn, sc, danger, label) {
+      ctx.fillStyle = danger ? '#2B1416' : '#172338'; ctx.fillRect(0, 0, w, h);
+      const cx = w / 2, cy = label ? h / 2 - 22 : h / 2;
+      ctx.beginPath(); ctx.arc(cx, cy, label ? 245 : 275, 0, Math.PI * 2);
+      ctx.fillStyle = danger ? '#C83B35' : '#4B4840'; ctx.fill(); ctx.lineWidth = 18; ctx.strokeStyle = '#101116'; ctx.stroke();
+      ctx.beginPath(); ctx.arc(cx, cy, label ? 212 : 240, 0, Math.PI * 2);
+      ctx.fillStyle = '#D8E0D9'; ctx.fill(); ctx.lineWidth = 10; ctx.stroke();
+      const radOut = label ? 204 : 230, radInMaj = label ? 165 : 186, radInMin = label ? 188 : 212;
+      for (let i = 0; i < 60; i++) {
+        const a = (i / 60) * Math.PI * 2 - Math.PI / 2, maj = i % 5 === 0;
+        ctx.strokeStyle = '#101116'; ctx.lineWidth = maj ? 11 : 4;
+        ctx.beginPath(); ctx.moveTo(cx + Math.cos(a) * (maj ? radInMaj : radInMin), cy + Math.sin(a) * (maj ? radInMaj : radInMin));
+        ctx.lineTo(cx + Math.cos(a) * radOut, cy + Math.sin(a) * radOut); ctx.stroke();
+      }
+      const ha = ((hr + mn / 60) / 12) * Math.PI * 2 - Math.PI / 2;
+      ctx.lineCap = 'round'; ctx.strokeStyle = '#101116'; ctx.lineWidth = 18;
+      ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + Math.cos(ha) * (label ? 108 : 122), cy + Math.sin(ha) * (label ? 108 : 122)); ctx.stroke();
+      const ma = ((mn + sc / 60) / 60) * Math.PI * 2 - Math.PI / 2; ctx.lineWidth = 12;
+      ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + Math.cos(ma) * (label ? 164 : 184), cy + Math.sin(ma) * (label ? 164 : 184)); ctx.stroke();
+      const sa = (sc / 60) * Math.PI * 2 - Math.PI / 2; ctx.strokeStyle = '#C83B35'; ctx.lineWidth = 6;
+      ctx.beginPath(); ctx.moveTo(cx - Math.cos(sa) * 30, cy - Math.sin(sa) * 30); ctx.lineTo(cx + Math.cos(sa) * (label ? 176 : 198), cy + Math.sin(sa) * (label ? 176 : 198)); ctx.stroke();
+      ctx.beginPath(); ctx.arc(cx, cy, 16, 0, Math.PI * 2); ctx.fillStyle = '#101116'; ctx.fill();
+      if (label) {
+        ctx.font = '900 72px Impact, Arial Black, sans-serif'; ctx.textAlign = 'center';
+        ctx.lineWidth = 12; ctx.strokeStyle = '#101116'; ctx.strokeText(label, cx, h - 38);
+        ctx.fillStyle = danger ? '#E2524C' : '#D99A42'; ctx.fillText(label, cx, h - 38);
+      }
+    }
+
+    function drawFaceCloseUp(ctx, w, h, who, opts) {
+      ctx.fillStyle = opts.bg || '#172338'; ctx.fillRect(0, 0, w, h);
+      ctx.strokeStyle = opts.redReflect > 0.2 ? 'rgba(200,59,53,0.34)' : 'rgba(82,109,131,0.30)'; ctx.lineWidth = 6;
+      for (let i = -h; i < w + h; i += 34) { ctx.beginPath(); ctx.moveTo(i, 0); ctx.lineTo(i - 120, h); ctx.stroke(); }
+      ctx.save(); ctx.translate(w / 2, h * (opts.yFrac ?? 0.62)); ctx.scale(opts.scale ?? 2.45, opts.scale ?? 2.45);
+      if (who === 'rook') RIGS.drawRookHead(ctx, opts); else RIGS.drawNoahHead(ctx, opts);
+      ctx.restore();
+    }
+
+    function updateStation(t, danger, trainZ, redAlpha, lightWave = 1.0, showTrain = false) {
+      world.group.visible = true;
+      world.train.position.z = trainZ;
+      world.train.visible = showTrain && trainZ > -40;
+      world.boardMesh.position.set(1.92, 3.88, -6.2);
+      world.fogPuffs.forEach(p => {
+        const u = p.userData;
+        p.position.set(u.bx + Math.sin(t * 0.65 + u.p) * 0.6, u.by + Math.cos(t * 0.4 + u.p) * 0.14, u.bz);
+        p.lookAt(camera.position);
+      });
+      world.fluoros.forEach((f, i) => {
+        const waveOn = (i / Math.max(1, world.fluoros.length)) <= lightWave;
+        const flick = !waveOn ? 0.04 : (((i === 1 || i === 3) && Math.sin(t * 31 + i * 2) > 0.78) ? 0.12 : (danger ? 0.35 : 0.80));
+        f.glowMat.opacity = flick * 0.62;
+        f.tubeMat.color.set(!waveOn ? '#1B2028' : (danger ? '#9D8C8B' : (flick < 0.2 ? '#4D5258' : '#D8E0D9')));
+      });
+      world.sigBulbMat.color.set(danger ? '#FF5952' : '#3A1414');
+      world.sigBloom.material.opacity = danger ? (0.65 + 0.30 * Math.abs(Math.sin(t * 5.0))) : 0.0;
+      world.redWash.material.opacity = redAlpha;
+    }
+
+    const WIPE_CENTERS = [5.10, 14.80, 23.05, 26.82, 50.85, 55.59, 64.75, 72.84, 90.05, 92.30];
+    function animateGutters(t) {
+      let active = false;
+      for (const c of WIPE_CENTERS) {
+        if (Math.abs(t - c) < 0.15) {
+          const p = (t - (c - 0.15)) / 0.30;
+          gutterWipe.style.opacity = 1;
+          gutterWipe.style.transform = `skewX(-12deg) translateX(${lerp(1450, -1450, smooth(p))}px)`;
+          active = true; break;
+        }
+      }
+      if (!active) gutterWipe.style.opacity = 0;
+    }
+
+    const PANEL_KINDS = new Set([
+      'noah_badge_arrival', 'key_handoff', 'abandoned_1998',
+      'rule1_gate', 'rule2_corridor', 'rule3_pa', 'rule4_windows', 'rule5_cam4', 'rule6_board',
+      'ritual_gate', 'ritual_crt', 'ritual_desk',
+      'lever_slam', 'signal_red_lock', 'empty_cab', 'june_knocks', 'pa_welcome_back',
+    ]);
+
+    function renderAt(t) {
+      const tc = onTwos(t);
+      world.group.visible = false;
+      world.train.visible = false;
+      ctrl.group.visible = false;
+      noahRig.group.visible = false;
+      rookRig.group.visible = false;
+      flCone.visible = false;
+      panelCanvas.style.display = 'none';
+      keyCanvas.style.display = 'none';
+      tunnelGlint.style.opacity = 0;
+      insetEl.style.opacity = 0;
+      clockEl.style.opacity = 0;
+      rulesCard.style.opacity = 0;
+      ruleReminder.style.opacity = 0;
+      r7HandEl.style.opacity = 0;
+      ruleTag.style.opacity = 0; ruleTag.style.top = '404px';
+      choiceModal.style.opacity = 0;
+      followPill.style.opacity = 0;
+      narrBox.style.opacity = 0;
+      speech.style.opacity = 0; speech.style.top = '418px';
+      sfxWord.style.opacity = 0;
+      speedLines.style.opacity = 0;
+      sceneDim.style.opacity = 0;
+      camera.rotation.z = 0;
+      animateGutters(t);
+
+      const shot = STORY.shots.find(s => t >= s.start && t < s.end) || STORY.shots[STORY.shots.length - 1];
+      const lt = t - shot.start;
+      const sd = Math.max(0.01, shot.end - shot.start);
+      const k = clamp(lt / sd, 0, 1);
+      let motionDigest = Number((t * 1.37).toFixed(4));
+
+      switch (shot.kind) {
+        case 'station_open': {
+          updateStation(t, false, -48, 0, 1.0, false);
+          world.updateBoard('CLOSED · 1998', 'NO SERVICE SCHEDULED', false);
+          camera.position.set(lerp(-1.55, -0.75, smooth(k)), lerp(1.25, 1.6, k), lerp(6.9, 4.8, smooth(k)));
+          camera.lookAt(lerp(0.0, 0.35, k), 1.65, -6.5);
+          // Shift Noah squarely inside concrete platform (left of yellow edge stripe!)
+          noahRig.group.visible = true;
+          noahRig.group.position.set(-1.15, SURFACES.platformDeck, lerp(1.6, 0.9, k));
+          noahRig.mesh.lookAt(camera.position.x, noahRig.group.position.y, camera.position.z);
+          const sweep = Math.sin(tc * 3.6) * 0.42;
+          RIGS.drawNoahRig(noahRig.ctx, 520, 820, { breath: Math.sin(tc * 4.5), sway: Math.sin(tc * 2.4) * 0.45, backView: true, flashlight: true, armRAng: -0.35 + sweep, head: { tilt: sweep * 0.22 } });
+          noahRig.tx.needsUpdate = true;
+          flCone.visible = true; flCone.position.set(-0.80, 1.12, lerp(1.5, 0.8, k)); flCone.rotation.set(0.08, sweep * 0.55 - 0.15, 0);
+          sfxWord.style.opacity = Math.sin(t * 28) > 0.45 && lt < 2.8 ? 0.82 : 0.0; sfxWord.style.top = '660px'; sfxWord.textContent = '*BZZZ!*';
+          if (lt > 2.9 && lt < 4.7) {
+            tunnelGlint.style.opacity = Math.max(0, Math.sin((lt - 2.9) * 5.2)) * 0.85;
+          }
+          break;
+        }
+        case 'noah_badge_arrival': {
+          panelCanvas.style.display = 'block';
+          V3.drawNoahBadgeArrival(pCtx, W, H, lt);
+          break;
+        }
+        case 'rook_warning': {
+          updateStation(t, false, -48, 0, 1.0, false);
+          world.boardMesh.position.set(1.25, 3.88, -6.2);
+          world.updateBoard('CLOSED · 1998', 'NO SERVICE SCHEDULED', false);
+          camera.position.set(lerp(-0.45, -0.65, smooth(k)), 1.62, lerp(5.75, 4.95, smooth(k)));
+          camera.lookAt(-0.85, 1.48, -0.5);
+          // BOTH Noah & Mr. Rook stand squarely ON concrete platform left of yellow safety line (x < -0.45)!
+          noahRig.group.visible = true; noahRig.group.position.set(-1.62, SURFACES.platformDeck, 1.25);
+          noahRig.mesh.lookAt(camera.position.x, noahRig.group.position.y, camera.position.z);
+          RIGS.drawNoahRig(noahRig.ctx, 520, 820, { backView: true, breath: Math.sin(tc * 3.8), head: { tilt: Math.sin(tc * 2.1) * 0.12 } }); noahRig.tx.needsUpdate = true;
+          rookRig.group.visible = true; rookRig.group.position.set(lerp(-0.55, -0.78, smooth(clamp(lt / 1.1, 0, 1))), SURFACES.platformDeck, -0.60);
+          rookRig.mesh.lookAt(camera.position.x, rookRig.group.position.y, camera.position.z);
+          RIGS.drawRookRig(rookRig.ctx, 520, 860, { breath: Math.sin(tc * 3.2), sway: Math.sin(tc * 1.9) * 0.3, armReach: smooth(clamp(lt / 1.4, 0, 1)), head: { yaw: -0.20, tilt: Math.sin(tc * 2.0) * 0.04, lookX: Math.sin(tc * 2.4) * 0.35, blink: blinkAt(lt, 1.8, 0.3), brow: -0.60, talk: Math.abs(Math.sin(tc * 11.5)) * 0.9 } });
+          rookRig.tx.needsUpdate = true;
+          const sp = clamp(lt / 0.2, 0, 1);
+          speech.style.opacity = sp; speech.style.transform = `scale(${easeOutBack(sp)})`;
+          speech.textContent = lt < 2.05 ? '“Whatever happens tonight...”' : '“...do not let the seventh train stop.”';
+          break;
+        }
+        case 'key_handoff': {
+          const isMacro = lt >= 0.92;
+          keyCanvas.style.display = 'block';
+          RIGS.drawKeyHandoffPanel(keyCtx, 976, 1816, k, isMacro ? 'macro0' : 'transfer');
+          if (isMacro) speedLines.style.opacity = (1 - clamp((lt - 0.92) / 0.20, 0, 1)) * 0.45;
+          break;
+        }
+        case 'abandoned_1998': {
+          panelCanvas.style.display = 'block';
+          V3.draw1998AbandonedPanel(pCtx, W, H, lt);
+          break;
+        }
+        case 'lights_back_on': {
+          const wave = smooth(clamp((lt - 0.25) / 2.2, 0, 1));
+          updateStation(t, false, -48, 0, wave, false);
+          world.boardMesh.position.set(1.25, 3.88, -6.2);
+          world.updateBoard(wave > 0.55 ? 'TEST RUNS: ON' : 'POWER OFF · 1998', wave > 0.55 ? 'OVERNIGHT REOPEN' : 'NO SERVICE', false);
+          camera.position.set(lerp(0.6, -0.65, smooth(k)), lerp(2.05, 1.65, k), lerp(6.8, 4.4, smooth(k)));
+          camera.lookAt(-0.15, 1.9, -7.5);
+          // Ground Noah cleanly inside platform left of yellow stripe!
+          noahRig.group.visible = true; noahRig.group.position.set(-1.10, SURFACES.platformDeck, lerp(1.8, -2.0, smooth(k)));
+          noahRig.mesh.lookAt(camera.position.x, noahRig.group.position.y, camera.position.z);
+          RIGS.drawNoahRig(noahRig.ctx, 520, 820, { backView: true, breath: Math.sin(tc * 5.0), sway: Math.sin(tc * 6.5) * 0.6 }); noahRig.tx.needsUpdate = true;
+          break;
+        }
+        case 'control_reveal': {
+          ctrl.group.visible = true; ctrl.updateCRT(t, false, 'TEST 4/6'); ctrl.leverPivot.rotation.x = -0.35;
+          camera.position.set(lerp(-0.9, 0.35, smooth(k)), 2.75, lerp(6.5, 5.7, smooth(k)));
+          camera.lookAt(0.70, 2.55, -1.2);
+          break;
+        }
+        case 'rule1_gate':     panelCanvas.style.display = 'block'; V3.drawRule1GateLive(pCtx, W, H, lt, t); break;
+        case 'rule2_corridor': panelCanvas.style.display = 'block'; V3.drawRule2CorridorLive(pCtx, W, H, lt, t); break;
+        case 'rule3_pa':       panelCanvas.style.display = 'block'; V3.drawRule3PaLive(pCtx, W, H, lt, t); break;
+        case 'rule4_windows':  panelCanvas.style.display = 'block'; V3.drawRule4ReflectionLive(pCtx, W, H, lt, t); break;
+        case 'rule5_cam4':     panelCanvas.style.display = 'block'; V3.drawRule5Cam4Live(pCtx, W, H, lt, t); break;
+        case 'rule6_board':    panelCanvas.style.display = 'block'; V3.drawRule6BoardLive(pCtx, W, H, lt, t); break;
+        case 'rule_7_scratch': {
+          // ZERO premature PLAT 0 !! / 00:00 spoil on background CRT!
+          ctrl.group.visible = true; ctrl.updateCRT(t, false, 'TEST 4/6');
+          camera.position.set(Math.sin(t * 0.45) * 0.3, 2.6, 4.7); camera.lookAt(0, 2.2, -1.0);
+          sceneDim.style.opacity = 0.86;
+          rulesCard.style.opacity = 1;
+          rulesCard.style.transform = `rotate(-1.0deg) scale(${lerp(0.96, 1.0, smooth(clamp(lt / 0.75, 0, 1)))})`;
+          if (scribbleEl) scribbleEl.style.opacity = 1;
+          r7HandEl.style.opacity = 1;
+          drawR7Hand(Math.sin(tc * 18) * 3.5);
+          break;
+        }
+        case 'ritual_board': {
+          updateStation(t, false, -48, 0, 1.0, false);
+          world.updateBoard('TEST RUNS: 6 / 6', 'ALL PASSED · 12:00 AM', false);
+          camera.position.set(0.2, 2.3, lerp(4.0, 2.8, smooth(k)));
+          camera.lookAt(1.85, 3.85, -6.2);
+          break;
+        }
+        case 'ritual_gate':    panelCanvas.style.display = 'block'; V3.drawGateLockWithHand(pCtx, W, H, k); break;
+        case 'ritual_crt':     panelCanvas.style.display = 'block'; PANELS.drawCrtFeedPanel(pCtx, W, H, t); break;
+        case 'ritual_desk':    panelCanvas.style.display = 'block'; V3.drawDeskLogbookPanel(pCtx, W, H, lt, t); break;
+        case 'platform_zero': {
+          const hit = lt >= 1.45;
+          updateStation(t, hit, -48, hit ? 0.14 : 0, 1.0, false);
+          world.boardMesh.position.set(1.65, 3.65, -6.2);
+          world.updateBoard(hit ? 'PLATFORM ZERO' : '12:15 AM', hit ? '00:00 · UNLISTED' : 'NO TRAINS', hit);
+          camera.position.set(lerp(-0.4, 0.25, k), 2.1, lerp(3.4, 2.2, smooth(k)));
+          camera.lookAt(1.2, 3.85, -6.2);
+          clockEl.style.opacity = 1;
+          clockEl.style.transform = `rotate(-1.5deg) scale(${hit ? lerp(1.08, 1.0, smooth(clamp((lt - 1.45) / 0.22, 0, 1))) : 1.0})`;
+          drawClockFace(clockCtx, 700, 700, 12, hit ? 16 : 15, hit ? 0 : Math.floor(lt * 24), hit, '');
+          if (hit) {
+            const ip = clamp((lt - 1.45) / 0.18, 0, 1);
+            insetEl.style.opacity = ip;
+            insetEl.style.transform = `rotate(2.2deg) scale(${easeOutBack(ip)})`;
+            drawFaceCloseUp(insetCtx, 410, 410, 'noah', { bg: '#2A1215', scale: 2.48, yFrac: 0.63, yaw: 0.05, lookX: -0.25, brow: 0.78, widen: 0.90, mouth: 'gasp', redReflect: 0.85, sweat: 0.7 });
+          }
+          break;
+        }
+        case 'lever_slam':      panelCanvas.style.display = 'block'; V3.drawLeverSlamPanel(pCtx, W, H, lt); break;
+        case 'signal_red_lock': panelCanvas.style.display = 'block'; V3.drawRedSignalLockPanel(pCtx, W, H, lt, t); break;
+        case 'train_arrival': {
+          const trainZ = lerp(-23.0, -5.2, 1 - Math.pow(1 - k, 2.0));
+          updateStation(t, true, trainZ, lerp(0.08, 0.16, k), 1.0, true);
+          world.boardMesh.position.set(2.85, 3.65, -6.2);
+          world.updateBoard('PLATFORM ZERO', '00:00 · UNLISTED', true);
+          camera.position.set(lerp(-1.25, -0.45, smooth(k)), lerp(0.95, 1.35, k), lerp(4.9, 3.8, smooth(k)));
+          camera.lookAt(1.85, 1.55, trainZ + 2.0);
+          camera.rotation.z = lerp(0.04, -0.02, k);
+          const sh = Math.max(0.01, (1 - k * 0.5) * 0.04);
+          camera.position.x += Math.sin(t * 47) * sh * 0.6; camera.position.y += Math.cos(t * 39) * sh;
+          speedLines.style.opacity = 0.72;
+          sfxWord.style.opacity = 1; sfxWord.style.top = '480px'; sfxWord.textContent = 'RUMBLE...';
+          break;
+        }
+        case 'empty_cab':       panelCanvas.style.display = 'block'; V3.drawEmptyCabPanel(pCtx, W, H, lt, t); break;
+        case 'train_stop': {
+          const trainZ = lerp(-5.2, -2.6, smooth(k));
+          updateStation(t, true, trainZ, 0.16, 1.0, true);
+          world.boardMesh.position.set(3.05, 3.65, -6.2);
+          world.updateBoard('PLATFORM ZERO', '00:00 · UNLISTED', true);
+          camera.position.set(-0.95, 1.62, 4.75); camera.lookAt(1.35, 1.48, trainZ + 1.8);
+          ruleTag.style.top = '1092px';
+          ruleTag.style.opacity = 1;
+          ruleTagText.textContent = 'RULE 4 · DO NOT LOOK INTO THE WINDOWS';
+          break;
+        }
+        case 'june_knocks': {
+          panelCanvas.style.display = 'block';
+          PANELS.drawJuneWindowKnock(pCtx, W, H, lt);
+          break;
+        }
+        case 'pa_welcome_back': {
+          panelCanvas.style.display = 'block';
+          PANELS.drawPaSpeakerPanel(pCtx, W, H, lt);
+          const ip = clamp(lt / 0.18, 0, 1);
+          insetEl.style.opacity = ip;
+          insetEl.style.transform = `rotate(-2deg) scale(${easeOutBack(ip)})`;
+          drawFaceCloseUp(insetCtx, 410, 410, 'noah', {
+            bg: '#2A1215', scale: 2.52, yFrac: 0.63,
+            yaw: 0.08, lookX: 0.25, lookY: -0.25, jitter: Math.sin(tc * 34) * 0.15,
+            brow: 0.85, widen: 0.95, mouth: 'gasp', redReflect: 1.0, sweat: clamp(lt / 0.5, 0, 1),
+          });
+          break;
+        }
+        case 'rule_reminder': {
+          ctrl.group.visible = true; ctrl.updateCRT(t, true);
+          camera.position.set(Math.sin(t * 2.2) * 0.12, 2.5, 4.9); camera.lookAt(0, 2.1, -0.5);
+          sceneDim.style.opacity = 0.94;
+          const rp = clamp(lt / 0.24, 0, 1);
+          ruleReminder.style.opacity = rp;
+          ruleReminder.style.transform = `rotate(${lerp(2.6, 1.4, smooth(rp))}deg) scale(${easeOutBack(rp)})`;
+          break;
+        }
+        case 'vote_modal': {
+          ctrl.group.visible = true; ctrl.updateCRT(t, true);
+          camera.position.set(Math.sin(t * 0.7) * 0.1, 2.5, 4.8); camera.lookAt(0, 2.1, -0.5);
+          sceneDim.style.opacity = 0.94;
+          const mp = clamp(lt / 0.26, 0, 1);
+          choiceModal.style.opacity = mp; choiceModal.style.transform = `rotate(-1.2deg) scale(${easeOutBack(mp)})`;
+          if (lt >= 1.5) {
+            const fp = clamp((lt - 1.5) / 0.25, 0, 1);
+            followPill.style.opacity = fp; followPill.style.transform = `scale(${easeOutBack(fp)})`;
+          }
+          break;
+        }
+      }
+
+      if (shot.ruleTag) {
+        ruleTag.style.opacity = clamp(lt / 0.22, 0, 1);
+        ruleTagText.textContent = shot.ruleTag;
+      }
+
+      if (shot.kind !== 'vote_modal' && shot.kind !== 'rule_reminder') {
+        hud.style.opacity = 1;
+        hudClock.textContent = shot.clock;
+        hudClock.className = 'hud-clock' + (shot.danger ? ' danger' : '');
+        hudB1.textContent = shot.b1; hudB1.className = 'hud-badge' + (shot.danger ? ' alert' : '');
+        hudB2.textContent = shot.b2; hudB2.className = 'hud-badge' + (shot.danger ? ' alert' : '');
+      } else {
+        hud.style.opacity = 0;
+      }
+
+      const cap = STORY.captions.find(c => t >= c.s && t < c.e);
+      if (cap) {
+        capBar.style.opacity = 1; capText.innerHTML = cap.html;
+        if (cap.sp) {
+          speakerTag.style.opacity = 1;
+          speakerTag.className = cap.sp.includes('PA') ? 'pa' : '';
+          speakerText.textContent = cap.sp;
+        } else speakerTag.style.opacity = 0;
+      } else {
+        capBar.style.opacity = 0; speakerTag.style.opacity = 0;
+      }
+
+      renderer.render(scene, camera);
+
+      if (window.ComicQA) {
+        window.ComicQA.setFrameState({
+          t,
+          shotId: `s${String(shot.id).padStart(2, '0')}`,
+          label: shot.kind,
+          mode: PANEL_KINDS.has(shot.kind) ? 'canvas2d_panel' : 'threejs_3d',
+          camera,
+          scene,
+          forbiddenVisibleIds: shot.forbiddenVisibleIds || [],
+          captionText: cap ? stripHtml(cap.html) : '',
+          motionDigest,
+        });
+      }
+    }
+
+    window.renderAt = renderAt;
+    window.__ready = true;
+    renderAt(0.8);
+  </script>
+</body>
+</html>

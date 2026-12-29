@@ -1,0 +1,251 @@
+{
+  "providerId": "recorded-visual-qc-review-v3.1",
+  "reviewedSource": "Direct visual inspection of Trial/Platform Zero/night1-animatic-v3.1/qc/v31_grid_1.jpg and v31_grid_2.jpg (all 27 v3.1 frames; NOT live Gemini VLM)",
+  "reviewedAt": "2026-12-27T20:15:00+05:30",
+  "scenes": {
+    "NIGHT_01_V3_1_S01_STATION_OPEN": {
+      "sceneId": "NIGHT_01_V3_1_S01_STATION_OPEN", "framePaths": [], "providerId": "recorded-visual-qc-review-v3.1", "modelConfidence": 0.94,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 94, "notes": "Wide establishing shot w/ tunnel amber glint tease aligns cleanly to opening hook." },
+        "storyboardVsVisual": { "aligned": true, "score": 96, "notes": "v3a_00.jpg clearly renders Noah flashlight sweep, CLOSED 1998 board, and subtle amber tunnel glint." },
+        "narrationVsVisual": { "aligned": true, "score": 94, "notes": "Establishes abandoned station and teases arriving train." }
+      },
+      "defects": [], "observedCharacters": ["noah"], "observedActions": ["establish", "sweep_flashlight"], "observedProps": ["flashlight", "departure-board", "fluorescent-lights"], "observedEnvironment": "meridian-station", "observedEmotion": "calm", "cached": false
+    },
+    "NIGHT_01_V3_1_S02_NOAH_BADGE_ARRIVAL": {
+      "sceneId": "NIGHT_01_V3_1_S02_NOAH_BADGE_ARRIVAL", "framePaths": [], "providerId": "recorded-visual-qc-review-v3.1", "modelConfidence": 0.95,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 95, "notes": "Clipped NOAH VALE jacket ID badge replaces floating UI card." },
+        "storyboardVsVisual": { "aligned": true, "score": 95, "notes": "v3a_01.jpg shows scaled Noah head, squared utility jacket, legible clipped badge, and Rook shadow." },
+        "narrationVsVisual": { "aligned": true, "score": 95, "notes": "Clearly establishes first-shift arrival at Meridian Station." }
+      },
+      "defects": [], "observedCharacters": ["noah", "mr-rook"], "observedActions": ["introduce", "observe"], "observedProps": ["badge"], "observedEnvironment": "meridian-station", "observedEmotion": "calm", "cached": false
+    },
+    "NIGHT_01_V3_1_S03_ROOK_WARNING": {
+      "sceneId": "NIGHT_01_V3_1_S03_ROOK_WARNING", "framePaths": [], "providerId": "recorded-visual-qc-review-v3.1", "modelConfidence": 0.95,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 94, "notes": "Two-shot framing with Noah shoulder clearly anchored left of Mr. Rook." },
+        "storyboardVsVisual": { "aligned": true, "score": 95, "notes": "v31_grid_1 tile #3 (v3a_02.jpg) visibly includes Noah dark navy shoulder inside the left frame alongside Rook and speech bubble." },
+        "narrationVsVisual": { "aligned": true, "score": 94, "notes": "Authoritative two-shot warning reads clearly." }
+      },
+      "defects": [], "observedCharacters": ["noah", "mr-rook"], "observedActions": ["warn", "speak"], "observedProps": ["brass-key"], "observedEnvironment": "meridian-station", "observedEmotion": "calm", "cached": false
+    },
+    "NIGHT_01_V3_1_S04_KEY_HANDOFF": {
+      "sceneId": "NIGHT_01_V3_1_S04_KEY_HANDOFF", "framePaths": [], "providerId": "recorded-visual-qc-review-v3.1", "modelConfidence": 0.96,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 92, "notes": "Macro stamped-0 key handoff razor sharp; optional nar-003 retake queued in night-01-v3.1-retakes.json." },
+        "storyboardVsVisual": { "aligned": true, "score": 98, "notes": "v3a_03.jpg cleanly renders both inked hands, brass key stamped 0, and CLINK!." },
+        "narrationVsVisual": { "aligned": true, "score": 96, "notes": "Exact visual payoff for 'Stamped with a zero.'" }
+      },
+      "defects": [], "observedCharacters": ["noah", "mr-rook"], "observedActions": ["hand_off", "receive"], "observedProps": ["brass-key"], "observedEnvironment": "meridian-station", "observedEmotion": "ominous", "cached": false
+    },
+    "NIGHT_01_V3_1_S05_ABANDONED_1998": {
+      "sceneId": "NIGHT_01_V3_1_S05_ABANDONED_1998", "framePaths": [], "providerId": "recorded-visual-qc-review-v3.1", "modelConfidence": 0.95,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 97, "notes": "Atmospheric 1998 bench, 7 missing silhouettes, and CLOSED 1998 caution tape." },
+        "storyboardVsVisual": { "aligned": true, "score": 96, "notes": "v3a_04.jpg clears HUD cleanly with legible 7 VANISHED · NO TRACE stamp." },
+        "narrationVsVisual": { "aligned": true, "score": 97, "notes": "Readable completely on mute." }
+      },
+      "defects": [], "observedCharacters": [], "observedActions": ["pan_tunnel", "establish"], "observedProps": ["departure-board"], "observedEnvironment": "meridian-station", "observedEmotion": "somber", "cached": false
+    },
+    "NIGHT_01_V3_1_S06_LIGHTS_BACK_ON": {
+      "sceneId": "NIGHT_01_V3_1_S06_LIGHTS_BACK_ON", "framePaths": [], "providerId": "recorded-visual-qc-review-v3.1", "modelConfidence": 0.94,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 96, "notes": "Sequential fluorescents powering ON visualizes station reopening." },
+        "storyboardVsVisual": { "aligned": true, "score": 95, "notes": "v3a_05.jpg shows Noah walking forward beneath active fluorescents and TEST RUNS: ACTIVE board." },
+        "narrationVsVisual": { "aligned": true, "score": 95, "notes": "Direct match to overnight test runs." }
+      },
+      "defects": [], "observedCharacters": ["noah"], "observedActions": ["walk", "establish"], "observedProps": ["fluorescent-lights", "departure-board"], "observedEnvironment": "meridian-station", "observedEmotion": "calm", "cached": false
+    },
+    "NIGHT_01_V3_1_S07_CONTROL_REVEAL": {
+      "sceneId": "NIGHT_01_V3_1_S07_CONTROL_REVEAL", "framePaths": [], "providerId": "recorded-visual-qc-review-v3.1", "modelConfidence": 0.96,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 97, "notes": "Establishes green CRTs, pinned yellowed 7-rule sheet w/ red pushpin, and red-tipped lever together." },
+        "storyboardVsVisual": { "aligned": true, "score": 97, "notes": "v31_grid_1 tile #7 (v3a_06.jpg) frames CRT, yellowed rule sheet, red pushpin, and lever cleanly with zero clipping." },
+        "narrationVsVisual": { "aligned": true, "score": 97, "notes": "Exact literal match to 'Beside the monitors, you find a yellowed sheet.'" }
+      },
+      "defects": [], "observedCharacters": [], "observedActions": ["reveal", "find"], "observedProps": ["monitors", "rule-sheet", "pass-lever"], "observedEnvironment": "control-room", "observedEmotion": "calm", "cached": false
+    },
+    "NIGHT_01_V3_1_S08_RULE1_GATE": {
+      "sceneId": "NIGHT_01_V3_1_S08_RULE1_GATE", "framePaths": [], "providerId": "recorded-visual-qc-review-v3.1", "modelConfidence": 0.95,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 97, "notes": "Dramatic visual evidence: live rattling Gate 4 replaces static paper sheet." },
+        "storyboardVsVisual": { "aligned": true, "score": 96, "notes": "v3a_07.jpg renders steel bars, padlock, RATTLE..., and crisp RULE 1 tag." },
+        "narrationVsVisual": { "aligned": true, "score": 97, "notes": "Clear dramatic match." }
+      },
+      "defects": [], "observedCharacters": [], "observedActions": ["display_rules", "rattle_gate"], "observedProps": ["gate-4", "padlock"], "observedEnvironment": "gate-4", "observedEmotion": "serious", "cached": false
+    },
+    "NIGHT_01_V3_1_S09_RULE2_CORRIDOR": {
+      "sceneId": "NIGHT_01_V3_1_S09_RULE2_CORRIDOR", "framePaths": [], "providerId": "recorded-visual-qc-review-v3.1", "modelConfidence": 0.95,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 97, "notes": "Dramatic visual evidence: Noah walking briskly as shadow lags behind." },
+        "storyboardVsVisual": { "aligned": true, "score": 95, "notes": "v3a_08.jpg shows scaled Noah head, tense eyes, dark creeping shadow, and STEP. SFX." },
+        "narrationVsVisual": { "aligned": true, "score": 96, "notes": "Readable on mute." }
+      },
+      "defects": [], "observedCharacters": ["noah"], "observedActions": ["display_rules", "walk"], "observedProps": ["fluorescent-lights"], "observedEnvironment": "meridian-station", "observedEmotion": "uneasy", "cached": false
+    },
+    "NIGHT_01_V3_1_S10_RULE3_PA": {
+      "sceneId": "NIGHT_01_V3_1_S10_RULE3_PA", "framePaths": [], "providerId": "recorded-visual-qc-review-v3.1", "modelConfidence": 0.95,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 96, "notes": "Dramatic visual evidence planting climax PA horn." },
+        "storyboardVsVisual": { "aligned": true, "score": 95, "notes": "v3a_09.jpg shows vibrating steel PA horn, red static arcs, KZZZT—, and Noah foreground shoulder." },
+        "narrationVsVisual": { "aligned": true, "score": 96, "notes": "Direct match to Rule 3." }
+      },
+      "defects": [], "observedCharacters": ["noah", "station-pa"], "observedActions": ["display_rules", "pa_announce"], "observedProps": ["pa-speaker"], "observedEnvironment": "meridian-station", "observedEmotion": "uneasy", "cached": false
+    },
+    "NIGHT_01_V3_1_S11_RULE4_WINDOWS": {
+      "sceneId": "NIGHT_01_V3_1_S11_RULE4_WINDOWS", "framePaths": [], "providerId": "recorded-visual-qc-review-v3.1", "modelConfidence": 0.95,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 97, "notes": "Dramatic visual evidence: unlit dark-windowed train behind Noah averting gaze." },
+        "storyboardVsVisual": { "aligned": true, "score": 92, "notes": "v3a_10.jpg renders Noah averting gaze cleanly with moving train edge; full multi-car alignment already verified in v3_rule4_check.jpg." },
+        "narrationVsVisual": { "aligned": true, "score": 96, "notes": "Communicates 'do not look into its windows'." }
+      },
+      "defects": [], "observedCharacters": ["noah"], "observedActions": ["display_rules", "avert_gaze"], "observedProps": ["train", "train-windows"], "observedEnvironment": "platform-zero", "observedEmotion": "uneasy", "cached": false
+    },
+    "NIGHT_01_V3_1_S12_RULE5_CAM4": {
+      "sceneId": "NIGHT_01_V3_1_S12_RULE5_CAM4", "framePaths": [], "providerId": "recorded-visual-qc-review-v3.1", "modelConfidence": 0.96,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 97, "notes": "Dramatic visual evidence planting Vote Option A." },
+        "storyboardVsVisual": { "aligned": true, "score": 96, "notes": "v3a_11.jpg displays crisp CAM 4 · NO SIGNAL header over red/white snow and Noah hand." },
+        "narrationVsVisual": { "aligned": true, "score": 97, "notes": "Clear, tactile, and story-accurate." }
+      },
+      "defects": [], "observedCharacters": ["noah"], "observedActions": ["display_rules", "hesitate"], "observedProps": ["monitors"], "observedEnvironment": "control-room", "observedEmotion": "tense", "cached": false
+    },
+    "NIGHT_01_V3_1_S13_RULE6_BOARD": {
+      "sceneId": "NIGHT_01_V3_1_S13_RULE6_BOARD", "framePaths": [], "providerId": "recorded-visual-qc-review-v3.1", "modelConfidence": 0.95,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 96, "notes": "Dramatic visual evidence linking 00:00 blip to SHUT DOWN switch (Vote Option B)." },
+        "storyboardVsVisual": { "aligned": true, "score": 95, "notes": "v3a_12.jpg shows crimson 00:00 board above SHUT DOWN red toggle." },
+        "narrationVsVisual": { "aligned": true, "score": 96, "notes": "Strong cause-and-effect framing." }
+      },
+      "defects": [], "observedCharacters": [], "observedActions": ["display_rules", "flicker_board"], "observedProps": ["departure-board"], "observedEnvironment": "control-room", "observedEmotion": "tense", "cached": false
+    },
+    "NIGHT_01_V3_1_S14_RULE_7_SCRATCH": {
+      "sceneId": "NIGHT_01_V3_1_S14_RULE_7_SCRATCH", "framePaths": [], "providerId": "recorded-visual-qc-review-v3.1", "modelConfidence": 0.96,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 97, "notes": "Informational paper zoom preserving Rule 7 mystery with NO invented visual." },
+        "storyboardVsVisual": { "aligned": true, "score": 96, "notes": "v31_grid_1 tile #14 (v3a_13.jpg): thinned black scribble cleanly lets faded red-brown ink glint underneath beside trembling flashlight." },
+        "narrationVsVisual": { "aligned": true, "score": 97, "notes": "Exact match to 'scratched out. Hard. Just faint red ink underneath.'" }
+      },
+      "defects": [], "observedCharacters": ["noah"], "observedActions": ["zoom", "scratch_out", "reveal_ink"], "observedProps": ["rule-sheet", "flashlight"], "observedEnvironment": "control-room", "observedEmotion": "uneasy", "cached": false
+    },
+    "NIGHT_01_V3_1_S15_RITUAL_BOARD": {
+      "sceneId": "NIGHT_01_V3_1_S15_RITUAL_BOARD", "framePaths": [], "providerId": "recorded-visual-qc-review-v3.1", "modelConfidence": 0.95,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 96, "notes": "Ritual 1 status confirmation." },
+        "storyboardVsVisual": { "aligned": true, "score": 96, "notes": "v3a_14.jpg displays TEST RUNS: 6 / 6 ALL PASSED." },
+        "narrationVsVisual": { "aligned": true, "score": 96, "notes": "Clear midnight milestone." }
+      },
+      "defects": [], "observedCharacters": [], "observedActions": ["display_status", "pass_tests"], "observedProps": ["departure-board"], "observedEnvironment": "meridian-station", "observedEmotion": "calm", "cached": false
+    },
+    "NIGHT_01_V3_1_S16_RITUAL_GATE": {
+      "sceneId": "NIGHT_01_V3_1_S16_RITUAL_GATE", "framePaths": [], "providerId": "recorded-visual-qc-review-v3.1", "modelConfidence": 0.96,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 97, "notes": "Noah navy-sleeved hand snaps brass padlock shut." },
+        "storyboardVsVisual": { "aligned": true, "score": 96, "notes": "v3a_15.jpg cleanly renders padlock, CLANK!, and hand/sleeve." },
+        "narrationVsVisual": { "aligned": true, "score": 97, "notes": "Crisp physical Ritual 2." }
+      },
+      "defects": [], "observedCharacters": ["noah"], "observedActions": ["lock_gate"], "observedProps": ["gate-4", "padlock"], "observedEnvironment": "gate-4", "observedEmotion": "calm", "cached": false
+    },
+    "NIGHT_01_V3_1_S17_RITUAL_CRT": {
+      "sceneId": "NIGHT_01_V3_1_S17_RITUAL_CRT", "framePaths": [], "providerId": "recorded-visual-qc-review-v3.1", "modelConfidence": 0.95,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 96, "notes": "Ritual 3 empty monitor sweep." },
+        "storyboardVsVisual": { "aligned": true, "score": 96, "notes": "v3b_00.jpg shows all 4 green CRT feeds empty." },
+        "narrationVsVisual": { "aligned": true, "score": 96, "notes": "Exact match." }
+      },
+      "defects": [], "observedCharacters": [], "observedActions": ["check_monitors"], "observedProps": ["monitors"], "observedEnvironment": "control-room", "observedEmotion": "calm", "cached": false
+    },
+    "NIGHT_01_V3_1_S18_RITUAL_DESK": {
+      "sceneId": "NIGHT_01_V3_1_S18_RITUAL_DESK", "framePaths": [], "providerId": "recorded-visual-qc-review-v3.1", "modelConfidence": 0.96,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 98, "notes": "Unified desk w/ brass key 0, cream clock 12:00 AM, and writing hand." },
+        "storyboardVsVisual": { "aligned": true, "score": 96, "notes": "v3b_01.jpg shows crisp 'Night 1. Qu...' with pen clear below/right." },
+        "narrationVsVisual": { "aligned": true, "score": 97, "notes": "Coherent physical desk world." }
+      },
+      "defects": [], "observedCharacters": ["noah"], "observedActions": ["write_log"], "observedProps": ["logbook", "brass-key", "clock"], "observedEnvironment": "control-room", "observedEmotion": "calm", "cached": false
+    },
+    "NIGHT_01_V3_1_S19_PLATFORM_ZERO": {
+      "sceneId": "NIGHT_01_V3_1_S19_PLATFORM_ZERO", "framePaths": [], "providerId": "recorded-visual-qc-review-v3.1", "modelConfidence": 0.96,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 97, "notes": "Empty dark track void preserved until S22 train reveal." },
+        "storyboardVsVisual": { "aligned": true, "score": 97, "notes": "v31_grid_2 tile #3 (v3b_02.jpg) shows 12:16 clock, shock inset, clear PLATFORM ZERO board, and completely empty tracks." },
+        "narrationVsVisual": { "aligned": true, "score": 97, "notes": "Spotless suspense staging." }
+      },
+      "defects": [], "observedCharacters": ["noah"], "observedActions": ["flicker_board", "display_anomaly"], "observedProps": ["departure-board", "clock"], "observedEnvironment": "meridian-station", "observedEmotion": "tense", "cached": false
+    },
+    "NIGHT_01_V3_1_S20_LEVER_SLAM": {
+      "sceneId": "NIGHT_01_V3_1_S20_LEVER_SLAM", "framePaths": [], "providerId": "recorded-visual-qc-review-v3.1", "modelConfidence": 0.97,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 98, "notes": "Noah hand slamming red-tipped OVERRIDE lever." },
+        "storyboardVsVisual": { "aligned": true, "score": 97, "notes": "v3b_03.jpg cleanly renders gripping hand, knob, OVERRIDE · PASS, and CLUNK!." },
+        "narrationVsVisual": { "aligned": true, "score": 98, "notes": "Direct physical agency." }
+      },
+      "defects": [], "observedCharacters": ["noah"], "observedActions": ["slam_lever"], "observedProps": ["pass-lever"], "observedEnvironment": "control-room", "observedEmotion": "urgent", "cached": false
+    },
+    "NIGHT_01_V3_1_S21_SIGNAL_RED_LOCK": {
+      "sceneId": "NIGHT_01_V3_1_S21_SIGNAL_RED_LOCK", "framePaths": [], "providerId": "recorded-visual-qc-review-v3.1", "modelConfidence": 0.97,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 98, "notes": "Dedicated cut proving signal stays locked red." },
+        "storyboardVsVisual": { "aligned": true, "score": 97, "notes": "v3b_04.jpg clears HUD cleanly with LOCKED RED beneath blazing crimson lamp." },
+        "narrationVsVisual": { "aligned": true, "score": 98, "notes": "Exact literal payoff to 'The signal stays red.'" }
+      },
+      "defects": [], "observedCharacters": [], "observedActions": ["override_fail"], "observedProps": ["signal-lamp"], "observedEnvironment": "meridian-station", "observedEmotion": "urgent", "cached": false
+    },
+    "NIGHT_01_V3_1_S22_TRAIN_ARRIVAL": {
+      "sceneId": "NIGHT_01_V3_1_S22_TRAIN_ARRIVAL", "framePaths": [], "providerId": "recorded-visual-qc-review-v3.1", "modelConfidence": 0.96,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 97, "notes": "Low-angle approaching steel train w/ speed lines & clear PLATFORM ZERO sign." },
+        "storyboardVsVisual": { "aligned": true, "score": 97, "notes": "v31_grid_2 tile #6 (v3b_05.jpg): PLATFORM ZERO board sits completely clear right of top-left HUD." },
+        "narrationVsVisual": { "aligned": true, "score": 97, "notes": "Builds dread toward empty cab cut." }
+      },
+      "defects": [], "observedCharacters": [], "observedActions": ["train_arrive"], "observedProps": ["train", "train-windows", "signal-lamp", "departure-board"], "observedEnvironment": "platform-zero", "observedEmotion": "dread", "cached": false
+    },
+    "NIGHT_01_V3_1_S23_EMPTY_CAB": {
+      "sceneId": "NIGHT_01_V3_1_S23_EMPTY_CAB", "framePaths": [], "providerId": "recorded-visual-qc-review-v3.1", "modelConfidence": 0.97,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 98, "notes": "Dedicated visual proof of unmanned driver cab." },
+        "storyboardVsVisual": { "aligned": true, "score": 97, "notes": "v3b_06.jpg displays NO DRIVER. cleanly above empty dark windshield and seat." },
+        "narrationVsVisual": { "aligned": true, "score": 98, "notes": "Chilling literal proof." }
+      },
+      "defects": [], "observedCharacters": [], "observedActions": ["reveal_empty_cab"], "observedProps": ["train", "train-windows"], "observedEnvironment": "platform-zero", "observedEmotion": "dread", "cached": false
+    },
+    "NIGHT_01_V3_1_S24_TRAIN_STOP": {
+      "sceneId": "NIGHT_01_V3_1_S24_TRAIN_STOP", "framePaths": [], "providerId": "recorded-visual-qc-review-v3.1", "modelConfidence": 0.96,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 97, "notes": "Locked halt before silence drop with PLATFORM ZERO board clear of HUD." },
+        "storyboardVsVisual": { "aligned": true, "score": 96, "notes": "v31_grid_2 tile #8 (v3b_07.jpg): board sits completely clear below HUD; Rule 4 banner crisp." },
+        "narrationVsVisual": { "aligned": true, "score": 96, "notes": "Sets up dead-air silence drop cleanly." }
+      },
+      "defects": [], "observedCharacters": [], "observedActions": ["train_stop"], "observedProps": ["train", "train-windows", "signal-lamp", "departure-board"], "observedEnvironment": "platform-zero", "observedEmotion": "dread", "cached": false
+    },
+    "NIGHT_01_V3_1_S25_JUNE_KNOCKS": {
+      "sceneId": "NIGHT_01_V3_1_S25_JUNE_KNOCKS", "framePaths": [], "providerId": "recorded-visual-qc-review-v3.1", "modelConfidence": 0.97,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 97, "notes": "v3.1 script & captions match closed reflective glass." },
+        "storyboardVsVisual": { "aligned": true, "score": 96, "notes": "v31_grid_2 tile #9 (v3b_08.jpg): June's mustard-cardigan arm, shadow crease, and cuff connect smoothly from shoulder to knocking hand." },
+        "narrationVsVisual": { "aligned": true, "score": 96, "notes": "Verified nar-020_v31.wav ('The doors don't open...') spliced at 1.20x atempo, clearing Knock 1 by 0.43s dead silence (-65.7 dB)." }
+      },
+      "defects": [],
+      "observedCharacters": ["june"], "observedActions": ["doors_open", "knock_glass"], "observedProps": ["train-doors", "train-windows", "paper-star"], "observedEnvironment": "train-interior", "observedEmotion": "quiet_dread", "cached": false
+    },
+    "NIGHT_01_V3_1_S26_PA_WELCOME_BACK": {
+      "sceneId": "NIGHT_01_V3_1_S26_PA_WELCOME_BACK", "framePaths": [], "providerId": "recorded-visual-qc-review-v3.1", "modelConfidence": 0.96,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 97, "notes": "Direct payoff to Rule 3 PA horn and Noah badge." },
+        "storyboardVsVisual": { "aligned": true, "score": 97, "notes": "v31_grid_2 tile #10 (v3b_09.jpg) shows PA horn arcs + Noah upturned shock inset cleanly." },
+        "narrationVsVisual": { "aligned": true, "score": 97, "notes": "Peak twist lands cleanly." }
+      },
+      "defects": [], "observedCharacters": ["noah", "station-pa"], "observedActions": ["pa_announce", "react"], "observedProps": ["pa-speaker"], "observedEnvironment": "meridian-station", "observedEmotion": "eerily_calm", "cached": false
+    },
+    "NIGHT_01_V3_1_S27_VOTE_MODAL": {
+      "sceneId": "NIGHT_01_V3_1_S27_VOTE_MODAL", "framePaths": [], "providerId": "recorded-visual-qc-review-v3.1", "modelConfidence": 0.97,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 98, "notes": "Binary dilemma tied cleanly to Rules 5 & 6." },
+        "storyboardVsVisual": { "aligned": true, "score": 98, "notes": "v31_grid_2 tile #11 (v3b_10.jpg) displays crisp modal, A/B buttons, and delayed FOLLOW FOR NIGHT 2 pill." },
+        "narrationVsVisual": { "aligned": true, "score": 98, "notes": "5.5s hold with zero clipping." }
+      },
+      "defects": [], "observedCharacters": [], "observedActions": ["prompt_vote"], "observedProps": ["monitors"], "observedEnvironment": "control-room", "observedEmotion": "tense", "cached": false
+    }
+  }
+}

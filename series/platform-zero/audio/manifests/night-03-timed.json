@@ -1,0 +1,27 @@
+{
+  "episode": "night-03",
+  "title": "The Passenger List (Branch A — Timed Master)",
+  "duration_seconds": 65.5,
+  "narrator_atempo": 1.32,
+  "video_input": "Trial/Platform Zero/night3-animatic/platform-zero-night3-sfx.mp4",
+  "video_output": "Trial/Platform Zero/night3-animatic/platform-zero-night3-voiced.mp4",
+  "model_base": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+  "dialogue": [
+    { "id": "n3-nar-001",  "character": "narrator",    "start": 0.20,  "max_duration": 3.15, "emotion": "calm",        "delivery": "crisp_hook",          "fx": "none",     "text": "Night three. You chose to answer the intercom.", "output": "narrator/n3-nar-001.wav" },
+    { "id": "n3-june-001", "character": "little-girl", "start": 3.95,  "max_duration": 2.32, "emotion": "quiet_dread", "delivery": "soft_whisper",        "fx": "intercom", "text": "Look for the names they erased.", "output": "little-girl/n3-june-001.wav" },
+    { "id": "n3-nar-002",  "character": "narrator",    "start": 6.70,  "max_duration": 4.12, "emotion": "tense",       "delivery": "controlled",          "fx": "none",     "text": "Before you can respond, a locked filing drawer clicks open by itself.", "output": "narrator/n3-nar-002.wav" },
+    { "id": "n3-nar-003",  "character": "narrator",    "start": 11.20, "max_duration": 3.21, "emotion": "dread",       "delivery": "measured",            "fx": "none",     "text": "By the third night, you stop believing this is a railway station.", "output": "narrator/n3-nar-003.wav" },
+    { "id": "n3-nar-004",  "character": "narrator",    "start": 14.85, "max_duration": 3.64, "emotion": "uneasy",     "delivery": "steady_brisk",        "fx": "none",     "text": "Inside the open drawer sits a passenger manifest from nineteen ninety-eight.", "output": "narrator/n3-nar-004.wav" },
+    { "id": "n3-nar-005",  "character": "narrator",    "start": 18.95, "max_duration": 2.48, "emotion": "uneasy",      "delivery": "tight",               "fx": "none",     "text": "Seven names. Every one of them marked missing.", "output": "narrator/n3-nar-005.wav" },
+    { "id": "n3-nar-006",  "character": "narrator",    "start": 21.85, "max_duration": 3.03, "emotion": "tense",       "delivery": "measured",            "fx": "none",     "text": "You recognise none of them. Until the last page.", "output": "narrator/n3-nar-006.wav" },
+    { "id": "n3-nar-007",  "character": "narrator",    "start": 25.25, "max_duration": 4.24, "emotion": "quiet_dread", "delivery": "controlled",          "fx": "none",     "text": "A small note sits written in the margin. Passenger seven was travelling with her brother.", "output": "narrator/n3-nar-007.wav" },
+    { "id": "n3-nar-008",  "character": "narrator",    "start": 30.15, "max_duration": 2.91, "emotion": "somber",      "delivery": "sharp_reveal",        "fx": "none",     "text": "The name beside it is June Vale. Your sister.", "output": "narrator/n3-nar-008.wav" },
+    { "id": "n3-nar-009",  "character": "narrator",    "start": 34.10, "max_duration": 1.88, "emotion": "somber",      "delivery": "intimate_controlled", "fx": "none",     "text": "The girl who disappeared when you were three.", "output": "narrator/n3-nar-009.wav" },
+    { "id": "n3-nar-010",  "character": "narrator",    "start": 36.45, "max_duration": 4.85, "emotion": "tense",       "delivery": "crisp_beat",          "fx": "none",     "text": "You stare at the page. Then the station clock stops. Twelve-sixteen.", "output": "narrator/n3-nar-010.wav" },
+    { "id": "n3-nar-011",  "character": "narrator",    "start": 41.80, "max_duration": 3.52, "emotion": "uneasy",      "delivery": "measured",            "fx": "none",     "text": "A monitor switches on by itself. It shows the train interior.", "output": "narrator/n3-nar-011.wav" },
+    { "id": "n3-nar-012",  "character": "narrator",    "start": 45.75, "max_duration": 3.15, "emotion": "quiet_dread", "delivery": "still",               "fx": "none",     "text": "The little girl is sitting by the window. Still eight years old.", "output": "narrator/n3-nar-012.wav" },
+    { "id": "n3-nar-013",  "character": "narrator",    "start": 49.35, "max_duration": 1.94, "emotion": "dread",       "delivery": "quiet",               "fx": "none",     "text": "Beside her is an empty seat.", "output": "narrator/n3-nar-013.wav" },
+    { "id": "n3-nar-014",  "character": "narrator",    "start": 51.75, "max_duration": 2.18, "emotion": "tense",       "delivery": "slow_reveal",         "fx": "none",     "text": "And taped to the glass is a photograph.", "output": "narrator/n3-nar-014.wav" },
+    { "id": "n3-nar-015",  "character": "narrator",    "start": 54.40, "max_duration": 2.91, "emotion": "shocked",       "delivery": "cold_whisper_drop",   "fx": "none",     "text": "A photograph of you. Taken yesterday.", "output": "narrator/n3-nar-015.wav" }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "platform-zero-alignment-checker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Narration-Visual Alignment Checker for Platform Zero (Phase 1: schemas, narration analysis, storyboard validation, deterministic scoring, JSON QA reports).",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/phase1.test.ts tests/phase2.test.ts tests/v31-heuristics.test.ts tests/spatial-defects.test.ts",
+    "check:night1": "node src/cli.ts --episode night-01",
+    "check:night1:phase2": "node src/cli.ts --episode night-01 --phase 2 --provider recorded --snapshot-versions",
+    "check:night1:gemini": "node src/cli.ts --episode night-01 --phase 2 --provider gemini",
+    "check:night1:v3": "node src/cli.ts --episode night-01-v3 --phase 2 --provider recorded --snapshot-versions",
+    "check:night1:v3:gemini": "node src/cli.ts --episode night-01-v3 --phase 2 --provider gemini",
+    "check:night1:v3.1": "node src/cli.ts --episode night-01-v3.1 --phase 2 --provider recorded --snapshot-versions",
+    "check:night1:v3.1:gemini": "node src/cli.ts --episode night-01-v3.1 --phase 2 --provider gemini",
+    "check:night2": "node src/cli.ts --episode night-02 --phase 2 --provider recorded --snapshot-versions",
+    "check:night2:gemini": "node src/cli.ts --episode night-02 --phase 2 --provider gemini",
+    "check:night3": "node src/cli.ts --episode night-03 --phase 2 --provider recorded --snapshot-versions",
+    "check:night3:gemini": "node src/cli.ts --episode night-03 --phase 2 --provider gemini"
+  }
+}

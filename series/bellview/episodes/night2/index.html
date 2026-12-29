@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>The Bellview — Night 2 / 7: The Empty Car (70.0s)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1080px; height: 1920px; overflow: hidden;
+      background: #0E0F14; font-family: 'Impact', 'Arial Black', sans-serif;
+    }
+    #gl-canvas { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; }
+    #panel-canvas { position: absolute; inset: 0; width: 1080px; height: 1920px; display: none; z-index: 20; }
+    #daylight-wash {
+      position: absolute; inset: 0; pointer-events: none; z-index: 14; opacity: 0;
+      background: linear-gradient(115deg, rgba(242,235,214,0.38) 0%, rgba(186,204,218,0.22) 48%, rgba(20,28,43,0.12) 100%);
+    }
+    #rain-overlay {
+      position: absolute; inset: 0; pointer-events: none; z-index: 15; opacity: 0.25;
+      background-image: repeating-linear-gradient(
+        106deg, rgba(106,140,166,0) 0px 26px, rgba(106,140,166,0.34) 26px 28px, rgba(106,140,166,0) 28px 64px
+      );
+    }
+    #halftone-vignette {
+      position: absolute; inset: 0; pointer-events: none; z-index: 42;
+      background-image: radial-gradient(rgba(14,15,20,0.26) 2.1px, transparent 2.3px);
+      background-size: 16px 16px;
+      -webkit-mask-image: radial-gradient(ellipse 72% 72% at 50% 48%, transparent 54%, black 100%);
+      mask-image: radial-gradient(ellipse 72% 72% at 50% 48%, transparent 54%, black 100%);
+      border: 16px solid #0E0F14;
+    }
+    #scene-dim { position: absolute; inset: 0; z-index: 25; pointer-events: none; opacity: 0; background: rgba(10,12,18,0.92); }
+    #gutter-wipe {
+      position: absolute; left: 0; top: -160px; width: 420px; height: 2240px;
+      z-index: 39; pointer-events: none; opacity: 0;
+      background: #0E0F14; border-left: 24px solid #D8A84E; border-right: 24px solid #D8A84E;
+      transform: skewX(-12deg) translateX(1500px);
+    }
+    #hud { position: absolute; left: 56px; top: 152px; z-index: 32; color: #F0EAD8; }
+    .hud-night { display: inline-flex; align-items: center; gap: 10px; background: #0E0F14; border: 4px solid #D8A84E; padding: 5px 15px; font-family: 'Arial Black', sans-serif; font-size: 21px; letter-spacing: 2px; box-shadow: 5px 5px 0 #0E0F14; }
+    .hud-dot { width: 11px; height: 11px; border-radius: 50%; background: #D83A34; }
+    .hud-clock { font-size: 76px; line-height: 0.96; letter-spacing: 1px; margin-top: 7px; color: #F0EAD8; -webkit-text-stroke: 6.5px #0E0F14; paint-order: stroke fill; text-shadow: 6px 6px 0 #0E0F14; }
+    .hud-clock.danger { color: #FF5B52; }
+    .hud-loc { display: inline-block; margin-top: 5px; font-family: 'Arial Black', sans-serif; font-size: 18px; letter-spacing: 2px; color: #D8A84E; background: rgba(14,15,20,0.92); padding: 4px 12px; border: 3px solid #0E0F14; box-shadow: 4px 4px 0 #0E0F14; }
+    .hud-badges { display: flex; gap: 8px; margin-top: 8px; }
+    .hud-badge { font-family: 'Arial Black', sans-serif; font-size: 20px; letter-spacing: 1px; padding: 6px 14px; border: 4px solid #0E0F14; box-shadow: 4px 4px 0 #0E0F14; background: #1A2436; color: #F0EAD8; }
+    .hud-badge.scar { background: #D83A34; color: #FFFFFF; }
+    .hud-badge.alert { background: #D83A34; color: #FFFFFF; }
+
+    #choice-modal {
+      position: absolute; left: 74px; right: 74px; top: 430px; z-index: 33;
+      background: #F0EAD8; border: 11px solid #0E0F14; border-radius: 22px;
+      box-shadow: 0 0 0 7px #FFFFFF, 18px 18px 0 #D83A34;
+      padding: 38px 30px 30px; text-align: center; transform: rotate(-1.2deg); opacity: 0;
+    }
+    .vm-eye { font-family: 'Arial Black', sans-serif; font-size: 24px; letter-spacing: 2px; color: #D83A34; margin-bottom: 8px; }
+    .vm-q { font-size: 80px; line-height: 0.96; color: #0E0F14; margin-bottom: 26px; }
+    .vm-btns { display: flex; flex-direction: column; gap: 18px; margin-bottom: 22px; }
+    .vm-btn { padding: 20px 18px 18px; border: 8px solid #0E0F14; border-radius: 16px; color: #FFFFFF; box-shadow: 8px 8px 0 #0E0F14; }
+    .vm-btn.a { background: #2A7B6F; }
+    .vm-btn.b { background: #D83A34; }
+    .vm-label { font-size: 46px; letter-spacing: 1.5px; line-height: 1.02; }
+    .vm-cost { display: inline-block; margin-top: 8px; background: #0E0F14; color: #FFD166; border: 3px solid #F0EAD8; border-radius: 6px; padding: 4px 14px; font-family: 'Arial Black', sans-serif; font-size: 19px; letter-spacing: 1.4px; }
+    .vm-foot { font-family: 'Arial Black', sans-serif; font-size: 22px; letter-spacing: 1.4px; color: #263245; }
+
+    #follow-pill { position: absolute; left: 0; right: 0; top: 1098px; z-index: 34; text-align: center; opacity: 0; }
+    #follow-pill > span { display: inline-block; background: #D8A84E; color: #0E0F14; border: 7px solid #0E0F14; border-radius: 999px; padding: 13px 36px; font-size: 35px; letter-spacing: 2px; box-shadow: 9px 9px 0 #0E0F14; transform: rotate(1.5deg); }
+
+    #speaker-tag { position: absolute; left: 0; right: 0; top: 1156px; z-index: 35; text-align: center; opacity: 0; }
+    #speaker-tag > span { display: inline-block; font-family: 'Arial Black', sans-serif; font-size: 22px; letter-spacing: 2px; padding: 5px 16px; border: 4px solid #0E0F14; background: #D83A34; color: #FFFFFF; box-shadow: 4px 4px 0 #0E0F14; }
+    #caption-bar { position: absolute; left: 48px; right: 48px; top: 1212px; z-index: 35; text-align: center; opacity: 0; }
+    #caption-bar > span { display: inline-block; font-family: 'Arial Black', 'Impact', sans-serif; font-weight: 900; font-size: 42px; line-height: 1.14; color: #F0EAD8; background: rgba(14,15,20,0.92); padding: 11px 24px; border: 5px solid #0E0F14; border-radius: 10px; box-shadow: 7px 7px 0 #0E0F14; text-transform: uppercase; }
+    #caption-bar .amber { color: #D8A84E; }
+    #caption-bar .red   { color: #FF5B52; }
+  </style>
+</head>
+<body>
+  <canvas id="gl-canvas" width="1080" height="1920"></canvas>
+  <canvas id="panel-canvas" width="1080" height="1920"></canvas>
+  <div id="daylight-wash"></div>
+  <div id="rain-overlay"></div>
+  <div id="scene-dim"></div>
+  <div id="gutter-wipe"></div>
+  <div id="halftone-vignette"></div>
+
+  <div id="hud">
+    <div class="hud-night"><span class="hud-dot"></span> NIGHT 2 / 7</div>
+    <div class="hud-clock" id="hud-clock">2:17 AM</div>
+    <div class="hud-loc" id="hud-loc">BELLVIEW HOTEL · ELEVATOR</div>
+    <div class="hud-badges">
+      <div class="hud-badge scar" id="hud-b1">RULE 2: BROKEN</div>
+      <div class="hud-badge" id="hud-b2"></div>
+    </div>
+  </div>
+
+  <div id="choice-modal">
+    <div class="vm-eye">2:31 AM · MAREN IS OUTSIDE IN THE RAIN</div>
+    <div class="vm-q">OPEN THE DOOR?</div>
+    <div class="vm-btns">
+      <div class="vm-btn a">
+        <div class="vm-label">A · UNLOCK IT</div>
+        <div class="vm-cost">COST · 2 RULES BROKEN</div>
+      </div>
+      <div class="vm-btn b">
+        <div class="vm-label">B · KEEP IT LOCKED</div>
+        <div class="vm-cost">COST · MAREN: LOST</div>
+      </div>
+    </div>
+    <div class="vm-foot">COMMENT A OR B · MOST COMMENTS DECIDE</div>
+  </div>
+  <div id="follow-pill"><span>FOLLOW FOR NIGHT 3</span></div>
+
+  <div id="speaker-tag"><span id="speaker-text"></span></div>
+  <div id="caption-bar"><span id="caption-text"></span></div>
+
+  <script src="vendor/three.min.js"></script>
+  <script src="../../shared/qa-probe.js"></script>
+  <script src="src/halftone-shader.js"></script>
+  <script src="src/bellview-sets.js"></script>
+  <script src="src/bellview-panels.js"></script>
+  <script src="src/night2-panels.js"></script>
+  <script src="src/story-config.js"></script>
+  <script>
+    const W = 1080, H = 1920;
+    const STORY = window.BELLVIEW_N2;
+    window.STORY = STORY;
+    const P1 = window.BELLVIEW_PANELS;
+    const P2 = window.BELLVIEW_N2_PANELS;
+
+    const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('gl-canvas'), antialias: false, preserveDrawingBuffer: true });
+    renderer.setSize(W, H, false); renderer.setPixelRatio(1);
+    renderer.setClearColor('#141C2B', 1);
+
+    const scene = new THREE.Scene();
+    scene.fog = new THREE.Fog('#141C2B', 7, 22);
+    const camera = new THREE.PerspectiveCamera(44, W / H, 0.1, 50);
+
+    const world = window.BELLVIEW_WORLD.createLobbyWorld();
+    scene.add(world.group);
+    if (window.ComicQA) {
+      window.ComicQA.registerSurface('lobbyFloor', world.SURFACES.lobbyFloor);
+      window.ComicQA.registerSurface('deskTop', world.SURFACES.deskTop);
+      window.ComicQA.registerActor('service_bell', world.bellGroup, { surface: 'deskTop', role: 'prop', checkShadow: false, checkCrop: false });
+    }
+
+    const panelCanvas = document.getElementById('panel-canvas');
+    const pCtx = panelCanvas.getContext('2d');
+    const dayWash = document.getElementById('daylight-wash');
+    const rainEl = document.getElementById('rain-overlay');
+    const sceneDim = document.getElementById('scene-dim');
+    const gutterWipe = document.getElementById('gutter-wipe');
+    const hud = document.getElementById('hud');
+    const hudClock = document.getElementById('hud-clock');
+    const hudLoc = document.getElementById('hud-loc');
+    const hudB1 = document.getElementById('hud-b1');
+    const hudB2 = document.getElementById('hud-b2');
+    const choiceModal = document.getElementById('choice-modal');
+    const followPill = document.getElementById('follow-pill');
+    const speakerTag = document.getElementById('speaker-tag');
+    const speakerText = document.getElementById('speaker-text');
+    const capBar = document.getElementById('caption-bar');
+    const capText = document.getElementById('caption-text');
+
+    const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+    const lerp = (a, b, k) => a + (b - a) * k;
+    const smooth = (k) => k * k * (3 - 2 * k);
+    const easeOutBack = (x) => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+    const stripHtml = (s) => (s || '').replace(/<[^>]+>/g, '');
+
+    const WIPE_CENTERS = [4.72, 11.51, 33.80, 44.17, 49.18, 58.64, 65.00];
+    function animateGutters(t) {
+      for (const c of WIPE_CENTERS) {
+        if (Math.abs(t - c) < 0.14) {
+          const p = (t - (c - 0.14)) / 0.28;
+          gutterWipe.style.opacity = 1;
+          gutterWipe.style.transform = `skewX(-12deg) translateX(${lerp(1450, -1450, smooth(p))}px)`;
+          return;
+        }
+      }
+      gutterWipe.style.opacity = 0;
+    }
+
+    function renderAt(t) {
+      panelCanvas.style.display = 'none';
+      sceneDim.style.opacity = 0;
+      dayWash.style.opacity = 0;
+      choiceModal.style.opacity = 0;
+      followPill.style.opacity = 0;
+      rainEl.style.opacity = 0;
+      world.group.visible = false;
+      if (world.fgKeyGroup) world.fgKeyGroup.visible = false;
+      if (world.marenDoorMesh) world.marenDoorMesh.visible = false;
+      if (world.doorRainMesh) world.doorRainMesh.visible = false;
+      if (world.daylightBeam) world.daylightBeam.visible = false;
+      if (world.keyMeshes && world.keyMeshes[11]) world.keyMeshes[11].visible = true;
+      animateGutters(t);
+
+      const shot = STORY.shots.find((s) => t >= s.start && t < s.end) || STORY.shots[STORY.shots.length - 1];
+      const lt = t - shot.start;
+      const sd = Math.max(0.01, shot.end - shot.start);
+      const k = clamp(lt / sd, 0, 1);
+      const is3D = shot.kind === 'daylight_lobby' || shot.kind === 'narrated_dilemma_lobby_n2' || shot.kind === 'choice_modal';
+
+      switch (shot.kind) {
+        case 'branch_b_press_call':       panelCanvas.style.display = 'block'; P2.drawBranchBPressCall(pCtx, W, H, lt, t); break;
+        case 'empty_car_pin':             panelCanvas.style.display = 'block'; P2.drawEmptyCarPin(pCtx, W, H, lt); break;
+        case 'daylight_lobby': {
+          world.group.visible = true;
+          world.setNightMood(false);
+          if (world.daylightBeam) world.daylightBeam.visible = true;
+          renderer.setClearColor('#3D4E66', 1);
+          scene.fog.color.set('#3D4E66');
+          dayWash.style.opacity = 0.78;
+          camera.position.set(lerp(-0.95, -0.45, smooth(k)), lerp(2.55, 2.38, smooth(k)), lerp(6.75, 6.05, smooth(k)));
+          camera.lookAt(-0.55, 1.88, -1.85);
+          break;
+        }
+        case 'folio_1989':                panelCanvas.style.display = 'block'; P2.drawBlueprint1989(pCtx, W, H, lt); break;
+        case 'maren_note_1989':           panelCanvas.style.display = 'block'; P2.drawMarenWarningNote(pCtx, W, H, lt); break;
+        case 'ritual_lock_door':          panelCanvas.style.display = 'block'; P1.drawDoorBoltPanel(pCtx, W, H, lt, t, true); break;
+        case 'ritual_count_keys':         panelCanvas.style.display = 'block'; P1.drawKeyWallPanel(pCtx, W, H, lt, t, 'count'); break;
+        case 'ritual_lamp':               panelCanvas.style.display = 'block'; P1.drawRitualLampPull(pCtx, W, H, lt); break;
+        case 'ritual_ledger_n2':          panelCanvas.style.display = 'block'; P2.drawRitualLedgerN2(pCtx, W, H, lt); break;
+        case 'anomaly_facedown_photo':    panelCanvas.style.display = 'block'; P2.drawFaceDownPhoto(pCtx, W, H, lt); break;
+        case 'dead_air_door_shadow':      panelCanvas.style.display = 'block'; P2.drawDoorMarenShadow(pCtx, W, H, lt, t, false); break;
+        case 'door_maren_voice':          panelCanvas.style.display = 'block'; P2.drawDoorMarenShadow(pCtx, W, H, lt, t, true); break;
+        case 'narrated_dilemma_lobby_n2': {
+          world.group.visible = true; world.setNightMood(false);
+          if (world.marenDoorMesh) world.marenDoorMesh.visible = true;
+          if (world.doorRainMesh) {
+            world.doorRainMesh.visible = true;
+            world.doorRainTex.offset.set(t * 0.14, -t * 1.15);
+          }
+          renderer.setClearColor('#141C2B', 1); scene.fog.color.set('#141C2B');
+          rainEl.style.opacity = 0; // rain strictly clipped to 3D glass door plane!
+          camera.position.set(lerp(-0.35, -0.78, smooth(k)), lerp(2.50, 2.34, smooth(k)), lerp(6.75, 5.95, smooth(k)));
+          camera.lookAt(-0.72, 1.88, -1.9);
+          sceneDim.style.opacity = 0.22;
+          break;
+        }
+        case 'choice_modal': {
+          world.group.visible = true; world.setNightMood(false);
+          renderer.setClearColor('#141C2B', 1); scene.fog.color.set('#141C2B');
+          camera.position.set(Math.sin(t * 0.7) * 0.10, 2.35, 4.9); camera.lookAt(0, 1.85, -1.2);
+          sceneDim.style.opacity = 0.94;
+          const mp = clamp(lt / 0.26, 0, 1);
+          choiceModal.style.opacity = mp;
+          choiceModal.style.transform = `rotate(-1.2deg) scale(${easeOutBack(mp)})`;
+          if (lt >= 1.5) {
+            const fp = clamp((lt - 1.5) / 0.24, 0, 1);
+            followPill.style.opacity = fp;
+            followPill.style.transform = `scale(${easeOutBack(fp)})`;
+          }
+          break;
+        }
+      }
+
+      if (shot.kind !== 'choice_modal') {
+        hud.style.opacity = 1;
+        hudClock.textContent = shot.clock;
+        hudClock.className = 'hud-clock' + (shot.danger ? ' danger' : '');
+        hudLoc.textContent = shot.loc;
+        // Permanent crimson HUD scar: RULE 2: BROKEN stays glowing red ALL NIGHT 2!
+        hudB1.textContent = shot.b1; hudB1.className = 'hud-badge scar';
+        hudB2.textContent = shot.b2; hudB2.className = 'hud-badge' + (shot.danger ? ' alert' : '');
+      } else {
+        hud.style.opacity = 0;
+      }
+
+      const cap = STORY.captions.find((c) => t >= c.s && t < c.e);
+      if (cap) {
+        capBar.style.opacity = 1; capText.innerHTML = cap.html;
+        if (cap.sp) { speakerTag.style.opacity = 1; speakerText.textContent = cap.sp; }
+        else speakerTag.style.opacity = 0;
+      } else {
+        capBar.style.opacity = 0; speakerTag.style.opacity = 0;
+      }
+
+      renderer.render(scene, camera);
+
+      if (window.ComicQA) {
+        window.ComicQA.setFrameState({
+          t, shotId: `s${String(shot.id).padStart(2, '0')}`, label: shot.kind,
+          mode: is3D ? 'threejs_3d' : 'canvas2d_panel', camera, scene,
+          forbiddenVisibleIds: shot.forbiddenVisibleIds || [],
+          captionText: cap ? stripHtml(cap.html) : '',
+          motionDigest: Number((t * 1.93).toFixed(4)),
+        });
+      }
+    }
+
+    window.renderAt = renderAt;
+    window.__ready = true;
+    renderAt(0.8);
+  </script>
+</body>
+</html>

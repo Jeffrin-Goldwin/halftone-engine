@@ -1,0 +1,139 @@
+{
+  "episode": "bellview-night-02",
+  "lockSha256": "c4f6834784cbb6687c79cae2f1704741924cc0be022f882ae29276fba7e81e2c",
+  "narrator_atempo": 1.28,
+  "dialogue": [
+    {
+      "id": "n2_b01",
+      "speaker": "narrator",
+      "character": "narrator",
+      "raw_s": 4.96,
+      "fx": "none",
+      "file": "narrator/n2_b01.wav",
+      "text": "You chose to call the elevator. Rule two is broken.",
+      "pauseAfterSec": 0.6,
+      "start": 0.25
+    },
+    {
+      "id": "n2_b02",
+      "speaker": "narrator",
+      "character": "narrator",
+      "raw_s": 7.6,
+      "fx": "none",
+      "file": "narrator/n2_b02.wav",
+      "text": "The doors slide open. Nobody is inside. Just the brass pin from Maren's tray, wet on the floor.",
+      "pauseAfterSec": 0.85,
+      "start": 4.72
+    },
+    {
+      "id": "n2_b03",
+      "speaker": "narrator",
+      "character": "narrator",
+      "raw_s": 7.2,
+      "fx": "none",
+      "file": "narrator/n2_b03.wav",
+      "text": "Noon finally breaks through the glass. Four oh seven is already back on its hook. You check Maren's ledger.",
+      "pauseAfterSec": 0.55,
+      "start": 11.51
+    },
+    {
+      "id": "n2_b04",
+      "speaker": "narrator",
+      "character": "narrator",
+      "raw_s": 8.96,
+      "fx": "none",
+      "file": "narrator/n2_b04.wav",
+      "text": "Tucked inside is a nineteen eighty-nine blueprint. The Bellview once had thirteen floors. Thirteen is circled in red.",
+      "pauseAfterSec": 0.65,
+      "start": 17.68
+    },
+    {
+      "id": "n2_b05",
+      "speaker": "narrator",
+      "character": "narrator",
+      "raw_s": 9.76,
+      "fx": "none",
+      "file": "narrator/n2_b05.wav",
+      "text": "Beside it, Maren left one warning. Once locked, never open before dawn. Break a rule, and it learns your door.",
+      "pauseAfterSec": 0.85,
+      "start": 25.33
+    },
+    {
+      "id": "n2_b06",
+      "speaker": "narrator",
+      "character": "narrator",
+      "raw_s": 2,
+      "fx": "none",
+      "file": "narrator/n2_b06.wav",
+      "text": "Midnight. Lock the door.",
+      "pauseAfterSec": 0.45,
+      "start": 33.8
+    },
+    {
+      "id": "n2_b07",
+      "speaker": "narrator",
+      "character": "narrator",
+      "raw_s": 2.48,
+      "fx": "none",
+      "file": "narrator/n2_b07.wav",
+      "text": "Twelve brass keys.",
+      "pauseAfterSec": 0.45,
+      "start": 35.81
+    },
+    {
+      "id": "n2_b08",
+      "speaker": "narrator",
+      "character": "narrator",
+      "raw_s": 1.04,
+      "fx": "none",
+      "file": "narrator/n2_b08.wav",
+      "text": "Pull the lamp.",
+      "pauseAfterSec": 0.45,
+      "start": 38.2
+    },
+    {
+      "id": "n2_b09",
+      "speaker": "narrator",
+      "character": "narrator",
+      "raw_s": 4.56,
+      "fx": "none",
+      "file": "narrator/n2_b09.wav",
+      "text": "Log it. Night two. Quiet.",
+      "pauseAfterSec": 1.3,
+      "start": 39.46
+    },
+    {
+      "id": "n2_b10",
+      "speaker": "narrator",
+      "character": "narrator",
+      "raw_s": 5.2,
+      "fx": "none",
+      "file": "narrator/n2_b10.wav",
+      "text": "Two thirty-one a.m. Her photo is face down. Her pin is gone.",
+      "pauseAfterSec": 1,
+      "start": 44.17
+    },
+    {
+      "id": "n2_b12",
+      "speaker": "voice_outside",
+      "character": "little-girl",
+      "raw_s": 4.96,
+      "fx": "outside_glass",
+      "file": "little-girl/n2_b12.wav",
+      "text": "Please, open up. It's Maren. I'm freezing out here.",
+      "pauseAfterSec": 0.7,
+      "start": 52.98
+    },
+    {
+      "id": "n2_b13",
+      "speaker": "narrator",
+      "character": "narrator",
+      "raw_s": 7.44,
+      "fx": "none",
+      "file": "narrator/n2_b13.wav",
+      "text": "Maren wrote, never open before dawn. That's her pin, and her voice. Do you unlock it?",
+      "pauseAfterSec": 0.55,
+      "start": 58.64
+    }
+  ]
+}

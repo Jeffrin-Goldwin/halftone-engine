@@ -1,0 +1,183 @@
+{
+  "episode": "bellview-night-01",
+  "lockSha256": "84c6ec508e22cde868628bcb18e3c13a8eb51da9707485b22c23333fd2fa36a4",
+  "narrator_atempo": 1.28,
+  "dialogue": [
+    {
+      "id": "b01",
+      "speaker": "narrator",
+      "character": "narrator",
+      "raw_s": 6.56,
+      "fx": "none",
+      "file": "narrator/b01.wav",
+      "text": "You took the night desk nobody wanted. Seven nights, twelve keys—never eleven.",
+      "pauseAfterSec": 0.9,
+      "start": 0.25
+    },
+    {
+      "id": "b02",
+      "speaker": "narrator",
+      "character": "narrator",
+      "raw_s": 5.36,
+      "fx": "none",
+      "file": "narrator/b02.wav",
+      "text": "Maren ran this desk for twenty years. Two weeks ago, she vanished.",
+      "pauseAfterSec": 0.8,
+      "start": 6.28
+    },
+    {
+      "id": "b03",
+      "speaker": "narrator",
+      "character": "narrator",
+      "raw_s": 2.48,
+      "fx": "none",
+      "file": "narrator/b03.wav",
+      "text": "Inside the ledger are five rules.",
+      "pauseAfterSec": 0.5,
+      "start": 11.27
+    },
+    {
+      "id": "b04",
+      "speaker": "narrator",
+      "character": "narrator",
+      "raw_s": 4.16,
+      "fx": "none",
+      "file": "narrator/b04.wav",
+      "text": "Rule one: Lock the revolving door at midnight.",
+      "pauseAfterSec": 0.55,
+      "start": 13.71
+    },
+    {
+      "id": "b05",
+      "speaker": "narrator",
+      "character": "narrator",
+      "raw_s": 5.6,
+      "fx": "none",
+      "file": "narrator/b05.wav",
+      "text": "Rule two: Never call the elevator when it sits on an unlit floor.",
+      "pauseAfterSec": 0.55,
+      "start": 17.51
+    },
+    {
+      "id": "b06",
+      "speaker": "narrator",
+      "character": "narrator",
+      "raw_s": 8.4,
+      "fx": "none",
+      "file": "narrator/b06.wav",
+      "text": "Rule three. Room four oh seven was sealed in nineteen eighty-nine. If it calls, don't answer.",
+      "pauseAfterSec": 0.65,
+      "start": 22.44
+    },
+    {
+      "id": "b07",
+      "speaker": "narrator",
+      "character": "narrator",
+      "raw_s": 8.24,
+      "fx": "none",
+      "file": "narrator/b07.wav",
+      "text": "Rule four. Twelve brass keys remain on the board, eleven empty rooms, and sealed four oh seven. Count them at midnight.",
+      "pauseAfterSec": 0.7,
+      "start": 29.65
+    },
+    {
+      "id": "b08",
+      "speaker": "narrator",
+      "character": "narrator",
+      "raw_s": 5.76,
+      "fx": "none",
+      "file": "narrator/b08.wav",
+      "text": "Rule five is scratched out hard, with only faint red ink underneath.",
+      "pauseAfterSec": 1,
+      "start": 36.79
+    },
+    {
+      "id": "b09",
+      "speaker": "narrator",
+      "character": "narrator",
+      "raw_s": 2.48,
+      "fx": "none",
+      "file": "narrator/b09.wav",
+      "text": "Midnight. Lock the door.",
+      "pauseAfterSec": 0.4,
+      "start": 42.24
+    },
+    {
+      "id": "b10",
+      "speaker": "narrator",
+      "character": "narrator",
+      "raw_s": 1.6,
+      "fx": "none",
+      "file": "narrator/b10.wav",
+      "text": "Twelve keys.",
+      "pauseAfterSec": 0.4,
+      "start": 44.58
+    },
+    {
+      "id": "b11a",
+      "speaker": "narrator",
+      "character": "narrator",
+      "raw_s": 1.04,
+      "fx": "none",
+      "file": "narrator/b11a.wav",
+      "text": "Pull the lamp.",
+      "pauseAfterSec": 0.35,
+      "start": 46.23
+    },
+    {
+      "id": "b11b",
+      "speaker": "narrator",
+      "character": "narrator",
+      "raw_s": 3.52,
+      "fx": "none",
+      "file": "narrator/b11b.wav",
+      "text": "Log the night. Night one—quiet.",
+      "pauseAfterSec": 1.6,
+      "start": 47.39
+    },
+    {
+      "id": "b12",
+      "speaker": "narrator",
+      "character": "narrator",
+      "raw_s": 6.32,
+      "fx": "none",
+      "file": "narrator/b12.wav",
+      "text": "Two seventeen a.m. The house phone rings. Line four oh seven.",
+      "pauseAfterSec": 0.9,
+      "start": 51.34
+    },
+    {
+      "id": "b13",
+      "speaker": "narrator",
+      "character": "narrator",
+      "raw_s": 3.2,
+      "fx": "none",
+      "file": "narrator/b13.wav",
+      "text": "You check the wall. Eleven keys.",
+      "pauseAfterSec": 0.95,
+      "start": 57.18
+    },
+    {
+      "id": "b14",
+      "speaker": "narrator",
+      "character": "narrator",
+      "raw_s": 6.64,
+      "fx": "none",
+      "file": "narrator/b14.wav",
+      "text": "Behind you, the elevator stops between twelve and fourteen. Then the phone goes dead.",
+      "pauseAfterSec": 0.45,
+      "start": 60.63
+    },
+    {
+      "id": "b16",
+      "speaker": "voice_407",
+      "character": "mr-rook",
+      "raw_s": 2.72,
+      "fx": "intercom",
+      "file": "mr-rook/b16.wav",
+      "text": "I'm sorry. I dropped my key.",
+      "pauseAfterSec": 0.75,
+      "start": 70.17
+    }
+  ]
+}

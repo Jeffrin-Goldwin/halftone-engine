@@ -1,0 +1,5098 @@
+{
+  "schemaVersion": "1.0.0",
+  "phase": "phase1_storyboard_narration",
+  "episodeId": "night-01",
+  "episodeTitle": "The New Operator (Full Natural Voice Cut)",
+  "generatedAt": "2026-12-27T14:01:43.073Z",
+  "durationSeconds": 123.2,
+  "fps": 24,
+  "animationCadence": "12 FPS on twos inside 24 FPS output",
+  "inputHashes": {
+    "storyConfigHash": "9c54db67adaafea6c47264249b95073e65f629d0c9e445075f87b356e9b75519",
+    "narrationManifestHash": "7b313dda2ae0e653d9ead52cdd9fa056a0d1d6944beaf0300b2c62f5eb4c57ae"
+  },
+  "summary": {
+    "totalScenes": 17,
+    "totalNarrationSegments": 22,
+    "totalStoryEvents": 32,
+    "averageEffectiveScore": 96,
+    "averageConfidence": 0.671,
+    "bandCounts": {
+      "Excellent": 14,
+      "Good": 2,
+      "Needs improvement": 1,
+      "Rejected": 0
+    },
+    "criticalDefectsCount": 0,
+    "cacheHits": 22,
+    "cacheMisses": 0
+  },
+  "readinessGate": {
+    "readyForRender": false,
+    "blockingReasons": [
+      "17 required scene(s) awaiting full visual + continuity validation (Phase 2)."
+    ],
+    "missingCriticalEventIds": [],
+    "unresolvedCriticalVisualDefectIds": [],
+    "criticalContinuityFailureIds": [],
+    "unvalidatedRequiredSceneIds": [
+      "NIGHT_01_S01_STATION_OPEN",
+      "NIGHT_01_S02_ROOK_INTRO",
+      "NIGHT_01_S03_KEY_HANDOFF",
+      "NIGHT_01_S04_LORE_TUNNEL",
+      "NIGHT_01_S05_CONTROL_REVEAL",
+      "NIGHT_01_S06_RULES_1_TO_6",
+      "NIGHT_01_S07_RULE_7_SCRATCH",
+      "NIGHT_01_S08_RITUAL_BOARD",
+      "NIGHT_01_S09_RITUAL_GATE",
+      "NIGHT_01_S10_RITUAL_CRT",
+      "NIGHT_01_S11_RITUAL_LOGBOOK",
+      "NIGHT_01_S12_PLATFORM_ZERO",
+      "NIGHT_01_S13_OVERRIDE_FAIL",
+      "NIGHT_01_S14_TRAIN_ARRIVAL",
+      "NIGHT_01_S15_JUNE_KNOCKS",
+      "NIGHT_01_S16_PA_WELCOME_BACK",
+      "NIGHT_01_S17_VOTE_MODAL"
+    ],
+    "manualOverridesApplied": []
+  },
+  "narrationAnalysis": {
+    "episodeId": "night-01",
+    "manifestHash": "5c551e683a2b69b832b34e3edaefbe9d0c9da9dcd0cc6cb2eecc1899b7a298bb",
+    "totalSegments": 22,
+    "totalEvents": 32,
+    "cacheHits": 22,
+    "cacheMisses": 0,
+    "segments": [
+      {
+        "segmentId": "nar-001",
+        "speaker": "narrator",
+        "start": 0.2,
+        "end": 6.44,
+        "rawText": "Meridian Station closed in 1998. Tonight, a train arrives.",
+        "contentHash": "aa9dc4a90c3b5f831ac6d0380382823c7b77a80d038e9163b883eeb13ff2b1dc",
+        "events": [
+          {
+            "id": "nar-001_e1",
+            "segmentId": "nar-001",
+            "eventIndex": 0,
+            "orderIndex": 0,
+            "start": 0.2,
+            "end": 3.667,
+            "text": "Meridian Station closed in 1998.",
+            "summary": "Meridian Station closed in 1998.",
+            "characters": [],
+            "actions": [
+              "establish"
+            ],
+            "props": [
+              "departure-board"
+            ],
+            "environments": [
+              "meridian-station"
+            ],
+            "emotionalState": "calm",
+            "narrativeImportance": "high",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "nar-001_e1_ev1",
+                "category": "prop",
+                "description": "Story prop \"departure-board\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "nar-001_e1_ev2",
+                "category": "action",
+                "description": "Visual beat depicts action \"establish\".",
+                "required": true
+              },
+              {
+                "id": "nar-001_e1_ev3",
+                "category": "environment",
+                "description": "Scene staging matches environment \"meridian-station\".",
+                "required": true
+              },
+              {
+                "id": "nar-001_e1_ev4",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"calm\".",
+                "required": false
+              }
+            ]
+          },
+          {
+            "id": "nar-001_e2",
+            "segmentId": "nar-001",
+            "eventIndex": 1,
+            "orderIndex": 1,
+            "start": 3.667,
+            "end": 6.44,
+            "text": "Tonight, a train arrives.",
+            "summary": "Tonight, a train arrives.",
+            "characters": [],
+            "actions": [
+              "train_arrive"
+            ],
+            "props": [
+              "train"
+            ],
+            "environments": [],
+            "emotionalState": "calm",
+            "narrativeImportance": "high",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "nar-001_e2_ev1",
+                "category": "prop",
+                "description": "Story prop \"train\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "nar-001_e2_ev2",
+                "category": "action",
+                "description": "Visual beat depicts action \"train_arrive\".",
+                "required": true
+              },
+              {
+                "id": "nar-001_e2_ev3",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"calm\".",
+                "required": false
+              }
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "nar-002",
+        "speaker": "narrator",
+        "start": 6.9,
+        "end": 10.66,
+        "rawText": "Eleven forty-seven PM. First shift.",
+        "contentHash": "d653ab8243b2e42ba3104dd0649558ac264051411dbfe47da6042d4f41eea580",
+        "events": [
+          {
+            "id": "nar-002_e1",
+            "segmentId": "nar-002",
+            "eventIndex": 0,
+            "orderIndex": 2,
+            "start": 6.9,
+            "end": 10.66,
+            "text": "Eleven forty-seven PM. First shift.",
+            "summary": "Eleven forty-seven PM. First shift.",
+            "characters": [
+              "noah"
+            ],
+            "actions": [],
+            "props": [
+              "clock"
+            ],
+            "environments": [],
+            "emotionalState": "calm",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "nar-002_e1_ev1",
+                "category": "character",
+                "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": true
+              },
+              {
+                "id": "nar-002_e1_ev2",
+                "category": "prop",
+                "description": "Story prop \"clock\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "nar-002_e1_ev3",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"calm\".",
+                "required": false
+              }
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "rook-001",
+        "speaker": "mr-rook",
+        "start": 11,
+        "end": 15.24,
+        "rawText": "Whatever happens tonight, do not let the seventh train stop.",
+        "contentHash": "2eb801b750c8df4c1c450780ea5f1b3d0b22a584eb1d3082b40abeb98722954b",
+        "events": [
+          {
+            "id": "rook-001_e1",
+            "segmentId": "rook-001",
+            "eventIndex": 0,
+            "orderIndex": 3,
+            "start": 11,
+            "end": 15.24,
+            "text": "Whatever happens tonight, do not let the seventh train stop.",
+            "summary": "Whatever happens tonight, do not let the seventh train stop.",
+            "characters": [
+              "mr-rook"
+            ],
+            "actions": [
+              "warn"
+            ],
+            "props": [],
+            "environments": [],
+            "emotionalState": "calm",
+            "narrativeImportance": "critical",
+            "isRevelation": true,
+            "requiredVisualEvidence": [
+              {
+                "id": "rook-001_e1_ev1",
+                "category": "character",
+                "description": "Character \"mr-rook\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": true
+              },
+              {
+                "id": "rook-001_e1_ev2",
+                "category": "action",
+                "description": "Visual beat depicts action \"warn\".",
+                "required": true
+              },
+              {
+                "id": "rook-001_e1_ev3",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"calm\".",
+                "required": false
+              }
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "nar-003",
+        "speaker": "narrator",
+        "start": 15.65,
+        "end": 17.81,
+        "rawText": "Stamped with a zero.",
+        "contentHash": "6dbf972d27d2eb36aad7a2015271bd64500851518044ee9a6c24117da51a28c3",
+        "events": [
+          {
+            "id": "nar-003_e1",
+            "segmentId": "nar-003",
+            "eventIndex": 0,
+            "orderIndex": 4,
+            "start": 15.65,
+            "end": 17.81,
+            "text": "Stamped with a zero.",
+            "summary": "Stamped with a zero.",
+            "characters": [],
+            "actions": [
+              "hand_off"
+            ],
+            "props": [
+              "brass-key"
+            ],
+            "environments": [],
+            "emotionalState": "ominous",
+            "narrativeImportance": "critical",
+            "isRevelation": true,
+            "requiredVisualEvidence": [
+              {
+                "id": "nar-003_e1_ev1",
+                "category": "prop",
+                "description": "Story prop \"brass-key\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "nar-003_e1_ev2",
+                "category": "action",
+                "description": "Visual beat depicts action \"hand_off\".",
+                "required": true
+              },
+              {
+                "id": "nar-003_e1_ev3",
+                "category": "text",
+                "description": "Brass key bow visibly stamped with \"0\".",
+                "required": true
+              },
+              {
+                "id": "nar-003_e1_ev4",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"ominous\".",
+                "required": false
+              }
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "nar-004",
+        "speaker": "narrator",
+        "start": 18.5,
+        "end": 28.98,
+        "rawText": "Seven passengers vanished here twenty-eight years ago. No bodies. No explanation. Last month, the city quietly reopened it for overnight test runs.",
+        "contentHash": "b7010b6430794d2f14d404029e6166cb848445f6af795103be730d9de8fc93cd",
+        "events": [
+          {
+            "id": "nar-004_e1",
+            "segmentId": "nar-004",
+            "eventIndex": 0,
+            "orderIndex": 5,
+            "start": 18.5,
+            "end": 23.74,
+            "text": "Seven passengers vanished here twenty-eight years ago. No bodies. No explanation.",
+            "summary": "Seven passengers vanished here twenty-eight years ago. No bodies. No explanation.",
+            "characters": [
+              "passengers"
+            ],
+            "actions": [
+              "pan_tunnel"
+            ],
+            "props": [],
+            "environments": [
+              "meridian-station"
+            ],
+            "emotionalState": "somber",
+            "narrativeImportance": "high",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "nar-004_e1_ev1",
+                "category": "action",
+                "description": "Visual beat depicts action \"pan_tunnel\".",
+                "required": true
+              },
+              {
+                "id": "nar-004_e1_ev2",
+                "category": "environment",
+                "description": "Scene staging matches environment \"meridian-station\".",
+                "required": true
+              },
+              {
+                "id": "nar-004_e1_ev3",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"somber\".",
+                "required": false
+              }
+            ]
+          },
+          {
+            "id": "nar-004_e2",
+            "segmentId": "nar-004",
+            "eventIndex": 1,
+            "orderIndex": 6,
+            "start": 23.74,
+            "end": 28.98,
+            "text": "Last month, the city quietly reopened it for overnight test runs.",
+            "summary": "Last month, the city quietly reopened it for overnight test runs.",
+            "characters": [],
+            "actions": [
+              "pan_tunnel"
+            ],
+            "props": [
+              "departure-board"
+            ],
+            "environments": [
+              "meridian-station"
+            ],
+            "emotionalState": "somber",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "nar-004_e2_ev1",
+                "category": "prop",
+                "description": "Story prop \"departure-board\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "nar-004_e2_ev2",
+                "category": "action",
+                "description": "Visual beat depicts action \"pan_tunnel\".",
+                "required": true
+              },
+              {
+                "id": "nar-004_e2_ev3",
+                "category": "environment",
+                "description": "Scene staging matches environment \"meridian-station\".",
+                "required": true
+              },
+              {
+                "id": "nar-004_e2_ev4",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"somber\".",
+                "required": false
+              }
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "nar-005",
+        "speaker": "narrator",
+        "start": 29.6,
+        "end": 34.16,
+        "rawText": "Beside the monitors, you find a yellowed sheet. Seven rules.",
+        "contentHash": "37713c53c768706352a5be0a4abf3bf58d088b8166207bc3f97b2a473b5a6669",
+        "events": [
+          {
+            "id": "nar-005_e1",
+            "segmentId": "nar-005",
+            "eventIndex": 0,
+            "orderIndex": 7,
+            "start": 29.6,
+            "end": 34.16,
+            "text": "Beside the monitors, you find a yellowed sheet. Seven rules.",
+            "summary": "Beside the monitors, you find a yellowed sheet. Seven rules.",
+            "characters": [
+              "noah"
+            ],
+            "actions": [
+              "find"
+            ],
+            "props": [
+              "rule-sheet",
+              "monitors"
+            ],
+            "environments": [
+              "control-room"
+            ],
+            "emotionalState": "calm",
+            "narrativeImportance": "high",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "nar-005_e1_ev1",
+                "category": "character",
+                "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": true
+              },
+              {
+                "id": "nar-005_e1_ev2",
+                "category": "prop",
+                "description": "Story prop \"rule-sheet\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "nar-005_e1_ev3",
+                "category": "prop",
+                "description": "Story prop \"monitors\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "nar-005_e1_ev4",
+                "category": "action",
+                "description": "Visual beat depicts action \"find\".",
+                "required": true
+              },
+              {
+                "id": "nar-005_e1_ev5",
+                "category": "environment",
+                "description": "Scene staging matches environment \"control-room\".",
+                "required": true
+              },
+              {
+                "id": "nar-005_e1_ev6",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"calm\".",
+                "required": false
+              }
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "nar-006",
+        "speaker": "narrator",
+        "start": 34.8,
+        "end": 38.8,
+        "rawText": "One. Never open the platform gates after midnight.",
+        "contentHash": "2545fbcef07d2b13c454fb1f2cc5153cdd8763b0562f86ff2bdb1831e58ade4e",
+        "events": [
+          {
+            "id": "nar-006_e1",
+            "segmentId": "nar-006",
+            "eventIndex": 0,
+            "orderIndex": 8,
+            "start": 34.8,
+            "end": 38.8,
+            "text": "One. Never open the platform gates after midnight.",
+            "summary": "One. Never open the platform gates after midnight.",
+            "characters": [],
+            "actions": [
+              "display_rules",
+              "read"
+            ],
+            "props": [
+              "rule-sheet"
+            ],
+            "environments": [
+              "control-room"
+            ],
+            "emotionalState": "serious",
+            "narrativeImportance": "high",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "nar-006_e1_ev1",
+                "category": "prop",
+                "description": "Yellowed rule sheet clearly readable on screen with numbered rule highlighted.",
+                "required": true
+              },
+              {
+                "id": "nar-006_e1_ev2",
+                "category": "text",
+                "description": "Rule wording matches narration: \"One. Never open the platform gates after midnight.\"",
+                "required": true
+              }
+            ]
+          }
+        ],
+        "confidence": 0.92,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "nar-007",
+        "speaker": "narrator",
+        "start": 39.15,
+        "end": 43.95,
+        "rawText": "Two. If you hear footsteps behind you, keep walking.",
+        "contentHash": "3d13bcc80e4396352983216c1e6f1e53506b5bbf1e02966cded04450c96c1132",
+        "events": [
+          {
+            "id": "nar-007_e1",
+            "segmentId": "nar-007",
+            "eventIndex": 0,
+            "orderIndex": 9,
+            "start": 39.15,
+            "end": 43.95,
+            "text": "Two. If you hear footsteps behind you, keep walking.",
+            "summary": "Two. If you hear footsteps behind you, keep walking.",
+            "characters": [],
+            "actions": [
+              "display_rules",
+              "read"
+            ],
+            "props": [
+              "rule-sheet"
+            ],
+            "environments": [
+              "control-room"
+            ],
+            "emotionalState": "serious",
+            "narrativeImportance": "high",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "nar-007_e1_ev1",
+                "category": "prop",
+                "description": "Yellowed rule sheet clearly readable on screen with numbered rule highlighted.",
+                "required": true
+              },
+              {
+                "id": "nar-007_e1_ev2",
+                "category": "text",
+                "description": "Rule wording matches narration: \"Two. If you hear footsteps behind you, keep walking.\"",
+                "required": true
+              }
+            ]
+          }
+        ],
+        "confidence": 0.92,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "nar-008",
+        "speaker": "narrator",
+        "start": 44.3,
+        "end": 48.62,
+        "rawText": "Three. Never answer an announcement that uses your name.",
+        "contentHash": "d8e131ad383ab5034139480d77452b9f2549bac907bedbf67eaad92d490f3499",
+        "events": [
+          {
+            "id": "nar-008_e1",
+            "segmentId": "nar-008",
+            "eventIndex": 0,
+            "orderIndex": 10,
+            "start": 44.3,
+            "end": 48.62,
+            "text": "Three. Never answer an announcement that uses your name.",
+            "summary": "Three. Never answer an announcement that uses your name.",
+            "characters": [],
+            "actions": [
+              "display_rules",
+              "read"
+            ],
+            "props": [
+              "rule-sheet"
+            ],
+            "environments": [
+              "control-room"
+            ],
+            "emotionalState": "serious",
+            "narrativeImportance": "high",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "nar-008_e1_ev1",
+                "category": "prop",
+                "description": "Yellowed rule sheet clearly readable on screen with numbered rule highlighted.",
+                "required": true
+              },
+              {
+                "id": "nar-008_e1_ev2",
+                "category": "text",
+                "description": "Rule wording matches narration: \"Three. Never answer an announcement that uses your name.\"",
+                "required": true
+              }
+            ]
+          }
+        ],
+        "confidence": 0.92,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "nar-009",
+        "speaker": "narrator",
+        "start": 48.95,
+        "end": 54.71,
+        "rawText": "Four. If a train arrives with its lights off, do not look into its windows.",
+        "contentHash": "0cb598b75c6db148998d0e1c3b9db5a58786108f59dcb679d63e0f41aaf17a29",
+        "events": [
+          {
+            "id": "nar-009_e1",
+            "segmentId": "nar-009",
+            "eventIndex": 0,
+            "orderIndex": 11,
+            "start": 48.95,
+            "end": 54.71,
+            "text": "Four. If a train arrives with its lights off, do not look into its windows.",
+            "summary": "Four. If a train arrives with its lights off, do not look into its windows.",
+            "characters": [],
+            "actions": [
+              "display_rules",
+              "read"
+            ],
+            "props": [
+              "rule-sheet"
+            ],
+            "environments": [
+              "control-room"
+            ],
+            "emotionalState": "serious",
+            "narrativeImportance": "high",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "nar-009_e1_ev1",
+                "category": "prop",
+                "description": "Yellowed rule sheet clearly readable on screen with numbered rule highlighted.",
+                "required": true
+              },
+              {
+                "id": "nar-009_e1_ev2",
+                "category": "text",
+                "description": "Rule wording matches narration: \"Four. If a train arrives with its lights off, do not look into its windows.\"",
+                "required": true
+              }
+            ]
+          }
+        ],
+        "confidence": 0.92,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "nar-010",
+        "speaker": "narrator",
+        "start": 55.05,
+        "end": 59.61,
+        "rawText": "Five. Never check Platform Four's camera after one AM.",
+        "contentHash": "0393ec4ffba25e9eca67a859851c0795fe6ffef06f2932cd8dfa060b8196a3e1",
+        "events": [
+          {
+            "id": "nar-010_e1",
+            "segmentId": "nar-010",
+            "eventIndex": 0,
+            "orderIndex": 12,
+            "start": 55.05,
+            "end": 59.61,
+            "text": "Five. Never check Platform Four's camera after one AM.",
+            "summary": "Five. Never check Platform Four's camera after one AM.",
+            "characters": [],
+            "actions": [
+              "display_rules",
+              "read"
+            ],
+            "props": [
+              "rule-sheet"
+            ],
+            "environments": [
+              "control-room"
+            ],
+            "emotionalState": "serious",
+            "narrativeImportance": "high",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "nar-010_e1_ev1",
+                "category": "prop",
+                "description": "Yellowed rule sheet clearly readable on screen with numbered rule highlighted.",
+                "required": true
+              },
+              {
+                "id": "nar-010_e1_ev2",
+                "category": "text",
+                "description": "Rule wording matches narration: \"Five. Never check Platform Four's camera after one AM.\"",
+                "required": true
+              }
+            ]
+          }
+        ],
+        "confidence": 0.92,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "nar-011",
+        "speaker": "narrator",
+        "start": 59.95,
+        "end": 65.71,
+        "rawText": "Six. If the board shows zero-zero-zero-zero, shut down the control room.",
+        "contentHash": "7d532b8ebd54554c79f53003faf4627cf92e70a8cc6695f72fbede22a6512dcc",
+        "events": [
+          {
+            "id": "nar-011_e1",
+            "segmentId": "nar-011",
+            "eventIndex": 0,
+            "orderIndex": 13,
+            "start": 59.95,
+            "end": 65.71,
+            "text": "Six. If the board shows zero-zero-zero-zero, shut down the control room.",
+            "summary": "Six. If the board shows zero-zero-zero-zero, shut down the control room.",
+            "characters": [],
+            "actions": [
+              "display_rules",
+              "read"
+            ],
+            "props": [
+              "rule-sheet"
+            ],
+            "environments": [
+              "control-room"
+            ],
+            "emotionalState": "serious",
+            "narrativeImportance": "high",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "nar-011_e1_ev1",
+                "category": "prop",
+                "description": "Yellowed rule sheet clearly readable on screen with numbered rule highlighted.",
+                "required": true
+              },
+              {
+                "id": "nar-011_e1_ev2",
+                "category": "text",
+                "description": "Rule wording matches narration: \"Six. If the board shows zero-zero-zero-zero, shut down the control room.\"",
+                "required": true
+              }
+            ]
+          }
+        ],
+        "confidence": 0.92,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "nar-012",
+        "speaker": "narrator",
+        "start": 66.35,
+        "end": 72.19,
+        "rawText": "The seventh rule was scratched out. Hard. Just faint red ink underneath.",
+        "contentHash": "ce08fcc475705aed03d6a6bca6e18610d054de2efe38e04797d998c342ee92f2",
+        "events": [
+          {
+            "id": "nar-012_e1",
+            "segmentId": "nar-012",
+            "eventIndex": 0,
+            "orderIndex": 14,
+            "start": 66.35,
+            "end": 69.757,
+            "text": "The seventh rule was scratched out. Hard.",
+            "summary": "The seventh rule was scratched out. Hard.",
+            "characters": [],
+            "actions": [
+              "scratch_out"
+            ],
+            "props": [
+              "rule-sheet"
+            ],
+            "environments": [],
+            "emotionalState": "uneasy",
+            "narrativeImportance": "critical",
+            "isRevelation": true,
+            "requiredVisualEvidence": [
+              {
+                "id": "nar-012_e1_ev1",
+                "category": "prop",
+                "description": "Story prop \"rule-sheet\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "nar-012_e1_ev2",
+                "category": "action",
+                "description": "Visual beat depicts action \"scratch_out\".",
+                "required": true
+              },
+              {
+                "id": "nar-012_e1_ev3",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"uneasy\".",
+                "required": false
+              }
+            ]
+          },
+          {
+            "id": "nar-012_e2",
+            "segmentId": "nar-012",
+            "eventIndex": 1,
+            "orderIndex": 15,
+            "start": 69.757,
+            "end": 72.19,
+            "text": "Just faint red ink underneath.",
+            "summary": "Just faint red ink underneath.",
+            "characters": [],
+            "actions": [
+              "reveal_ink"
+            ],
+            "props": [],
+            "environments": [],
+            "emotionalState": "uneasy",
+            "narrativeImportance": "medium",
+            "isRevelation": true,
+            "requiredVisualEvidence": [
+              {
+                "id": "nar-012_e2_ev1",
+                "category": "action",
+                "description": "Visual beat depicts action \"reveal_ink\".",
+                "required": true
+              },
+              {
+                "id": "nar-012_e2_ev2",
+                "category": "lighting",
+                "description": "Faint red-brown ink visible beneath black scratch-out on Rule 7.",
+                "required": true
+              },
+              {
+                "id": "nar-012_e2_ev3",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"uneasy\".",
+                "required": false
+              }
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "nar-013",
+        "speaker": "narrator",
+        "start": 72.85,
+        "end": 76.45,
+        "rawText": "Midnight. Six test runs passed.",
+        "contentHash": "c07b4c5669b30699eb6c17be30032d61cafb9cf2f9c8c255bfc6d8a2d24513ac",
+        "events": [
+          {
+            "id": "nar-013_e1",
+            "segmentId": "nar-013",
+            "eventIndex": 0,
+            "orderIndex": 16,
+            "start": 72.85,
+            "end": 73.57,
+            "text": "Midnight.",
+            "summary": "Midnight.",
+            "characters": [],
+            "actions": [],
+            "props": [
+              "clock"
+            ],
+            "environments": [],
+            "emotionalState": "calm",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "nar-013_e1_ev1",
+                "category": "prop",
+                "description": "Story prop \"clock\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "nar-013_e1_ev2",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"calm\".",
+                "required": false
+              }
+            ]
+          },
+          {
+            "id": "nar-013_e2",
+            "segmentId": "nar-013",
+            "eventIndex": 1,
+            "orderIndex": 17,
+            "start": 73.57,
+            "end": 76.45,
+            "text": "Six test runs passed.",
+            "summary": "Six test runs passed.",
+            "characters": [],
+            "actions": [
+              "pass_tests"
+            ],
+            "props": [
+              "departure-board"
+            ],
+            "environments": [],
+            "emotionalState": "calm",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "nar-013_e2_ev1",
+                "category": "prop",
+                "description": "Story prop \"departure-board\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "nar-013_e2_ev2",
+                "category": "action",
+                "description": "Visual beat depicts action \"pass_tests\".",
+                "required": true
+              },
+              {
+                "id": "nar-013_e2_ev3",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"calm\".",
+                "required": false
+              }
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "nar-014",
+        "speaker": "narrator",
+        "start": 77,
+        "end": 78.76,
+        "rawText": "Lock Gate Four.",
+        "contentHash": "d52ec1a3268f68c36e90cc4ba470a68b98f964abbc5f2bf5ee1b6194148566ce",
+        "events": [
+          {
+            "id": "nar-014_e1",
+            "segmentId": "nar-014",
+            "eventIndex": 0,
+            "orderIndex": 18,
+            "start": 77,
+            "end": 78.76,
+            "text": "Lock Gate Four.",
+            "summary": "Lock Gate Four.",
+            "characters": [],
+            "actions": [
+              "lock_gate"
+            ],
+            "props": [
+              "gate-4"
+            ],
+            "environments": [
+              "gate-4"
+            ],
+            "emotionalState": "calm",
+            "narrativeImportance": "high",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "nar-014_e1_ev1",
+                "category": "prop",
+                "description": "Story prop \"gate-4\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "nar-014_e1_ev2",
+                "category": "action",
+                "description": "Visual beat depicts action \"lock_gate\".",
+                "required": true
+              },
+              {
+                "id": "nar-014_e1_ev3",
+                "category": "environment",
+                "description": "Scene staging matches environment \"gate-4\".",
+                "required": true
+              },
+              {
+                "id": "nar-014_e1_ev4",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"calm\".",
+                "required": false
+              }
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "nar-015",
+        "speaker": "narrator",
+        "start": 79.35,
+        "end": 80.87,
+        "rawText": "Check the empty feeds.",
+        "contentHash": "c663cac6d074cc6a2aaad1d3c4615a80ef726fcf47b2ec53cbab5302fb618961",
+        "events": [
+          {
+            "id": "nar-015_e1",
+            "segmentId": "nar-015",
+            "eventIndex": 0,
+            "orderIndex": 19,
+            "start": 79.35,
+            "end": 80.87,
+            "text": "Check the empty feeds.",
+            "summary": "Check the empty feeds.",
+            "characters": [],
+            "actions": [
+              "check_monitors"
+            ],
+            "props": [
+              "monitors"
+            ],
+            "environments": [
+              "control-room"
+            ],
+            "emotionalState": "calm",
+            "narrativeImportance": "high",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "nar-015_e1_ev1",
+                "category": "prop",
+                "description": "Story prop \"monitors\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "nar-015_e1_ev2",
+                "category": "action",
+                "description": "Visual beat depicts action \"check_monitors\".",
+                "required": true
+              },
+              {
+                "id": "nar-015_e1_ev3",
+                "category": "environment",
+                "description": "Scene staging matches environment \"control-room\".",
+                "required": true
+              },
+              {
+                "id": "nar-015_e1_ev4",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"calm\".",
+                "required": false
+              }
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "nar-016",
+        "speaker": "narrator",
+        "start": 81.5,
+        "end": 85.02,
+        "rawText": "Write it down. Night one. Quiet.",
+        "contentHash": "86394f37a9e70f8fef744d8f48555219269404225bf02758c3a7603fe43b1f68",
+        "events": [
+          {
+            "id": "nar-016_e1",
+            "segmentId": "nar-016",
+            "eventIndex": 0,
+            "orderIndex": 20,
+            "start": 81.5,
+            "end": 85.02,
+            "text": "Write it down. Night one. Quiet.",
+            "summary": "Write it down. Night one. Quiet.",
+            "characters": [],
+            "actions": [
+              "write_log"
+            ],
+            "props": [
+              "logbook"
+            ],
+            "environments": [
+              "control-room"
+            ],
+            "emotionalState": "calm",
+            "narrativeImportance": "high",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "nar-016_e1_ev1",
+                "category": "prop",
+                "description": "Story prop \"logbook\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "nar-016_e1_ev2",
+                "category": "action",
+                "description": "Visual beat depicts action \"write_log\".",
+                "required": true
+              },
+              {
+                "id": "nar-016_e1_ev3",
+                "category": "environment",
+                "description": "Scene staging matches environment \"control-room\".",
+                "required": true
+              },
+              {
+                "id": "nar-016_e1_ev4",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"calm\".",
+                "required": false
+              }
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "nar-017",
+        "speaker": "narrator",
+        "start": 86.05,
+        "end": 91.81,
+        "rawText": "At twelve-sixteen AM, the board flickers. Platform Zero. There is no Platform Zero.",
+        "contentHash": "eac1b32ec6524e99e5cbd4bd46fb2ca538a110316b812b72e5df2a43fa665401",
+        "events": [
+          {
+            "id": "nar-017_e1",
+            "segmentId": "nar-017",
+            "eventIndex": 0,
+            "orderIndex": 21,
+            "start": 86.05,
+            "end": 88.708,
+            "text": "At twelve-sixteen AM, the board flickers.",
+            "summary": "At twelve-sixteen AM, the board flickers.",
+            "characters": [],
+            "actions": [
+              "flicker_board"
+            ],
+            "props": [
+              "departure-board",
+              "clock"
+            ],
+            "environments": [
+              "meridian-station"
+            ],
+            "emotionalState": "tense",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "nar-017_e1_ev1",
+                "category": "prop",
+                "description": "Story prop \"departure-board\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "nar-017_e1_ev2",
+                "category": "prop",
+                "description": "Story prop \"clock\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "nar-017_e1_ev3",
+                "category": "action",
+                "description": "Visual beat depicts action \"flicker_board\".",
+                "required": true
+              },
+              {
+                "id": "nar-017_e1_ev4",
+                "category": "environment",
+                "description": "Scene staging matches environment \"meridian-station\".",
+                "required": true
+              },
+              {
+                "id": "nar-017_e1_ev5",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"tense\".",
+                "required": false
+              }
+            ]
+          },
+          {
+            "id": "nar-017_e2",
+            "segmentId": "nar-017",
+            "eventIndex": 1,
+            "orderIndex": 22,
+            "start": 88.708,
+            "end": 89.594,
+            "text": "Platform Zero.",
+            "summary": "Platform Zero.",
+            "characters": [],
+            "actions": [
+              "display_anomaly"
+            ],
+            "props": [
+              "departure-board"
+            ],
+            "environments": [
+              "platform-zero"
+            ],
+            "emotionalState": "tense",
+            "narrativeImportance": "critical",
+            "isRevelation": true,
+            "requiredVisualEvidence": [
+              {
+                "id": "nar-017_e2_ev1",
+                "category": "prop",
+                "description": "Story prop \"departure-board\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "nar-017_e2_ev2",
+                "category": "action",
+                "description": "Visual beat depicts action \"display_anomaly\".",
+                "required": true
+              },
+              {
+                "id": "nar-017_e2_ev3",
+                "category": "environment",
+                "description": "Scene staging matches environment \"platform-zero\".",
+                "required": true
+              },
+              {
+                "id": "nar-017_e2_ev4",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"tense\".",
+                "required": false
+              }
+            ]
+          },
+          {
+            "id": "nar-017_e3",
+            "segmentId": "nar-017",
+            "eventIndex": 2,
+            "orderIndex": 23,
+            "start": 89.594,
+            "end": 91.81,
+            "text": "There is no Platform Zero.",
+            "summary": "There is no Platform Zero.",
+            "characters": [],
+            "actions": [
+              "display_anomaly"
+            ],
+            "props": [
+              "departure-board"
+            ],
+            "environments": [
+              "platform-zero"
+            ],
+            "emotionalState": "tense",
+            "narrativeImportance": "critical",
+            "isRevelation": true,
+            "requiredVisualEvidence": [
+              {
+                "id": "nar-017_e3_ev1",
+                "category": "prop",
+                "description": "Story prop \"departure-board\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "nar-017_e3_ev2",
+                "category": "action",
+                "description": "Visual beat depicts action \"display_anomaly\".",
+                "required": true
+              },
+              {
+                "id": "nar-017_e3_ev3",
+                "category": "environment",
+                "description": "Scene staging matches environment \"platform-zero\".",
+                "required": true
+              },
+              {
+                "id": "nar-017_e3_ev4",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"tense\".",
+                "required": false
+              }
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "nar-018",
+        "speaker": "narrator",
+        "start": 92.45,
+        "end": 96.53,
+        "rawText": "You slam the pass lever forward. The signal stays red.",
+        "contentHash": "8d415ab85b9c3e0e8799de083330d36510f99cbcef4e50ccf08a0847a6910710",
+        "events": [
+          {
+            "id": "nar-018_e1",
+            "segmentId": "nar-018",
+            "eventIndex": 0,
+            "orderIndex": 24,
+            "start": 92.45,
+            "end": 94.898,
+            "text": "You slam the pass lever forward.",
+            "summary": "You slam the pass lever forward.",
+            "characters": [
+              "noah"
+            ],
+            "actions": [
+              "slam_lever"
+            ],
+            "props": [
+              "pass-lever"
+            ],
+            "environments": [
+              "control-room"
+            ],
+            "emotionalState": "urgent",
+            "narrativeImportance": "critical",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "nar-018_e1_ev1",
+                "category": "character",
+                "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": true
+              },
+              {
+                "id": "nar-018_e1_ev2",
+                "category": "prop",
+                "description": "Story prop \"pass-lever\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "nar-018_e1_ev3",
+                "category": "action",
+                "description": "Visual beat depicts action \"slam_lever\".",
+                "required": true
+              },
+              {
+                "id": "nar-018_e1_ev4",
+                "category": "environment",
+                "description": "Scene staging matches environment \"control-room\".",
+                "required": true
+              },
+              {
+                "id": "nar-018_e1_ev5",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"urgent\".",
+                "required": false
+              }
+            ]
+          },
+          {
+            "id": "nar-018_e2",
+            "segmentId": "nar-018",
+            "eventIndex": 1,
+            "orderIndex": 25,
+            "start": 94.898,
+            "end": 96.53,
+            "text": "The signal stays red.",
+            "summary": "The signal stays red.",
+            "characters": [],
+            "actions": [
+              "override_fail"
+            ],
+            "props": [
+              "signal-lamp"
+            ],
+            "environments": [],
+            "emotionalState": "urgent",
+            "narrativeImportance": "critical",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "nar-018_e2_ev1",
+                "category": "prop",
+                "description": "Story prop \"signal-lamp\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "nar-018_e2_ev2",
+                "category": "action",
+                "description": "Visual beat depicts action \"override_fail\".",
+                "required": true
+              },
+              {
+                "id": "nar-018_e2_ev3",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"urgent\".",
+                "required": false
+              }
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "nar-019",
+        "speaker": "narrator",
+        "start": 97.15,
+        "end": 104.51,
+        "rawText": "The seventh train glides out of the dark. Windows pitch black. No driver. It stops.",
+        "contentHash": "fb187aa8f94cc67e204a88006e7e9430fd92e935c502a18adaa02c3d34461e74",
+        "events": [
+          {
+            "id": "nar-019_e1",
+            "segmentId": "nar-019",
+            "eventIndex": 0,
+            "orderIndex": 26,
+            "start": 97.15,
+            "end": 101.075,
+            "text": "The seventh train glides out of the dark.",
+            "summary": "The seventh train glides out of the dark.",
+            "characters": [],
+            "actions": [
+              "train_arrive"
+            ],
+            "props": [
+              "train"
+            ],
+            "environments": [],
+            "emotionalState": "dread",
+            "narrativeImportance": "critical",
+            "isRevelation": true,
+            "requiredVisualEvidence": [
+              {
+                "id": "nar-019_e1_ev1",
+                "category": "prop",
+                "description": "Story prop \"train\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "nar-019_e1_ev2",
+                "category": "action",
+                "description": "Visual beat depicts action \"train_arrive\".",
+                "required": true
+              },
+              {
+                "id": "nar-019_e1_ev3",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"dread\".",
+                "required": false
+              }
+            ]
+          },
+          {
+            "id": "nar-019_e2",
+            "segmentId": "nar-019",
+            "eventIndex": 1,
+            "orderIndex": 27,
+            "start": 101.075,
+            "end": 103.528,
+            "text": "Windows pitch black. No driver.",
+            "summary": "Windows pitch black. No driver.",
+            "characters": [],
+            "actions": [],
+            "props": [
+              "train-windows",
+              "train"
+            ],
+            "environments": [],
+            "emotionalState": "dread",
+            "narrativeImportance": "critical",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "nar-019_e2_ev1",
+                "category": "prop",
+                "description": "Story prop \"train-windows\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "nar-019_e2_ev2",
+                "category": "prop",
+                "description": "Story prop \"train\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "nar-019_e2_ev3",
+                "category": "lighting",
+                "description": "Train windows appear dark/unlit with no visible driver.",
+                "required": true
+              },
+              {
+                "id": "nar-019_e2_ev4",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"dread\".",
+                "required": false
+              }
+            ]
+          },
+          {
+            "id": "nar-019_e3",
+            "segmentId": "nar-019",
+            "eventIndex": 2,
+            "orderIndex": 28,
+            "start": 103.528,
+            "end": 104.51,
+            "text": "It stops.",
+            "summary": "It stops.",
+            "characters": [],
+            "actions": [
+              "train_stop"
+            ],
+            "props": [
+              "train"
+            ],
+            "environments": [],
+            "emotionalState": "dread",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "nar-019_e3_ev1",
+                "category": "prop",
+                "description": "Story prop \"train\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "nar-019_e3_ev2",
+                "category": "action",
+                "description": "Visual beat depicts action \"train_stop\".",
+                "required": true
+              },
+              {
+                "id": "nar-019_e3_ev3",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"dread\".",
+                "required": false
+              }
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "nar-020",
+        "speaker": "narrator",
+        "start": 105.25,
+        "end": 110.69,
+        "rawText": "The doors slide open. A little girl knocks on the glass. Three times.",
+        "contentHash": "4314d78950669df03ebbb6bafc8b8030817c4a5649551f7e6c310583d5f41bdc",
+        "events": [
+          {
+            "id": "nar-020_e1",
+            "segmentId": "nar-020",
+            "eventIndex": 0,
+            "orderIndex": 29,
+            "start": 105.25,
+            "end": 106.924,
+            "text": "The doors slide open.",
+            "summary": "The doors slide open.",
+            "characters": [],
+            "actions": [
+              "doors_open"
+            ],
+            "props": [
+              "train-doors"
+            ],
+            "environments": [
+              "train-interior"
+            ],
+            "emotionalState": "quiet_dread",
+            "narrativeImportance": "critical",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "nar-020_e1_ev1",
+                "category": "prop",
+                "description": "Story prop \"train-doors\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "nar-020_e1_ev2",
+                "category": "action",
+                "description": "Visual beat depicts action \"doors_open\".",
+                "required": true
+              },
+              {
+                "id": "nar-020_e1_ev3",
+                "category": "environment",
+                "description": "Scene staging matches environment \"train-interior\".",
+                "required": true
+              },
+              {
+                "id": "nar-020_e1_ev4",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"quiet_dread\".",
+                "required": false
+              }
+            ]
+          },
+          {
+            "id": "nar-020_e2",
+            "segmentId": "nar-020",
+            "eventIndex": 1,
+            "orderIndex": 30,
+            "start": 106.924,
+            "end": 110.69,
+            "text": "A little girl knocks on the glass. Three times.",
+            "summary": "A little girl knocks on the glass. Three times.",
+            "characters": [
+              "june"
+            ],
+            "actions": [
+              "knock_glass"
+            ],
+            "props": [
+              "train-windows"
+            ],
+            "environments": [
+              "train-interior"
+            ],
+            "emotionalState": "quiet_dread",
+            "narrativeImportance": "critical",
+            "isRevelation": true,
+            "requiredVisualEvidence": [
+              {
+                "id": "nar-020_e2_ev1",
+                "category": "character",
+                "description": "Character \"june\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": true
+              },
+              {
+                "id": "nar-020_e2_ev2",
+                "category": "prop",
+                "description": "Story prop \"train-windows\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "nar-020_e2_ev3",
+                "category": "action",
+                "description": "Visual beat depicts action \"knock_glass\".",
+                "required": true
+              },
+              {
+                "id": "nar-020_e2_ev4",
+                "category": "environment",
+                "description": "Scene staging matches environment \"train-interior\".",
+                "required": true
+              },
+              {
+                "id": "nar-020_e2_ev5",
+                "category": "action",
+                "description": "Three distinct knock beats visually signaled against carriage glass.",
+                "required": true
+              },
+              {
+                "id": "nar-020_e2_ev6",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"quiet_dread\".",
+                "required": false
+              }
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "pa-001",
+        "speaker": "narrator",
+        "start": 115.4,
+        "end": 116.68,
+        "rawText": "Welcome back, Noah.",
+        "contentHash": "056ac16b9279927c74de6de0c8dc30b278c63a522e094b9b84ee9e9d6a874f04",
+        "events": [
+          {
+            "id": "pa-001_e1",
+            "segmentId": "pa-001",
+            "eventIndex": 0,
+            "orderIndex": 31,
+            "start": 115.4,
+            "end": 116.68,
+            "text": "Welcome back, Noah.",
+            "summary": "Welcome back, Noah.",
+            "characters": [
+              "noah",
+              "station-pa"
+            ],
+            "actions": [
+              "pa_announce"
+            ],
+            "props": [
+              "pa-speaker"
+            ],
+            "environments": [
+              "meridian-station"
+            ],
+            "emotionalState": "eerily_calm",
+            "narrativeImportance": "critical",
+            "isRevelation": true,
+            "requiredVisualEvidence": [
+              {
+                "id": "pa-001_e1_ev1",
+                "category": "character",
+                "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": true
+              },
+              {
+                "id": "pa-001_e1_ev2",
+                "category": "character",
+                "description": "Character \"station-pa\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": false
+              },
+              {
+                "id": "pa-001_e1_ev3",
+                "category": "prop",
+                "description": "Story prop \"pa-speaker\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "pa-001_e1_ev4",
+                "category": "action",
+                "description": "Visual beat depicts action \"pa_announce\".",
+                "required": true
+              },
+              {
+                "id": "pa-001_e1_ev5",
+                "category": "environment",
+                "description": "Scene staging matches environment \"meridian-station\".",
+                "required": true
+              },
+              {
+                "id": "pa-001_e1_ev6",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"eerily_calm\".",
+                "required": false
+              }
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      }
+    ],
+    "events": [
+      {
+        "id": "nar-001_e1",
+        "segmentId": "nar-001",
+        "eventIndex": 0,
+        "orderIndex": 0,
+        "start": 0.2,
+        "end": 3.667,
+        "text": "Meridian Station closed in 1998.",
+        "summary": "Meridian Station closed in 1998.",
+        "characters": [],
+        "actions": [
+          "establish"
+        ],
+        "props": [
+          "departure-board"
+        ],
+        "environments": [
+          "meridian-station"
+        ],
+        "emotionalState": "calm",
+        "narrativeImportance": "high",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "nar-001_e1_ev1",
+            "category": "prop",
+            "description": "Story prop \"departure-board\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "nar-001_e1_ev2",
+            "category": "action",
+            "description": "Visual beat depicts action \"establish\".",
+            "required": true
+          },
+          {
+            "id": "nar-001_e1_ev3",
+            "category": "environment",
+            "description": "Scene staging matches environment \"meridian-station\".",
+            "required": true
+          },
+          {
+            "id": "nar-001_e1_ev4",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"calm\".",
+            "required": false
+          }
+        ]
+      },
+      {
+        "id": "nar-001_e2",
+        "segmentId": "nar-001",
+        "eventIndex": 1,
+        "orderIndex": 1,
+        "start": 3.667,
+        "end": 6.44,
+        "text": "Tonight, a train arrives.",
+        "summary": "Tonight, a train arrives.",
+        "characters": [],
+        "actions": [
+          "train_arrive"
+        ],
+        "props": [
+          "train"
+        ],
+        "environments": [],
+        "emotionalState": "calm",
+        "narrativeImportance": "high",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "nar-001_e2_ev1",
+            "category": "prop",
+            "description": "Story prop \"train\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "nar-001_e2_ev2",
+            "category": "action",
+            "description": "Visual beat depicts action \"train_arrive\".",
+            "required": true
+          },
+          {
+            "id": "nar-001_e2_ev3",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"calm\".",
+            "required": false
+          }
+        ]
+      },
+      {
+        "id": "nar-002_e1",
+        "segmentId": "nar-002",
+        "eventIndex": 0,
+        "orderIndex": 2,
+        "start": 6.9,
+        "end": 10.66,
+        "text": "Eleven forty-seven PM. First shift.",
+        "summary": "Eleven forty-seven PM. First shift.",
+        "characters": [
+          "noah"
+        ],
+        "actions": [],
+        "props": [
+          "clock"
+        ],
+        "environments": [],
+        "emotionalState": "calm",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "nar-002_e1_ev1",
+            "category": "character",
+            "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": true
+          },
+          {
+            "id": "nar-002_e1_ev2",
+            "category": "prop",
+            "description": "Story prop \"clock\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "nar-002_e1_ev3",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"calm\".",
+            "required": false
+          }
+        ]
+      },
+      {
+        "id": "rook-001_e1",
+        "segmentId": "rook-001",
+        "eventIndex": 0,
+        "orderIndex": 3,
+        "start": 11,
+        "end": 15.24,
+        "text": "Whatever happens tonight, do not let the seventh train stop.",
+        "summary": "Whatever happens tonight, do not let the seventh train stop.",
+        "characters": [
+          "mr-rook"
+        ],
+        "actions": [
+          "warn"
+        ],
+        "props": [],
+        "environments": [],
+        "emotionalState": "calm",
+        "narrativeImportance": "critical",
+        "isRevelation": true,
+        "requiredVisualEvidence": [
+          {
+            "id": "rook-001_e1_ev1",
+            "category": "character",
+            "description": "Character \"mr-rook\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": true
+          },
+          {
+            "id": "rook-001_e1_ev2",
+            "category": "action",
+            "description": "Visual beat depicts action \"warn\".",
+            "required": true
+          },
+          {
+            "id": "rook-001_e1_ev3",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"calm\".",
+            "required": false
+          }
+        ]
+      },
+      {
+        "id": "nar-003_e1",
+        "segmentId": "nar-003",
+        "eventIndex": 0,
+        "orderIndex": 4,
+        "start": 15.65,
+        "end": 17.81,
+        "text": "Stamped with a zero.",
+        "summary": "Stamped with a zero.",
+        "characters": [],
+        "actions": [
+          "hand_off"
+        ],
+        "props": [
+          "brass-key"
+        ],
+        "environments": [],
+        "emotionalState": "ominous",
+        "narrativeImportance": "critical",
+        "isRevelation": true,
+        "requiredVisualEvidence": [
+          {
+            "id": "nar-003_e1_ev1",
+            "category": "prop",
+            "description": "Story prop \"brass-key\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "nar-003_e1_ev2",
+            "category": "action",
+            "description": "Visual beat depicts action \"hand_off\".",
+            "required": true
+          },
+          {
+            "id": "nar-003_e1_ev3",
+            "category": "text",
+            "description": "Brass key bow visibly stamped with \"0\".",
+            "required": true
+          },
+          {
+            "id": "nar-003_e1_ev4",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"ominous\".",
+            "required": false
+          }
+        ]
+      },
+      {
+        "id": "nar-004_e1",
+        "segmentId": "nar-004",
+        "eventIndex": 0,
+        "orderIndex": 5,
+        "start": 18.5,
+        "end": 23.74,
+        "text": "Seven passengers vanished here twenty-eight years ago. No bodies. No explanation.",
+        "summary": "Seven passengers vanished here twenty-eight years ago. No bodies. No explanation.",
+        "characters": [
+          "passengers"
+        ],
+        "actions": [
+          "pan_tunnel"
+        ],
+        "props": [],
+        "environments": [
+          "meridian-station"
+        ],
+        "emotionalState": "somber",
+        "narrativeImportance": "high",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "nar-004_e1_ev1",
+            "category": "action",
+            "description": "Visual beat depicts action \"pan_tunnel\".",
+            "required": true
+          },
+          {
+            "id": "nar-004_e1_ev2",
+            "category": "environment",
+            "description": "Scene staging matches environment \"meridian-station\".",
+            "required": true
+          },
+          {
+            "id": "nar-004_e1_ev3",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"somber\".",
+            "required": false
+          }
+        ]
+      },
+      {
+        "id": "nar-004_e2",
+        "segmentId": "nar-004",
+        "eventIndex": 1,
+        "orderIndex": 6,
+        "start": 23.74,
+        "end": 28.98,
+        "text": "Last month, the city quietly reopened it for overnight test runs.",
+        "summary": "Last month, the city quietly reopened it for overnight test runs.",
+        "characters": [],
+        "actions": [
+          "pan_tunnel"
+        ],
+        "props": [
+          "departure-board"
+        ],
+        "environments": [
+          "meridian-station"
+        ],
+        "emotionalState": "somber",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "nar-004_e2_ev1",
+            "category": "prop",
+            "description": "Story prop \"departure-board\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "nar-004_e2_ev2",
+            "category": "action",
+            "description": "Visual beat depicts action \"pan_tunnel\".",
+            "required": true
+          },
+          {
+            "id": "nar-004_e2_ev3",
+            "category": "environment",
+            "description": "Scene staging matches environment \"meridian-station\".",
+            "required": true
+          },
+          {
+            "id": "nar-004_e2_ev4",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"somber\".",
+            "required": false
+          }
+        ]
+      },
+      {
+        "id": "nar-005_e1",
+        "segmentId": "nar-005",
+        "eventIndex": 0,
+        "orderIndex": 7,
+        "start": 29.6,
+        "end": 34.16,
+        "text": "Beside the monitors, you find a yellowed sheet. Seven rules.",
+        "summary": "Beside the monitors, you find a yellowed sheet. Seven rules.",
+        "characters": [
+          "noah"
+        ],
+        "actions": [
+          "find"
+        ],
+        "props": [
+          "rule-sheet",
+          "monitors"
+        ],
+        "environments": [
+          "control-room"
+        ],
+        "emotionalState": "calm",
+        "narrativeImportance": "high",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "nar-005_e1_ev1",
+            "category": "character",
+            "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": true
+          },
+          {
+            "id": "nar-005_e1_ev2",
+            "category": "prop",
+            "description": "Story prop \"rule-sheet\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "nar-005_e1_ev3",
+            "category": "prop",
+            "description": "Story prop \"monitors\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "nar-005_e1_ev4",
+            "category": "action",
+            "description": "Visual beat depicts action \"find\".",
+            "required": true
+          },
+          {
+            "id": "nar-005_e1_ev5",
+            "category": "environment",
+            "description": "Scene staging matches environment \"control-room\".",
+            "required": true
+          },
+          {
+            "id": "nar-005_e1_ev6",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"calm\".",
+            "required": false
+          }
+        ]
+      },
+      {
+        "id": "nar-006_e1",
+        "segmentId": "nar-006",
+        "eventIndex": 0,
+        "orderIndex": 8,
+        "start": 34.8,
+        "end": 38.8,
+        "text": "One. Never open the platform gates after midnight.",
+        "summary": "One. Never open the platform gates after midnight.",
+        "characters": [],
+        "actions": [
+          "display_rules",
+          "read"
+        ],
+        "props": [
+          "rule-sheet"
+        ],
+        "environments": [
+          "control-room"
+        ],
+        "emotionalState": "serious",
+        "narrativeImportance": "high",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "nar-006_e1_ev1",
+            "category": "prop",
+            "description": "Yellowed rule sheet clearly readable on screen with numbered rule highlighted.",
+            "required": true
+          },
+          {
+            "id": "nar-006_e1_ev2",
+            "category": "text",
+            "description": "Rule wording matches narration: \"One. Never open the platform gates after midnight.\"",
+            "required": true
+          }
+        ]
+      },
+      {
+        "id": "nar-007_e1",
+        "segmentId": "nar-007",
+        "eventIndex": 0,
+        "orderIndex": 9,
+        "start": 39.15,
+        "end": 43.95,
+        "text": "Two. If you hear footsteps behind you, keep walking.",
+        "summary": "Two. If you hear footsteps behind you, keep walking.",
+        "characters": [],
+        "actions": [
+          "display_rules",
+          "read"
+        ],
+        "props": [
+          "rule-sheet"
+        ],
+        "environments": [
+          "control-room"
+        ],
+        "emotionalState": "serious",
+        "narrativeImportance": "high",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "nar-007_e1_ev1",
+            "category": "prop",
+            "description": "Yellowed rule sheet clearly readable on screen with numbered rule highlighted.",
+            "required": true
+          },
+          {
+            "id": "nar-007_e1_ev2",
+            "category": "text",
+            "description": "Rule wording matches narration: \"Two. If you hear footsteps behind you, keep walking.\"",
+            "required": true
+          }
+        ]
+      },
+      {
+        "id": "nar-008_e1",
+        "segmentId": "nar-008",
+        "eventIndex": 0,
+        "orderIndex": 10,
+        "start": 44.3,
+        "end": 48.62,
+        "text": "Three. Never answer an announcement that uses your name.",
+        "summary": "Three. Never answer an announcement that uses your name.",
+        "characters": [],
+        "actions": [
+          "display_rules",
+          "read"
+        ],
+        "props": [
+          "rule-sheet"
+        ],
+        "environments": [
+          "control-room"
+        ],
+        "emotionalState": "serious",
+        "narrativeImportance": "high",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "nar-008_e1_ev1",
+            "category": "prop",
+            "description": "Yellowed rule sheet clearly readable on screen with numbered rule highlighted.",
+            "required": true
+          },
+          {
+            "id": "nar-008_e1_ev2",
+            "category": "text",
+            "description": "Rule wording matches narration: \"Three. Never answer an announcement that uses your name.\"",
+            "required": true
+          }
+        ]
+      },
+      {
+        "id": "nar-009_e1",
+        "segmentId": "nar-009",
+        "eventIndex": 0,
+        "orderIndex": 11,
+        "start": 48.95,
+        "end": 54.71,
+        "text": "Four. If a train arrives with its lights off, do not look into its windows.",
+        "summary": "Four. If a train arrives with its lights off, do not look into its windows.",
+        "characters": [],
+        "actions": [
+          "display_rules",
+          "read"
+        ],
+        "props": [
+          "rule-sheet"
+        ],
+        "environments": [
+          "control-room"
+        ],
+        "emotionalState": "serious",
+        "narrativeImportance": "high",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "nar-009_e1_ev1",
+            "category": "prop",
+            "description": "Yellowed rule sheet clearly readable on screen with numbered rule highlighted.",
+            "required": true
+          },
+          {
+            "id": "nar-009_e1_ev2",
+            "category": "text",
+            "description": "Rule wording matches narration: \"Four. If a train arrives with its lights off, do not look into its windows.\"",
+            "required": true
+          }
+        ]
+      },
+      {
+        "id": "nar-010_e1",
+        "segmentId": "nar-010",
+        "eventIndex": 0,
+        "orderIndex": 12,
+        "start": 55.05,
+        "end": 59.61,
+        "text": "Five. Never check Platform Four's camera after one AM.",
+        "summary": "Five. Never check Platform Four's camera after one AM.",
+        "characters": [],
+        "actions": [
+          "display_rules",
+          "read"
+        ],
+        "props": [
+          "rule-sheet"
+        ],
+        "environments": [
+          "control-room"
+        ],
+        "emotionalState": "serious",
+        "narrativeImportance": "high",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "nar-010_e1_ev1",
+            "category": "prop",
+            "description": "Yellowed rule sheet clearly readable on screen with numbered rule highlighted.",
+            "required": true
+          },
+          {
+            "id": "nar-010_e1_ev2",
+            "category": "text",
+            "description": "Rule wording matches narration: \"Five. Never check Platform Four's camera after one AM.\"",
+            "required": true
+          }
+        ]
+      },
+      {
+        "id": "nar-011_e1",
+        "segmentId": "nar-011",
+        "eventIndex": 0,
+        "orderIndex": 13,
+        "start": 59.95,
+        "end": 65.71,
+        "text": "Six. If the board shows zero-zero-zero-zero, shut down the control room.",
+        "summary": "Six. If the board shows zero-zero-zero-zero, shut down the control room.",
+        "characters": [],
+        "actions": [
+          "display_rules",
+          "read"
+        ],
+        "props": [
+          "rule-sheet"
+        ],
+        "environments": [
+          "control-room"
+        ],
+        "emotionalState": "serious",
+        "narrativeImportance": "high",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "nar-011_e1_ev1",
+            "category": "prop",
+            "description": "Yellowed rule sheet clearly readable on screen with numbered rule highlighted.",
+            "required": true
+          },
+          {
+            "id": "nar-011_e1_ev2",
+            "category": "text",
+            "description": "Rule wording matches narration: \"Six. If the board shows zero-zero-zero-zero, shut down the control room.\"",
+            "required": true
+          }
+        ]
+      },
+      {
+        "id": "nar-012_e1",
+        "segmentId": "nar-012",
+        "eventIndex": 0,
+        "orderIndex": 14,
+        "start": 66.35,
+        "end": 69.757,
+        "text": "The seventh rule was scratched out. Hard.",
+        "summary": "The seventh rule was scratched out. Hard.",
+        "characters": [],
+        "actions": [
+          "scratch_out"
+        ],
+        "props": [
+          "rule-sheet"
+        ],
+        "environments": [],
+        "emotionalState": "uneasy",
+        "narrativeImportance": "critical",
+        "isRevelation": true,
+        "requiredVisualEvidence": [
+          {
+            "id": "nar-012_e1_ev1",
+            "category": "prop",
+            "description": "Story prop \"rule-sheet\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "nar-012_e1_ev2",
+            "category": "action",
+            "description": "Visual beat depicts action \"scratch_out\".",
+            "required": true
+          },
+          {
+            "id": "nar-012_e1_ev3",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"uneasy\".",
+            "required": false
+          }
+        ]
+      },
+      {
+        "id": "nar-012_e2",
+        "segmentId": "nar-012",
+        "eventIndex": 1,
+        "orderIndex": 15,
+        "start": 69.757,
+        "end": 72.19,
+        "text": "Just faint red ink underneath.",
+        "summary": "Just faint red ink underneath.",
+        "characters": [],
+        "actions": [
+          "reveal_ink"
+        ],
+        "props": [],
+        "environments": [],
+        "emotionalState": "uneasy",
+        "narrativeImportance": "medium",
+        "isRevelation": true,
+        "requiredVisualEvidence": [
+          {
+            "id": "nar-012_e2_ev1",
+            "category": "action",
+            "description": "Visual beat depicts action \"reveal_ink\".",
+            "required": true
+          },
+          {
+            "id": "nar-012_e2_ev2",
+            "category": "lighting",
+            "description": "Faint red-brown ink visible beneath black scratch-out on Rule 7.",
+            "required": true
+          },
+          {
+            "id": "nar-012_e2_ev3",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"uneasy\".",
+            "required": false
+          }
+        ]
+      },
+      {
+        "id": "nar-013_e1",
+        "segmentId": "nar-013",
+        "eventIndex": 0,
+        "orderIndex": 16,
+        "start": 72.85,
+        "end": 73.57,
+        "text": "Midnight.",
+        "summary": "Midnight.",
+        "characters": [],
+        "actions": [],
+        "props": [
+          "clock"
+        ],
+        "environments": [],
+        "emotionalState": "calm",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "nar-013_e1_ev1",
+            "category": "prop",
+            "description": "Story prop \"clock\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "nar-013_e1_ev2",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"calm\".",
+            "required": false
+          }
+        ]
+      },
+      {
+        "id": "nar-013_e2",
+        "segmentId": "nar-013",
+        "eventIndex": 1,
+        "orderIndex": 17,
+        "start": 73.57,
+        "end": 76.45,
+        "text": "Six test runs passed.",
+        "summary": "Six test runs passed.",
+        "characters": [],
+        "actions": [
+          "pass_tests"
+        ],
+        "props": [
+          "departure-board"
+        ],
+        "environments": [],
+        "emotionalState": "calm",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "nar-013_e2_ev1",
+            "category": "prop",
+            "description": "Story prop \"departure-board\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "nar-013_e2_ev2",
+            "category": "action",
+            "description": "Visual beat depicts action \"pass_tests\".",
+            "required": true
+          },
+          {
+            "id": "nar-013_e2_ev3",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"calm\".",
+            "required": false
+          }
+        ]
+      },
+      {
+        "id": "nar-014_e1",
+        "segmentId": "nar-014",
+        "eventIndex": 0,
+        "orderIndex": 18,
+        "start": 77,
+        "end": 78.76,
+        "text": "Lock Gate Four.",
+        "summary": "Lock Gate Four.",
+        "characters": [],
+        "actions": [
+          "lock_gate"
+        ],
+        "props": [
+          "gate-4"
+        ],
+        "environments": [
+          "gate-4"
+        ],
+        "emotionalState": "calm",
+        "narrativeImportance": "high",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "nar-014_e1_ev1",
+            "category": "prop",
+            "description": "Story prop \"gate-4\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "nar-014_e1_ev2",
+            "category": "action",
+            "description": "Visual beat depicts action \"lock_gate\".",
+            "required": true
+          },
+          {
+            "id": "nar-014_e1_ev3",
+            "category": "environment",
+            "description": "Scene staging matches environment \"gate-4\".",
+            "required": true
+          },
+          {
+            "id": "nar-014_e1_ev4",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"calm\".",
+            "required": false
+          }
+        ]
+      },
+      {
+        "id": "nar-015_e1",
+        "segmentId": "nar-015",
+        "eventIndex": 0,
+        "orderIndex": 19,
+        "start": 79.35,
+        "end": 80.87,
+        "text": "Check the empty feeds.",
+        "summary": "Check the empty feeds.",
+        "characters": [],
+        "actions": [
+          "check_monitors"
+        ],
+        "props": [
+          "monitors"
+        ],
+        "environments": [
+          "control-room"
+        ],
+        "emotionalState": "calm",
+        "narrativeImportance": "high",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "nar-015_e1_ev1",
+            "category": "prop",
+            "description": "Story prop \"monitors\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "nar-015_e1_ev2",
+            "category": "action",
+            "description": "Visual beat depicts action \"check_monitors\".",
+            "required": true
+          },
+          {
+            "id": "nar-015_e1_ev3",
+            "category": "environment",
+            "description": "Scene staging matches environment \"control-room\".",
+            "required": true
+          },
+          {
+            "id": "nar-015_e1_ev4",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"calm\".",
+            "required": false
+          }
+        ]
+      },
+      {
+        "id": "nar-016_e1",
+        "segmentId": "nar-016",
+        "eventIndex": 0,
+        "orderIndex": 20,
+        "start": 81.5,
+        "end": 85.02,
+        "text": "Write it down. Night one. Quiet.",
+        "summary": "Write it down. Night one. Quiet.",
+        "characters": [],
+        "actions": [
+          "write_log"
+        ],
+        "props": [
+          "logbook"
+        ],
+        "environments": [
+          "control-room"
+        ],
+        "emotionalState": "calm",
+        "narrativeImportance": "high",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "nar-016_e1_ev1",
+            "category": "prop",
+            "description": "Story prop \"logbook\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "nar-016_e1_ev2",
+            "category": "action",
+            "description": "Visual beat depicts action \"write_log\".",
+            "required": true
+          },
+          {
+            "id": "nar-016_e1_ev3",
+            "category": "environment",
+            "description": "Scene staging matches environment \"control-room\".",
+            "required": true
+          },
+          {
+            "id": "nar-016_e1_ev4",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"calm\".",
+            "required": false
+          }
+        ]
+      },
+      {
+        "id": "nar-017_e1",
+        "segmentId": "nar-017",
+        "eventIndex": 0,
+        "orderIndex": 21,
+        "start": 86.05,
+        "end": 88.708,
+        "text": "At twelve-sixteen AM, the board flickers.",
+        "summary": "At twelve-sixteen AM, the board flickers.",
+        "characters": [],
+        "actions": [
+          "flicker_board"
+        ],
+        "props": [
+          "departure-board",
+          "clock"
+        ],
+        "environments": [
+          "meridian-station"
+        ],
+        "emotionalState": "tense",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "nar-017_e1_ev1",
+            "category": "prop",
+            "description": "Story prop \"departure-board\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "nar-017_e1_ev2",
+            "category": "prop",
+            "description": "Story prop \"clock\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "nar-017_e1_ev3",
+            "category": "action",
+            "description": "Visual beat depicts action \"flicker_board\".",
+            "required": true
+          },
+          {
+            "id": "nar-017_e1_ev4",
+            "category": "environment",
+            "description": "Scene staging matches environment \"meridian-station\".",
+            "required": true
+          },
+          {
+            "id": "nar-017_e1_ev5",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"tense\".",
+            "required": false
+          }
+        ]
+      },
+      {
+        "id": "nar-017_e2",
+        "segmentId": "nar-017",
+        "eventIndex": 1,
+        "orderIndex": 22,
+        "start": 88.708,
+        "end": 89.594,
+        "text": "Platform Zero.",
+        "summary": "Platform Zero.",
+        "characters": [],
+        "actions": [
+          "display_anomaly"
+        ],
+        "props": [
+          "departure-board"
+        ],
+        "environments": [
+          "platform-zero"
+        ],
+        "emotionalState": "tense",
+        "narrativeImportance": "critical",
+        "isRevelation": true,
+        "requiredVisualEvidence": [
+          {
+            "id": "nar-017_e2_ev1",
+            "category": "prop",
+            "description": "Story prop \"departure-board\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "nar-017_e2_ev2",
+            "category": "action",
+            "description": "Visual beat depicts action \"display_anomaly\".",
+            "required": true
+          },
+          {
+            "id": "nar-017_e2_ev3",
+            "category": "environment",
+            "description": "Scene staging matches environment \"platform-zero\".",
+            "required": true
+          },
+          {
+            "id": "nar-017_e2_ev4",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"tense\".",
+            "required": false
+          }
+        ]
+      },
+      {
+        "id": "nar-017_e3",
+        "segmentId": "nar-017",
+        "eventIndex": 2,
+        "orderIndex": 23,
+        "start": 89.594,
+        "end": 91.81,
+        "text": "There is no Platform Zero.",
+        "summary": "There is no Platform Zero.",
+        "characters": [],
+        "actions": [
+          "display_anomaly"
+        ],
+        "props": [
+          "departure-board"
+        ],
+        "environments": [
+          "platform-zero"
+        ],
+        "emotionalState": "tense",
+        "narrativeImportance": "critical",
+        "isRevelation": true,
+        "requiredVisualEvidence": [
+          {
+            "id": "nar-017_e3_ev1",
+            "category": "prop",
+            "description": "Story prop \"departure-board\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "nar-017_e3_ev2",
+            "category": "action",
+            "description": "Visual beat depicts action \"display_anomaly\".",
+            "required": true
+          },
+          {
+            "id": "nar-017_e3_ev3",
+            "category": "environment",
+            "description": "Scene staging matches environment \"platform-zero\".",
+            "required": true
+          },
+          {
+            "id": "nar-017_e3_ev4",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"tense\".",
+            "required": false
+          }
+        ]
+      },
+      {
+        "id": "nar-018_e1",
+        "segmentId": "nar-018",
+        "eventIndex": 0,
+        "orderIndex": 24,
+        "start": 92.45,
+        "end": 94.898,
+        "text": "You slam the pass lever forward.",
+        "summary": "You slam the pass lever forward.",
+        "characters": [
+          "noah"
+        ],
+        "actions": [
+          "slam_lever"
+        ],
+        "props": [
+          "pass-lever"
+        ],
+        "environments": [
+          "control-room"
+        ],
+        "emotionalState": "urgent",
+        "narrativeImportance": "critical",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "nar-018_e1_ev1",
+            "category": "character",
+            "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": true
+          },
+          {
+            "id": "nar-018_e1_ev2",
+            "category": "prop",
+            "description": "Story prop \"pass-lever\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "nar-018_e1_ev3",
+            "category": "action",
+            "description": "Visual beat depicts action \"slam_lever\".",
+            "required": true
+          },
+          {
+            "id": "nar-018_e1_ev4",
+            "category": "environment",
+            "description": "Scene staging matches environment \"control-room\".",
+            "required": true
+          },
+          {
+            "id": "nar-018_e1_ev5",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"urgent\".",
+            "required": false
+          }
+        ]
+      },
+      {
+        "id": "nar-018_e2",
+        "segmentId": "nar-018",
+        "eventIndex": 1,
+        "orderIndex": 25,
+        "start": 94.898,
+        "end": 96.53,
+        "text": "The signal stays red.",
+        "summary": "The signal stays red.",
+        "characters": [],
+        "actions": [
+          "override_fail"
+        ],
+        "props": [
+          "signal-lamp"
+        ],
+        "environments": [],
+        "emotionalState": "urgent",
+        "narrativeImportance": "critical",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "nar-018_e2_ev1",
+            "category": "prop",
+            "description": "Story prop \"signal-lamp\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "nar-018_e2_ev2",
+            "category": "action",
+            "description": "Visual beat depicts action \"override_fail\".",
+            "required": true
+          },
+          {
+            "id": "nar-018_e2_ev3",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"urgent\".",
+            "required": false
+          }
+        ]
+      },
+      {
+        "id": "nar-019_e1",
+        "segmentId": "nar-019",
+        "eventIndex": 0,
+        "orderIndex": 26,
+        "start": 97.15,
+        "end": 101.075,
+        "text": "The seventh train glides out of the dark.",
+        "summary": "The seventh train glides out of the dark.",
+        "characters": [],
+        "actions": [
+          "train_arrive"
+        ],
+        "props": [
+          "train"
+        ],
+        "environments": [],
+        "emotionalState": "dread",
+        "narrativeImportance": "critical",
+        "isRevelation": true,
+        "requiredVisualEvidence": [
+          {
+            "id": "nar-019_e1_ev1",
+            "category": "prop",
+            "description": "Story prop \"train\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "nar-019_e1_ev2",
+            "category": "action",
+            "description": "Visual beat depicts action \"train_arrive\".",
+            "required": true
+          },
+          {
+            "id": "nar-019_e1_ev3",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"dread\".",
+            "required": false
+          }
+        ]
+      },
+      {
+        "id": "nar-019_e2",
+        "segmentId": "nar-019",
+        "eventIndex": 1,
+        "orderIndex": 27,
+        "start": 101.075,
+        "end": 103.528,
+        "text": "Windows pitch black. No driver.",
+        "summary": "Windows pitch black. No driver.",
+        "characters": [],
+        "actions": [],
+        "props": [
+          "train-windows",
+          "train"
+        ],
+        "environments": [],
+        "emotionalState": "dread",
+        "narrativeImportance": "critical",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "nar-019_e2_ev1",
+            "category": "prop",
+            "description": "Story prop \"train-windows\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "nar-019_e2_ev2",
+            "category": "prop",
+            "description": "Story prop \"train\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "nar-019_e2_ev3",
+            "category": "lighting",
+            "description": "Train windows appear dark/unlit with no visible driver.",
+            "required": true
+          },
+          {
+            "id": "nar-019_e2_ev4",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"dread\".",
+            "required": false
+          }
+        ]
+      },
+      {
+        "id": "nar-019_e3",
+        "segmentId": "nar-019",
+        "eventIndex": 2,
+        "orderIndex": 28,
+        "start": 103.528,
+        "end": 104.51,
+        "text": "It stops.",
+        "summary": "It stops.",
+        "characters": [],
+        "actions": [
+          "train_stop"
+        ],
+        "props": [
+          "train"
+        ],
+        "environments": [],
+        "emotionalState": "dread",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "nar-019_e3_ev1",
+            "category": "prop",
+            "description": "Story prop \"train\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "nar-019_e3_ev2",
+            "category": "action",
+            "description": "Visual beat depicts action \"train_stop\".",
+            "required": true
+          },
+          {
+            "id": "nar-019_e3_ev3",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"dread\".",
+            "required": false
+          }
+        ]
+      },
+      {
+        "id": "nar-020_e1",
+        "segmentId": "nar-020",
+        "eventIndex": 0,
+        "orderIndex": 29,
+        "start": 105.25,
+        "end": 106.924,
+        "text": "The doors slide open.",
+        "summary": "The doors slide open.",
+        "characters": [],
+        "actions": [
+          "doors_open"
+        ],
+        "props": [
+          "train-doors"
+        ],
+        "environments": [
+          "train-interior"
+        ],
+        "emotionalState": "quiet_dread",
+        "narrativeImportance": "critical",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "nar-020_e1_ev1",
+            "category": "prop",
+            "description": "Story prop \"train-doors\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "nar-020_e1_ev2",
+            "category": "action",
+            "description": "Visual beat depicts action \"doors_open\".",
+            "required": true
+          },
+          {
+            "id": "nar-020_e1_ev3",
+            "category": "environment",
+            "description": "Scene staging matches environment \"train-interior\".",
+            "required": true
+          },
+          {
+            "id": "nar-020_e1_ev4",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"quiet_dread\".",
+            "required": false
+          }
+        ]
+      },
+      {
+        "id": "nar-020_e2",
+        "segmentId": "nar-020",
+        "eventIndex": 1,
+        "orderIndex": 30,
+        "start": 106.924,
+        "end": 110.69,
+        "text": "A little girl knocks on the glass. Three times.",
+        "summary": "A little girl knocks on the glass. Three times.",
+        "characters": [
+          "june"
+        ],
+        "actions": [
+          "knock_glass"
+        ],
+        "props": [
+          "train-windows"
+        ],
+        "environments": [
+          "train-interior"
+        ],
+        "emotionalState": "quiet_dread",
+        "narrativeImportance": "critical",
+        "isRevelation": true,
+        "requiredVisualEvidence": [
+          {
+            "id": "nar-020_e2_ev1",
+            "category": "character",
+            "description": "Character \"june\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": true
+          },
+          {
+            "id": "nar-020_e2_ev2",
+            "category": "prop",
+            "description": "Story prop \"train-windows\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "nar-020_e2_ev3",
+            "category": "action",
+            "description": "Visual beat depicts action \"knock_glass\".",
+            "required": true
+          },
+          {
+            "id": "nar-020_e2_ev4",
+            "category": "environment",
+            "description": "Scene staging matches environment \"train-interior\".",
+            "required": true
+          },
+          {
+            "id": "nar-020_e2_ev5",
+            "category": "action",
+            "description": "Three distinct knock beats visually signaled against carriage glass.",
+            "required": true
+          },
+          {
+            "id": "nar-020_e2_ev6",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"quiet_dread\".",
+            "required": false
+          }
+        ]
+      },
+      {
+        "id": "pa-001_e1",
+        "segmentId": "pa-001",
+        "eventIndex": 0,
+        "orderIndex": 31,
+        "start": 115.4,
+        "end": 116.68,
+        "text": "Welcome back, Noah.",
+        "summary": "Welcome back, Noah.",
+        "characters": [
+          "noah",
+          "station-pa"
+        ],
+        "actions": [
+          "pa_announce"
+        ],
+        "props": [
+          "pa-speaker"
+        ],
+        "environments": [
+          "meridian-station"
+        ],
+        "emotionalState": "eerily_calm",
+        "narrativeImportance": "critical",
+        "isRevelation": true,
+        "requiredVisualEvidence": [
+          {
+            "id": "pa-001_e1_ev1",
+            "category": "character",
+            "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": true
+          },
+          {
+            "id": "pa-001_e1_ev2",
+            "category": "character",
+            "description": "Character \"station-pa\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": false
+          },
+          {
+            "id": "pa-001_e1_ev3",
+            "category": "prop",
+            "description": "Story prop \"pa-speaker\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "pa-001_e1_ev4",
+            "category": "action",
+            "description": "Visual beat depicts action \"pa_announce\".",
+            "required": true
+          },
+          {
+            "id": "pa-001_e1_ev5",
+            "category": "environment",
+            "description": "Scene staging matches environment \"meridian-station\".",
+            "required": true
+          },
+          {
+            "id": "pa-001_e1_ev6",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"eerily_calm\".",
+            "required": false
+          }
+        ]
+      }
+    ]
+  },
+  "storyboardValidation": {
+    "episodeId": "night-01",
+    "totalEvents": 32,
+    "coveredEvents": 29,
+    "partialEvents": 1,
+    "missingEvents": 2,
+    "missingCriticalEventIds": [],
+    "eventLinks": [
+      {
+        "eventId": "nar-001_e1",
+        "segmentId": "nar-001",
+        "importance": "high",
+        "matchedSceneIds": [
+          "NIGHT_01_S01_STATION_OPEN"
+        ],
+        "primarySceneId": "NIGHT_01_S01_STATION_OPEN",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered"
+      },
+      {
+        "eventId": "nar-001_e2",
+        "segmentId": "nar-001",
+        "importance": "high",
+        "matchedSceneIds": [
+          "NIGHT_01_S01_STATION_OPEN"
+        ],
+        "primarySceneId": "NIGHT_01_S01_STATION_OPEN",
+        "coverageScore": 25,
+        "missingCharacters": [],
+        "missingActions": [
+          "train_arrive"
+        ],
+        "missingProps": [
+          "train"
+        ],
+        "missingEnvironments": [],
+        "status": "missing"
+      },
+      {
+        "eventId": "nar-002_e1",
+        "segmentId": "nar-002",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_01_S02_ROOK_INTRO"
+        ],
+        "primarySceneId": "NIGHT_01_S02_ROOK_INTRO",
+        "coverageScore": 55,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [
+          "clock"
+        ],
+        "missingEnvironments": [],
+        "status": "partial"
+      },
+      {
+        "eventId": "rook-001_e1",
+        "segmentId": "rook-001",
+        "importance": "critical",
+        "matchedSceneIds": [
+          "NIGHT_01_S02_ROOK_INTRO"
+        ],
+        "primarySceneId": "NIGHT_01_S02_ROOK_INTRO",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered"
+      },
+      {
+        "eventId": "nar-003_e1",
+        "segmentId": "nar-003",
+        "importance": "critical",
+        "matchedSceneIds": [
+          "NIGHT_01_S03_KEY_HANDOFF"
+        ],
+        "primarySceneId": "NIGHT_01_S03_KEY_HANDOFF",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered"
+      },
+      {
+        "eventId": "nar-004_e1",
+        "segmentId": "nar-004",
+        "importance": "high",
+        "matchedSceneIds": [
+          "NIGHT_01_S04_LORE_TUNNEL"
+        ],
+        "primarySceneId": "NIGHT_01_S04_LORE_TUNNEL",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered"
+      },
+      {
+        "eventId": "nar-004_e2",
+        "segmentId": "nar-004",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_01_S04_LORE_TUNNEL"
+        ],
+        "primarySceneId": "NIGHT_01_S04_LORE_TUNNEL",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered"
+      },
+      {
+        "eventId": "nar-005_e1",
+        "segmentId": "nar-005",
+        "importance": "high",
+        "matchedSceneIds": [
+          "NIGHT_01_S05_CONTROL_REVEAL"
+        ],
+        "primarySceneId": "NIGHT_01_S05_CONTROL_REVEAL",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered"
+      },
+      {
+        "eventId": "nar-006_e1",
+        "segmentId": "nar-006",
+        "importance": "high",
+        "matchedSceneIds": [
+          "NIGHT_01_S06_RULES_1_TO_6"
+        ],
+        "primarySceneId": "NIGHT_01_S06_RULES_1_TO_6",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered"
+      },
+      {
+        "eventId": "nar-007_e1",
+        "segmentId": "nar-007",
+        "importance": "high",
+        "matchedSceneIds": [
+          "NIGHT_01_S06_RULES_1_TO_6"
+        ],
+        "primarySceneId": "NIGHT_01_S06_RULES_1_TO_6",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered"
+      },
+      {
+        "eventId": "nar-008_e1",
+        "segmentId": "nar-008",
+        "importance": "high",
+        "matchedSceneIds": [
+          "NIGHT_01_S06_RULES_1_TO_6"
+        ],
+        "primarySceneId": "NIGHT_01_S06_RULES_1_TO_6",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered"
+      },
+      {
+        "eventId": "nar-009_e1",
+        "segmentId": "nar-009",
+        "importance": "high",
+        "matchedSceneIds": [
+          "NIGHT_01_S06_RULES_1_TO_6"
+        ],
+        "primarySceneId": "NIGHT_01_S06_RULES_1_TO_6",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered"
+      },
+      {
+        "eventId": "nar-010_e1",
+        "segmentId": "nar-010",
+        "importance": "high",
+        "matchedSceneIds": [
+          "NIGHT_01_S06_RULES_1_TO_6"
+        ],
+        "primarySceneId": "NIGHT_01_S06_RULES_1_TO_6",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered"
+      },
+      {
+        "eventId": "nar-011_e1",
+        "segmentId": "nar-011",
+        "importance": "high",
+        "matchedSceneIds": [
+          "NIGHT_01_S06_RULES_1_TO_6"
+        ],
+        "primarySceneId": "NIGHT_01_S06_RULES_1_TO_6",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered"
+      },
+      {
+        "eventId": "nar-012_e1",
+        "segmentId": "nar-012",
+        "importance": "critical",
+        "matchedSceneIds": [
+          "NIGHT_01_S07_RULE_7_SCRATCH"
+        ],
+        "primarySceneId": "NIGHT_01_S07_RULE_7_SCRATCH",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered"
+      },
+      {
+        "eventId": "nar-012_e2",
+        "segmentId": "nar-012",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_01_S07_RULE_7_SCRATCH"
+        ],
+        "primarySceneId": "NIGHT_01_S07_RULE_7_SCRATCH",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered"
+      },
+      {
+        "eventId": "nar-013_e1",
+        "segmentId": "nar-013",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_01_S08_RITUAL_BOARD"
+        ],
+        "primarySceneId": "NIGHT_01_S08_RITUAL_BOARD",
+        "coverageScore": 25,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [
+          "clock"
+        ],
+        "missingEnvironments": [],
+        "status": "missing"
+      },
+      {
+        "eventId": "nar-013_e2",
+        "segmentId": "nar-013",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_01_S08_RITUAL_BOARD"
+        ],
+        "primarySceneId": "NIGHT_01_S08_RITUAL_BOARD",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered"
+      },
+      {
+        "eventId": "nar-014_e1",
+        "segmentId": "nar-014",
+        "importance": "high",
+        "matchedSceneIds": [
+          "NIGHT_01_S09_RITUAL_GATE"
+        ],
+        "primarySceneId": "NIGHT_01_S09_RITUAL_GATE",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered"
+      },
+      {
+        "eventId": "nar-015_e1",
+        "segmentId": "nar-015",
+        "importance": "high",
+        "matchedSceneIds": [
+          "NIGHT_01_S10_RITUAL_CRT"
+        ],
+        "primarySceneId": "NIGHT_01_S10_RITUAL_CRT",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered"
+      },
+      {
+        "eventId": "nar-016_e1",
+        "segmentId": "nar-016",
+        "importance": "high",
+        "matchedSceneIds": [
+          "NIGHT_01_S11_RITUAL_LOGBOOK"
+        ],
+        "primarySceneId": "NIGHT_01_S11_RITUAL_LOGBOOK",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered"
+      },
+      {
+        "eventId": "nar-017_e1",
+        "segmentId": "nar-017",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_01_S12_PLATFORM_ZERO"
+        ],
+        "primarySceneId": "NIGHT_01_S12_PLATFORM_ZERO",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered"
+      },
+      {
+        "eventId": "nar-017_e2",
+        "segmentId": "nar-017",
+        "importance": "critical",
+        "matchedSceneIds": [
+          "NIGHT_01_S12_PLATFORM_ZERO"
+        ],
+        "primarySceneId": "NIGHT_01_S12_PLATFORM_ZERO",
+        "coverageScore": 87,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [
+          "platform-zero"
+        ],
+        "status": "covered"
+      },
+      {
+        "eventId": "nar-017_e3",
+        "segmentId": "nar-017",
+        "importance": "critical",
+        "matchedSceneIds": [
+          "NIGHT_01_S12_PLATFORM_ZERO"
+        ],
+        "primarySceneId": "NIGHT_01_S12_PLATFORM_ZERO",
+        "coverageScore": 87,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [
+          "platform-zero"
+        ],
+        "status": "covered"
+      },
+      {
+        "eventId": "nar-018_e1",
+        "segmentId": "nar-018",
+        "importance": "critical",
+        "matchedSceneIds": [
+          "NIGHT_01_S13_OVERRIDE_FAIL"
+        ],
+        "primarySceneId": "NIGHT_01_S13_OVERRIDE_FAIL",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered"
+      },
+      {
+        "eventId": "nar-018_e2",
+        "segmentId": "nar-018",
+        "importance": "critical",
+        "matchedSceneIds": [
+          "NIGHT_01_S13_OVERRIDE_FAIL"
+        ],
+        "primarySceneId": "NIGHT_01_S13_OVERRIDE_FAIL",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered"
+      },
+      {
+        "eventId": "nar-019_e1",
+        "segmentId": "nar-019",
+        "importance": "critical",
+        "matchedSceneIds": [
+          "NIGHT_01_S14_TRAIN_ARRIVAL"
+        ],
+        "primarySceneId": "NIGHT_01_S14_TRAIN_ARRIVAL",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered"
+      },
+      {
+        "eventId": "nar-019_e2",
+        "segmentId": "nar-019",
+        "importance": "critical",
+        "matchedSceneIds": [
+          "NIGHT_01_S14_TRAIN_ARRIVAL"
+        ],
+        "primarySceneId": "NIGHT_01_S14_TRAIN_ARRIVAL",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered"
+      },
+      {
+        "eventId": "nar-019_e3",
+        "segmentId": "nar-019",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_01_S14_TRAIN_ARRIVAL"
+        ],
+        "primarySceneId": "NIGHT_01_S14_TRAIN_ARRIVAL",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered"
+      },
+      {
+        "eventId": "nar-020_e1",
+        "segmentId": "nar-020",
+        "importance": "critical",
+        "matchedSceneIds": [
+          "NIGHT_01_S15_JUNE_KNOCKS"
+        ],
+        "primarySceneId": "NIGHT_01_S15_JUNE_KNOCKS",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered"
+      },
+      {
+        "eventId": "nar-020_e2",
+        "segmentId": "nar-020",
+        "importance": "critical",
+        "matchedSceneIds": [
+          "NIGHT_01_S15_JUNE_KNOCKS"
+        ],
+        "primarySceneId": "NIGHT_01_S15_JUNE_KNOCKS",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered"
+      },
+      {
+        "eventId": "pa-001_e1",
+        "segmentId": "pa-001",
+        "importance": "critical",
+        "matchedSceneIds": [
+          "NIGHT_01_S16_PA_WELCOME_BACK"
+        ],
+        "primarySceneId": "NIGHT_01_S16_PA_WELCOME_BACK",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered"
+      }
+    ],
+    "sceneEventMap": {
+      "NIGHT_01_S01_STATION_OPEN": [
+        "nar-001_e1",
+        "nar-001_e2"
+      ],
+      "NIGHT_01_S02_ROOK_INTRO": [
+        "nar-002_e1",
+        "rook-001_e1"
+      ],
+      "NIGHT_01_S03_KEY_HANDOFF": [
+        "nar-003_e1"
+      ],
+      "NIGHT_01_S04_LORE_TUNNEL": [
+        "nar-004_e1",
+        "nar-004_e2"
+      ],
+      "NIGHT_01_S05_CONTROL_REVEAL": [
+        "nar-005_e1"
+      ],
+      "NIGHT_01_S06_RULES_1_TO_6": [
+        "nar-006_e1",
+        "nar-007_e1",
+        "nar-008_e1",
+        "nar-009_e1",
+        "nar-010_e1",
+        "nar-011_e1"
+      ],
+      "NIGHT_01_S07_RULE_7_SCRATCH": [
+        "nar-012_e1",
+        "nar-012_e2"
+      ],
+      "NIGHT_01_S08_RITUAL_BOARD": [
+        "nar-013_e1",
+        "nar-013_e2"
+      ],
+      "NIGHT_01_S09_RITUAL_GATE": [
+        "nar-014_e1"
+      ],
+      "NIGHT_01_S10_RITUAL_CRT": [
+        "nar-015_e1"
+      ],
+      "NIGHT_01_S11_RITUAL_LOGBOOK": [
+        "nar-016_e1"
+      ],
+      "NIGHT_01_S12_PLATFORM_ZERO": [
+        "nar-017_e1",
+        "nar-017_e2",
+        "nar-017_e3"
+      ],
+      "NIGHT_01_S13_OVERRIDE_FAIL": [
+        "nar-018_e1",
+        "nar-018_e2"
+      ],
+      "NIGHT_01_S14_TRAIN_ARRIVAL": [
+        "nar-019_e1",
+        "nar-019_e2",
+        "nar-019_e3"
+      ],
+      "NIGHT_01_S15_JUNE_KNOCKS": [
+        "nar-020_e1",
+        "nar-020_e2"
+      ],
+      "NIGHT_01_S16_PA_WELCOME_BACK": [
+        "pa-001_e1"
+      ],
+      "NIGHT_01_S17_VOTE_MODAL": []
+    },
+    "issues": [
+      {
+        "id": "SB_MISS_001",
+        "type": "missing_event",
+        "severity": "major",
+        "sceneIds": [
+          "NIGHT_01_S01_STATION_OPEN"
+        ],
+        "eventIds": [
+          "nar-001_e2"
+        ],
+        "message": "Story event \"Tonight, a train arrives.\" has insufficient storyboard coverage (25/100).",
+        "why": "Missing visual grounding — characters: [none], actions: [train_arrive], props: [train], env: [none].",
+        "whatToChange": "Update scene NIGHT_01_S01_STATION_OPEN storyboard spec (or add a dedicated insert shot) to depict: Tonight, a train arrives.",
+        "exempted": false
+      },
+      {
+        "id": "SB_PART_002",
+        "type": "partial_event_coverage",
+        "severity": "minor",
+        "sceneIds": [
+          "NIGHT_01_S02_ROOK_INTRO"
+        ],
+        "eventIds": [
+          "nar-002_e1"
+        ],
+        "message": "Story event \"Eleven forty-seven PM. First shift.\" is only partially represented (55/100).",
+        "why": "Storyboard scene matches timing but omits: props(clock).",
+        "whatToChange": "Add missing visual elements (props(clock)) to NIGHT_01_S02_ROOK_INTRO so the beat reads clearly even with sound off.",
+        "exempted": false
+      },
+      {
+        "id": "SB_REV_003",
+        "type": "revelation_underserved",
+        "severity": "major",
+        "sceneIds": [
+          "NIGHT_01_S02_ROOK_INTRO"
+        ],
+        "eventIds": [
+          "rook-001_e1"
+        ],
+        "message": "Key revelation \"Whatever happens tonight, do not let the seventh train stop.\" may lack dedicated reveal staging.",
+        "why": "None of the overlapping scenes are flagged as a dedicated revelation shot.",
+        "whatToChange": "Give \"Whatever happens tonight, do not let the seventh train stop.\" a dedicated close-up/macro/reveal beat with readable hold time (>= 2.2s) and clear visual emphasis.",
+        "exempted": false
+      },
+      {
+        "id": "SB_MISS_004",
+        "type": "missing_event",
+        "severity": "minor",
+        "sceneIds": [
+          "NIGHT_01_S08_RITUAL_BOARD"
+        ],
+        "eventIds": [
+          "nar-013_e1"
+        ],
+        "message": "Story event \"Midnight.\" has insufficient storyboard coverage (25/100).",
+        "why": "Missing visual grounding — characters: [none], actions: [none], props: [clock], env: [none].",
+        "whatToChange": "Update scene NIGHT_01_S08_RITUAL_BOARD storyboard spec (or add a dedicated insert shot) to depict: Midnight.",
+        "exempted": false
+      },
+      {
+        "id": "SB_PACE_005",
+        "type": "pacing_too_slow",
+        "severity": "info",
+        "sceneIds": [
+          "NIGHT_01_S06_RULES_1_TO_6"
+        ],
+        "eventIds": [
+          "nar-006_e1",
+          "nar-007_e1",
+          "nar-008_e1",
+          "nar-009_e1",
+          "nar-010_e1",
+          "nar-011_e1"
+        ],
+        "message": "Scene NIGHT_01_S06_RULES_1_TO_6 runs 31.55s (exempted sequential format).",
+        "why": "Exempted: Deliberate sequential rulebook cadence matching the serialized rules-horror format.",
+        "whatToChange": "Keep internal visual resets active (e.g. animated rule mini-panels every ~4-5s) so viewer retention stays high.",
+        "exempted": true,
+        "exemptionReason": "Deliberate sequential rulebook cadence matching the serialized rules-horror format."
+      },
+      {
+        "id": "SB_UNMAP_006",
+        "type": "redundant_scene",
+        "severity": "info",
+        "sceneIds": [
+          "NIGHT_01_S17_VOTE_MODAL"
+        ],
+        "eventIds": [],
+        "message": "Scene NIGHT_01_S17_VOTE_MODAL (vote_modal) has no directly overlapping narration events.",
+        "why": "Exempted: Intentional serialized interactive ending card with zero narration overlap.",
+        "whatToChange": "No change required (intentional serialized beat).",
+        "exempted": true,
+        "exemptionReason": "Intentional serialized interactive ending card with zero narration overlap."
+      }
+    ],
+    "exemptedFindingsCount": 2,
+    "metrics": {
+      "eventCoverageRatio": 0.906,
+      "chronologicalOrderValid": true,
+      "uniqueShotKindRatio": 1,
+      "meanShotDurationSec": 7.25,
+      "medianShotDurationSec": 5.5,
+      "revelationCoverageRatio": 0.889
+    }
+  },
+  "scenes": [
+    {
+      "sceneId": "NIGHT_01_S01_STATION_OPEN",
+      "shotNumber": 1,
+      "kind": "station_open",
+      "timeRange": {
+        "start": 0,
+        "end": 6.7,
+        "duration": 6.7
+      },
+      "validationStatus": "validated_phase1",
+      "associatedEventIds": [
+        "nar-001_e1",
+        "nar-001_e2"
+      ],
+      "associatedSegmentIds": [
+        "nar-001"
+      ],
+      "storyboardIssues": [
+        {
+          "id": "SB_MISS_001",
+          "type": "missing_event",
+          "severity": "major",
+          "sceneIds": [
+            "NIGHT_01_S01_STATION_OPEN"
+          ],
+          "eventIds": [
+            "nar-001_e2"
+          ],
+          "message": "Story event \"Tonight, a train arrives.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [none], actions: [train_arrive], props: [train], env: [none].",
+          "whatToChange": "Update scene NIGHT_01_S01_STATION_OPEN storyboard spec (or add a dedicated insert shot) to depict: Tonight, a train arrives.",
+          "exempted": false
+        }
+      ],
+      "visualInspection": null,
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_01_S01_STATION_OPEN",
+        "breakdown": {
+          "narrationRelevance": 63,
+          "actionAccuracy": 50,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 78
+        },
+        "rawWeightedScore": 77,
+        "effectiveScore": 77,
+        "rawBand": "Needs improvement",
+        "effectiveBand": "Needs improvement",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.663,
+          "narrationConfidence": 0.78,
+          "visualConfidence": null,
+          "source": "deterministic_phase1",
+          "notes": "Phase 1 evaluates narration vs. storyboard metadata only; generated frames await Phase 2 VLM inspection."
+        }
+      },
+      "recommendations": [
+        {
+          "id": "REC_001",
+          "sceneId": "NIGHT_01_S01_STATION_OPEN",
+          "priority": "p1_high",
+          "regenerationLevel": 2,
+          "regenerationLabel": "Storyboard correction and visual regeneration",
+          "issueSummary": "Story event \"Tonight, a train arrives.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [none], actions: [train_arrive], props: [train], env: [none].",
+          "whatToChange": "Update scene NIGHT_01_S01_STATION_OPEN storyboard spec (or add a dedicated insert shot) to depict: Tonight, a train arrives.",
+          "affectedDownstreamSceneIds": []
+        }
+      ],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic\\qc_full\\qc_00.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Character_design_reference_Noah_…_d4e025c2.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Noah_Vale_character_design_refer…_2ec595dc.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Abandoned_subway_station_at_night_bd3caee8.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Abandoned_subway_station_at_night_d482d58e.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_01_S02_ROOK_INTRO",
+      "shotNumber": 2,
+      "kind": "rook_intro",
+      "timeRange": {
+        "start": 6.7,
+        "end": 15.45,
+        "duration": 8.75
+      },
+      "validationStatus": "validated_phase1",
+      "associatedEventIds": [
+        "nar-002_e1",
+        "rook-001_e1"
+      ],
+      "associatedSegmentIds": [
+        "nar-002",
+        "rook-001"
+      ],
+      "storyboardIssues": [
+        {
+          "id": "SB_PART_002",
+          "type": "partial_event_coverage",
+          "severity": "minor",
+          "sceneIds": [
+            "NIGHT_01_S02_ROOK_INTRO"
+          ],
+          "eventIds": [
+            "nar-002_e1"
+          ],
+          "message": "Story event \"Eleven forty-seven PM. First shift.\" is only partially represented (55/100).",
+          "why": "Storyboard scene matches timing but omits: props(clock).",
+          "whatToChange": "Add missing visual elements (props(clock)) to NIGHT_01_S02_ROOK_INTRO so the beat reads clearly even with sound off.",
+          "exempted": false
+        },
+        {
+          "id": "SB_REV_003",
+          "type": "revelation_underserved",
+          "severity": "major",
+          "sceneIds": [
+            "NIGHT_01_S02_ROOK_INTRO"
+          ],
+          "eventIds": [
+            "rook-001_e1"
+          ],
+          "message": "Key revelation \"Whatever happens tonight, do not let the seventh train stop.\" may lack dedicated reveal staging.",
+          "why": "None of the overlapping scenes are flagged as a dedicated revelation shot.",
+          "whatToChange": "Give \"Whatever happens tonight, do not let the seventh train stop.\" a dedicated close-up/macro/reveal beat with readable hold time (>= 2.2s) and clear visual emphasis.",
+          "exempted": false
+        }
+      ],
+      "visualInspection": null,
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_01_S02_ROOK_INTRO",
+        "breakdown": {
+          "narrationRelevance": 78,
+          "actionAccuracy": 100,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 60
+        },
+        "rawWeightedScore": 89,
+        "effectiveScore": 89,
+        "rawBand": "Good",
+        "effectiveBand": "Good",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.663,
+          "narrationConfidence": 0.78,
+          "visualConfidence": null,
+          "source": "deterministic_phase1",
+          "notes": "Phase 1 evaluates narration vs. storyboard metadata only; generated frames await Phase 2 VLM inspection."
+        }
+      },
+      "recommendations": [
+        {
+          "id": "REC_002",
+          "sceneId": "NIGHT_01_S02_ROOK_INTRO",
+          "priority": "p2_medium",
+          "regenerationLevel": 2,
+          "regenerationLabel": "Storyboard correction and visual regeneration",
+          "issueSummary": "Story event \"Eleven forty-seven PM. First shift.\" is only partially represented (55/100).",
+          "why": "Storyboard scene matches timing but omits: props(clock).",
+          "whatToChange": "Add missing visual elements (props(clock)) to NIGHT_01_S02_ROOK_INTRO so the beat reads clearly even with sound off.",
+          "affectedDownstreamSceneIds": [
+            "NIGHT_01_S03_KEY_HANDOFF"
+          ]
+        },
+        {
+          "id": "REC_003",
+          "sceneId": "NIGHT_01_S02_ROOK_INTRO",
+          "priority": "p1_high",
+          "regenerationLevel": 2,
+          "regenerationLabel": "Storyboard correction and visual regeneration",
+          "issueSummary": "Key revelation \"Whatever happens tonight, do not let the seventh train stop.\" may lack dedicated reveal staging.",
+          "why": "None of the overlapping scenes are flagged as a dedicated revelation shot.",
+          "whatToChange": "Give \"Whatever happens tonight, do not let the seventh train stop.\" a dedicated close-up/macro/reveal beat with readable hold time (>= 2.2s) and clear visual emphasis.",
+          "affectedDownstreamSceneIds": [
+            "NIGHT_01_S03_KEY_HANDOFF"
+          ]
+        }
+      ],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic\\qc_full\\qc_01.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic\\qc_full\\qc_02.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Character_design_reference_Noah_…_d4e025c2.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Noah_Vale_character_design_refer…_2ec595dc.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Mr._Rook_character_design_reference_77b488fc.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Mr._Rook_character_reference_design_40c70d77.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Abandoned_subway_station_at_night_bd3caee8.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Abandoned_subway_station_at_night_d482d58e.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_01_S03_KEY_HANDOFF",
+      "shotNumber": 3,
+      "kind": "key_handoff",
+      "timeRange": {
+        "start": 15.45,
+        "end": 18.25,
+        "duration": 2.8
+      },
+      "validationStatus": "validated_phase1",
+      "associatedEventIds": [
+        "nar-003_e1"
+      ],
+      "associatedSegmentIds": [
+        "nar-003"
+      ],
+      "storyboardIssues": [],
+      "visualInspection": null,
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_01_S03_KEY_HANDOFF",
+        "breakdown": {
+          "narrationRelevance": 100,
+          "actionAccuracy": 100,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 99,
+        "effectiveScore": 99,
+        "rawBand": "Excellent",
+        "effectiveBand": "Excellent",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.663,
+          "narrationConfidence": 0.78,
+          "visualConfidence": null,
+          "source": "deterministic_phase1",
+          "notes": "Phase 1 evaluates narration vs. storyboard metadata only; generated frames await Phase 2 VLM inspection."
+        }
+      },
+      "recommendations": [],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic\\qc_full\\qc_03.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Character_design_reference_Noah_…_d4e025c2.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Noah_Vale_character_design_refer…_2ec595dc.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Mr._Rook_character_design_reference_77b488fc.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Mr._Rook_character_reference_design_40c70d77.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Abandoned_subway_station_at_night_bd3caee8.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Abandoned_subway_station_at_night_d482d58e.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_01_S04_LORE_TUNNEL",
+      "shotNumber": 4,
+      "kind": "lore_tunnel",
+      "timeRange": {
+        "start": 18.25,
+        "end": 29.35,
+        "duration": 11.1
+      },
+      "validationStatus": "validated_phase1",
+      "associatedEventIds": [
+        "nar-004_e1",
+        "nar-004_e2"
+      ],
+      "associatedSegmentIds": [
+        "nar-004"
+      ],
+      "storyboardIssues": [],
+      "visualInspection": null,
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_01_S04_LORE_TUNNEL",
+        "breakdown": {
+          "narrationRelevance": 100,
+          "actionAccuracy": 100,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 99,
+        "effectiveScore": 99,
+        "rawBand": "Excellent",
+        "effectiveBand": "Excellent",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.663,
+          "narrationConfidence": 0.78,
+          "visualConfidence": null,
+          "source": "deterministic_phase1",
+          "notes": "Phase 1 evaluates narration vs. storyboard metadata only; generated frames await Phase 2 VLM inspection."
+        }
+      },
+      "recommendations": [],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic\\qc_full\\qc_04.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic\\qc_full\\qc_05.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Character_design_reference_Noah_…_d4e025c2.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Noah_Vale_character_design_refer…_2ec595dc.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Mr._Rook_character_design_reference_77b488fc.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Mr._Rook_character_reference_design_40c70d77.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Abandoned_subway_station_at_night_bd3caee8.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Abandoned_subway_station_at_night_d482d58e.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_01_S05_CONTROL_REVEAL",
+      "shotNumber": 5,
+      "kind": "control_reveal",
+      "timeRange": {
+        "start": 29.35,
+        "end": 34.5,
+        "duration": 5.15
+      },
+      "validationStatus": "validated_phase1",
+      "associatedEventIds": [
+        "nar-005_e1"
+      ],
+      "associatedSegmentIds": [
+        "nar-005"
+      ],
+      "storyboardIssues": [],
+      "visualInspection": null,
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_01_S05_CONTROL_REVEAL",
+        "breakdown": {
+          "narrationRelevance": 100,
+          "actionAccuracy": 100,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 99,
+        "effectiveScore": 99,
+        "rawBand": "Excellent",
+        "effectiveBand": "Excellent",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.663,
+          "narrationConfidence": 0.78,
+          "visualConfidence": null,
+          "source": "deterministic_phase1",
+          "notes": "Phase 1 evaluates narration vs. storyboard metadata only; generated frames await Phase 2 VLM inspection."
+        }
+      },
+      "recommendations": [],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic\\qc_full\\qc_06.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Character_design_reference_Noah_…_d4e025c2.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Noah_Vale_character_design_refer…_2ec595dc.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Control_room_interior_with_desk_5378e1b6.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Railway_control_room_with_monitors_9447f2b2.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_01_S06_RULES_1_TO_6",
+      "shotNumber": 6,
+      "kind": "rules_1_to_6",
+      "timeRange": {
+        "start": 34.5,
+        "end": 66.05,
+        "duration": 31.55
+      },
+      "validationStatus": "validated_phase1",
+      "associatedEventIds": [
+        "nar-006_e1",
+        "nar-007_e1",
+        "nar-008_e1",
+        "nar-009_e1",
+        "nar-010_e1",
+        "nar-011_e1"
+      ],
+      "associatedSegmentIds": [
+        "nar-006",
+        "nar-007",
+        "nar-008",
+        "nar-009",
+        "nar-010",
+        "nar-011"
+      ],
+      "storyboardIssues": [
+        {
+          "id": "SB_PACE_005",
+          "type": "pacing_too_slow",
+          "severity": "info",
+          "sceneIds": [
+            "NIGHT_01_S06_RULES_1_TO_6"
+          ],
+          "eventIds": [
+            "nar-006_e1",
+            "nar-007_e1",
+            "nar-008_e1",
+            "nar-009_e1",
+            "nar-010_e1",
+            "nar-011_e1"
+          ],
+          "message": "Scene NIGHT_01_S06_RULES_1_TO_6 runs 31.55s (exempted sequential format).",
+          "why": "Exempted: Deliberate sequential rulebook cadence matching the serialized rules-horror format.",
+          "whatToChange": "Keep internal visual resets active (e.g. animated rule mini-panels every ~4-5s) so viewer retention stays high.",
+          "exempted": true,
+          "exemptionReason": "Deliberate sequential rulebook cadence matching the serialized rules-horror format."
+        }
+      ],
+      "visualInspection": null,
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_01_S06_RULES_1_TO_6",
+        "breakdown": {
+          "narrationRelevance": 100,
+          "actionAccuracy": 100,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 99,
+        "effectiveScore": 99,
+        "rawBand": "Excellent",
+        "effectiveBand": "Excellent",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.782,
+          "narrationConfidence": 0.92,
+          "visualConfidence": null,
+          "source": "deterministic_phase1",
+          "notes": "Phase 1 evaluates narration vs. storyboard metadata only; generated frames await Phase 2 VLM inspection."
+        }
+      },
+      "recommendations": [],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic\\qc_full\\qc_07.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Control_room_interior_with_desk_5378e1b6.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Railway_control_room_with_monitors_9447f2b2.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_01_S07_RULE_7_SCRATCH",
+      "shotNumber": 7,
+      "kind": "rule_7_scratch",
+      "timeRange": {
+        "start": 66.05,
+        "end": 72.6,
+        "duration": 6.55
+      },
+      "validationStatus": "validated_phase1",
+      "associatedEventIds": [
+        "nar-012_e1",
+        "nar-012_e2"
+      ],
+      "associatedSegmentIds": [
+        "nar-012"
+      ],
+      "storyboardIssues": [],
+      "visualInspection": null,
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_01_S07_RULE_7_SCRATCH",
+        "breakdown": {
+          "narrationRelevance": 100,
+          "actionAccuracy": 100,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 99,
+        "effectiveScore": 99,
+        "rawBand": "Excellent",
+        "effectiveBand": "Excellent",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.663,
+          "narrationConfidence": 0.78,
+          "visualConfidence": null,
+          "source": "deterministic_phase1",
+          "notes": "Phase 1 evaluates narration vs. storyboard metadata only; generated frames await Phase 2 VLM inspection."
+        }
+      },
+      "recommendations": [],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic\\qc_full\\qc_08.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Control_room_interior_with_desk_5378e1b6.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Railway_control_room_with_monitors_9447f2b2.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_01_S08_RITUAL_BOARD",
+      "shotNumber": 8,
+      "kind": "ritual_board",
+      "timeRange": {
+        "start": 72.6,
+        "end": 76.75,
+        "duration": 4.15
+      },
+      "validationStatus": "validated_phase1",
+      "associatedEventIds": [
+        "nar-013_e1",
+        "nar-013_e2"
+      ],
+      "associatedSegmentIds": [
+        "nar-013"
+      ],
+      "storyboardIssues": [
+        {
+          "id": "SB_MISS_004",
+          "type": "missing_event",
+          "severity": "minor",
+          "sceneIds": [
+            "NIGHT_01_S08_RITUAL_BOARD"
+          ],
+          "eventIds": [
+            "nar-013_e1"
+          ],
+          "message": "Story event \"Midnight.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [none], actions: [none], props: [clock], env: [none].",
+          "whatToChange": "Update scene NIGHT_01_S08_RITUAL_BOARD storyboard spec (or add a dedicated insert shot) to depict: Midnight.",
+          "exempted": false
+        }
+      ],
+      "visualInspection": null,
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_01_S08_RITUAL_BOARD",
+        "breakdown": {
+          "narrationRelevance": 63,
+          "actionAccuracy": 100,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 78
+        },
+        "rawWeightedScore": 87,
+        "effectiveScore": 87,
+        "rawBand": "Good",
+        "effectiveBand": "Good",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.663,
+          "narrationConfidence": 0.78,
+          "visualConfidence": null,
+          "source": "deterministic_phase1",
+          "notes": "Phase 1 evaluates narration vs. storyboard metadata only; generated frames await Phase 2 VLM inspection."
+        }
+      },
+      "recommendations": [
+        {
+          "id": "REC_004",
+          "sceneId": "NIGHT_01_S08_RITUAL_BOARD",
+          "priority": "p2_medium",
+          "regenerationLevel": 2,
+          "regenerationLabel": "Storyboard correction and visual regeneration",
+          "issueSummary": "Story event \"Midnight.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [none], actions: [none], props: [clock], env: [none].",
+          "whatToChange": "Update scene NIGHT_01_S08_RITUAL_BOARD storyboard spec (or add a dedicated insert shot) to depict: Midnight.",
+          "affectedDownstreamSceneIds": []
+        }
+      ],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic\\qc_full\\qc_09.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Abandoned_subway_station_at_night_bd3caee8.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Abandoned_subway_station_at_night_d482d58e.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_01_S09_RITUAL_GATE",
+      "shotNumber": 9,
+      "kind": "ritual_gate",
+      "timeRange": {
+        "start": 76.75,
+        "end": 79.15,
+        "duration": 2.4
+      },
+      "validationStatus": "validated_phase1",
+      "associatedEventIds": [
+        "nar-014_e1"
+      ],
+      "associatedSegmentIds": [
+        "nar-014"
+      ],
+      "storyboardIssues": [],
+      "visualInspection": null,
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_01_S09_RITUAL_GATE",
+        "breakdown": {
+          "narrationRelevance": 100,
+          "actionAccuracy": 100,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 99,
+        "effectiveScore": 99,
+        "rawBand": "Excellent",
+        "effectiveBand": "Excellent",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.663,
+          "narrationConfidence": 0.78,
+          "visualConfidence": null,
+          "source": "deterministic_phase1",
+          "notes": "Phase 1 evaluates narration vs. storyboard metadata only; generated frames await Phase 2 VLM inspection."
+        }
+      },
+      "recommendations": [],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic\\qc_full\\qc_10.jpg"
+      ],
+      "referenceAssets": []
+    },
+    {
+      "sceneId": "NIGHT_01_S10_RITUAL_CRT",
+      "shotNumber": 10,
+      "kind": "ritual_crt",
+      "timeRange": {
+        "start": 79.15,
+        "end": 81.25,
+        "duration": 2.1
+      },
+      "validationStatus": "validated_phase1",
+      "associatedEventIds": [
+        "nar-015_e1"
+      ],
+      "associatedSegmentIds": [
+        "nar-015"
+      ],
+      "storyboardIssues": [],
+      "visualInspection": null,
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_01_S10_RITUAL_CRT",
+        "breakdown": {
+          "narrationRelevance": 100,
+          "actionAccuracy": 100,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 99,
+        "effectiveScore": 99,
+        "rawBand": "Excellent",
+        "effectiveBand": "Excellent",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.663,
+          "narrationConfidence": 0.78,
+          "visualConfidence": null,
+          "source": "deterministic_phase1",
+          "notes": "Phase 1 evaluates narration vs. storyboard metadata only; generated frames await Phase 2 VLM inspection."
+        }
+      },
+      "recommendations": [],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic\\qc_full\\qc_11.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Control_room_interior_with_desk_5378e1b6.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Railway_control_room_with_monitors_9447f2b2.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_01_S11_RITUAL_LOGBOOK",
+      "shotNumber": 11,
+      "kind": "ritual_logbook",
+      "timeRange": {
+        "start": 81.25,
+        "end": 85.8,
+        "duration": 4.55
+      },
+      "validationStatus": "validated_phase1",
+      "associatedEventIds": [
+        "nar-016_e1"
+      ],
+      "associatedSegmentIds": [
+        "nar-016"
+      ],
+      "storyboardIssues": [],
+      "visualInspection": null,
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_01_S11_RITUAL_LOGBOOK",
+        "breakdown": {
+          "narrationRelevance": 100,
+          "actionAccuracy": 100,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 99,
+        "effectiveScore": 99,
+        "rawBand": "Excellent",
+        "effectiveBand": "Excellent",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.663,
+          "narrationConfidence": 0.78,
+          "visualConfidence": null,
+          "source": "deterministic_phase1",
+          "notes": "Phase 1 evaluates narration vs. storyboard metadata only; generated frames await Phase 2 VLM inspection."
+        }
+      },
+      "recommendations": [],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic\\qc_full\\qc_12.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Control_room_interior_with_desk_5378e1b6.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Railway_control_room_with_monitors_9447f2b2.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_01_S12_PLATFORM_ZERO",
+      "shotNumber": 12,
+      "kind": "platform_zero",
+      "timeRange": {
+        "start": 85.8,
+        "end": 92.2,
+        "duration": 6.4
+      },
+      "validationStatus": "validated_phase1",
+      "associatedEventIds": [
+        "nar-017_e1",
+        "nar-017_e2",
+        "nar-017_e3"
+      ],
+      "associatedSegmentIds": [
+        "nar-017"
+      ],
+      "storyboardIssues": [],
+      "visualInspection": null,
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_01_S12_PLATFORM_ZERO",
+        "breakdown": {
+          "narrationRelevance": 91,
+          "actionAccuracy": 100,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 97,
+        "effectiveScore": 97,
+        "rawBand": "Excellent",
+        "effectiveBand": "Excellent",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.663,
+          "narrationConfidence": 0.78,
+          "visualConfidence": null,
+          "source": "deterministic_phase1",
+          "notes": "Phase 1 evaluates narration vs. storyboard metadata only; generated frames await Phase 2 VLM inspection."
+        }
+      },
+      "recommendations": [],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic\\qc_full\\qc_13.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Abandoned_subway_station_at_night_bd3caee8.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Abandoned_subway_station_at_night_d482d58e.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_01_S13_OVERRIDE_FAIL",
+      "shotNumber": 13,
+      "kind": "override_fail",
+      "timeRange": {
+        "start": 92.2,
+        "end": 96.9,
+        "duration": 4.7
+      },
+      "validationStatus": "validated_phase1",
+      "associatedEventIds": [
+        "nar-018_e1",
+        "nar-018_e2"
+      ],
+      "associatedSegmentIds": [
+        "nar-018"
+      ],
+      "storyboardIssues": [],
+      "visualInspection": null,
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_01_S13_OVERRIDE_FAIL",
+        "breakdown": {
+          "narrationRelevance": 100,
+          "actionAccuracy": 100,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 99,
+        "effectiveScore": 99,
+        "rawBand": "Excellent",
+        "effectiveBand": "Excellent",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.663,
+          "narrationConfidence": 0.78,
+          "visualConfidence": null,
+          "source": "deterministic_phase1",
+          "notes": "Phase 1 evaluates narration vs. storyboard metadata only; generated frames await Phase 2 VLM inspection."
+        }
+      },
+      "recommendations": [],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic\\qc_full\\qc_14.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Character_design_reference_Noah_…_d4e025c2.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Noah_Vale_character_design_refer…_2ec595dc.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Control_room_interior_with_desk_5378e1b6.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Railway_control_room_with_monitors_9447f2b2.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_01_S14_TRAIN_ARRIVAL",
+      "shotNumber": 14,
+      "kind": "train_arrival",
+      "timeRange": {
+        "start": 96.9,
+        "end": 105,
+        "duration": 8.1
+      },
+      "validationStatus": "validated_phase1",
+      "associatedEventIds": [
+        "nar-019_e1",
+        "nar-019_e2",
+        "nar-019_e3"
+      ],
+      "associatedSegmentIds": [
+        "nar-019"
+      ],
+      "storyboardIssues": [],
+      "visualInspection": null,
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_01_S14_TRAIN_ARRIVAL",
+        "breakdown": {
+          "narrationRelevance": 100,
+          "actionAccuracy": 100,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 99,
+        "effectiveScore": 99,
+        "rawBand": "Excellent",
+        "effectiveBand": "Excellent",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.663,
+          "narrationConfidence": 0.78,
+          "visualConfidence": null,
+          "source": "deterministic_phase1",
+          "notes": "Phase 1 evaluates narration vs. storyboard metadata only; generated frames await Phase 2 VLM inspection."
+        }
+      },
+      "recommendations": [],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic\\qc_full\\qc_15.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Subway_train_at_underground_plat…_52e7a23e.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Subway_train_at_underground_plat…_992ed064.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_01_S15_JUNE_KNOCKS",
+      "shotNumber": 15,
+      "kind": "june_knocks",
+      "timeRange": {
+        "start": 105,
+        "end": 115,
+        "duration": 10
+      },
+      "validationStatus": "validated_phase1",
+      "associatedEventIds": [
+        "nar-020_e1",
+        "nar-020_e2"
+      ],
+      "associatedSegmentIds": [
+        "nar-020"
+      ],
+      "storyboardIssues": [],
+      "visualInspection": null,
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_01_S15_JUNE_KNOCKS",
+        "breakdown": {
+          "narrationRelevance": 100,
+          "actionAccuracy": 100,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 99,
+        "effectiveScore": 99,
+        "rawBand": "Excellent",
+        "effectiveBand": "Excellent",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.663,
+          "narrationConfidence": 0.78,
+          "visualConfidence": null,
+          "source": "deterministic_phase1",
+          "notes": "Phase 1 evaluates narration vs. storyboard metadata only; generated frames await Phase 2 VLM inspection."
+        }
+      },
+      "recommendations": [],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic\\qc_full\\qcb_00.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic\\qc_full\\qcb_01.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic\\qc_full\\qcb_02.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\June_Vale_character_design_refer…_732dabb6.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\June_Vale_character_design_refer…_e241a4cc.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Subway_train_at_underground_plat…_52e7a23e.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Subway_train_at_underground_plat…_992ed064.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_01_S16_PA_WELCOME_BACK",
+      "shotNumber": 16,
+      "kind": "pa_welcome_back",
+      "timeRange": {
+        "start": 115,
+        "end": 117.7,
+        "duration": 2.7
+      },
+      "validationStatus": "validated_phase1",
+      "associatedEventIds": [
+        "pa-001_e1"
+      ],
+      "associatedSegmentIds": [
+        "pa-001"
+      ],
+      "storyboardIssues": [],
+      "visualInspection": null,
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_01_S16_PA_WELCOME_BACK",
+        "breakdown": {
+          "narrationRelevance": 100,
+          "actionAccuracy": 100,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 99,
+        "effectiveScore": 99,
+        "rawBand": "Excellent",
+        "effectiveBand": "Excellent",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.663,
+          "narrationConfidence": 0.78,
+          "visualConfidence": null,
+          "source": "deterministic_phase1",
+          "notes": "Phase 1 evaluates narration vs. storyboard metadata only; generated frames await Phase 2 VLM inspection."
+        }
+      },
+      "recommendations": [],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic\\qc_full\\qcb_03.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Character_design_reference_Noah_…_d4e025c2.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Noah_Vale_character_design_refer…_2ec595dc.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Abandoned_subway_station_at_night_bd3caee8.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Abandoned_subway_station_at_night_d482d58e.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_01_S17_VOTE_MODAL",
+      "shotNumber": 17,
+      "kind": "vote_modal",
+      "timeRange": {
+        "start": 117.7,
+        "end": 123.2,
+        "duration": 5.5
+      },
+      "validationStatus": "validated_phase1",
+      "associatedEventIds": [],
+      "associatedSegmentIds": [],
+      "storyboardIssues": [
+        {
+          "id": "SB_UNMAP_006",
+          "type": "redundant_scene",
+          "severity": "info",
+          "sceneIds": [
+            "NIGHT_01_S17_VOTE_MODAL"
+          ],
+          "eventIds": [],
+          "message": "Scene NIGHT_01_S17_VOTE_MODAL (vote_modal) has no directly overlapping narration events.",
+          "why": "Exempted: Intentional serialized interactive ending card with zero narration overlap.",
+          "whatToChange": "No change required (intentional serialized beat).",
+          "exempted": true,
+          "exemptionReason": "Intentional serialized interactive ending card with zero narration overlap."
+        }
+      ],
+      "visualInspection": null,
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_01_S17_VOTE_MODAL",
+        "breakdown": {
+          "narrationRelevance": 100,
+          "actionAccuracy": 100,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 99,
+        "effectiveScore": 99,
+        "rawBand": "Excellent",
+        "effectiveBand": "Excellent",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.68,
+          "narrationConfidence": 0.8,
+          "visualConfidence": null,
+          "source": "deterministic_phase1",
+          "notes": "Phase 1 evaluates narration vs. storyboard metadata only; generated frames await Phase 2 VLM inspection."
+        }
+      },
+      "recommendations": [],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic\\qc_full\\qcb_04.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic\\qc_full\\qcb_05.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Control_room_interior_with_desk_5378e1b6.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Railway_control_room_with_monitors_9447f2b2.png"
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "REC_001",
+      "sceneId": "NIGHT_01_S01_STATION_OPEN",
+      "priority": "p1_high",
+      "regenerationLevel": 2,
+      "regenerationLabel": "Storyboard correction and visual regeneration",
+      "issueSummary": "Story event \"Tonight, a train arrives.\" has insufficient storyboard coverage (25/100).",
+      "why": "Missing visual grounding — characters: [none], actions: [train_arrive], props: [train], env: [none].",
+      "whatToChange": "Update scene NIGHT_01_S01_STATION_OPEN storyboard spec (or add a dedicated insert shot) to depict: Tonight, a train arrives.",
+      "affectedDownstreamSceneIds": []
+    },
+    {
+      "id": "REC_002",
+      "sceneId": "NIGHT_01_S02_ROOK_INTRO",
+      "priority": "p2_medium",
+      "regenerationLevel": 2,
+      "regenerationLabel": "Storyboard correction and visual regeneration",
+      "issueSummary": "Story event \"Eleven forty-seven PM. First shift.\" is only partially represented (55/100).",
+      "why": "Storyboard scene matches timing but omits: props(clock).",
+      "whatToChange": "Add missing visual elements (props(clock)) to NIGHT_01_S02_ROOK_INTRO so the beat reads clearly even with sound off.",
+      "affectedDownstreamSceneIds": [
+        "NIGHT_01_S03_KEY_HANDOFF"
+      ]
+    },
+    {
+      "id": "REC_003",
+      "sceneId": "NIGHT_01_S02_ROOK_INTRO",
+      "priority": "p1_high",
+      "regenerationLevel": 2,
+      "regenerationLabel": "Storyboard correction and visual regeneration",
+      "issueSummary": "Key revelation \"Whatever happens tonight, do not let the seventh train stop.\" may lack dedicated reveal staging.",
+      "why": "None of the overlapping scenes are flagged as a dedicated revelation shot.",
+      "whatToChange": "Give \"Whatever happens tonight, do not let the seventh train stop.\" a dedicated close-up/macro/reveal beat with readable hold time (>= 2.2s) and clear visual emphasis.",
+      "affectedDownstreamSceneIds": [
+        "NIGHT_01_S03_KEY_HANDOFF"
+      ]
+    },
+    {
+      "id": "REC_004",
+      "sceneId": "NIGHT_01_S08_RITUAL_BOARD",
+      "priority": "p2_medium",
+      "regenerationLevel": 2,
+      "regenerationLabel": "Storyboard correction and visual regeneration",
+      "issueSummary": "Story event \"Midnight.\" has insufficient storyboard coverage (25/100).",
+      "why": "Missing visual grounding — characters: [none], actions: [none], props: [clock], env: [none].",
+      "whatToChange": "Update scene NIGHT_01_S08_RITUAL_BOARD storyboard spec (or add a dedicated insert shot) to depict: Midnight.",
+      "affectedDownstreamSceneIds": []
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Platform Zero — Night 2: The Empty Train (77.7s)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 1080px; height: 1920px; overflow: hidden; background: #101116; font-family: 'Impact', 'Arial Black', sans-serif; }
+    #gl-canvas { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; }
+    #panel-canvas { position: absolute; inset: 0; width: 1080px; height: 1920px; display: none; z-index: 20; }
+    #halftone-vignette {
+      position: absolute; inset: 0; pointer-events: none; z-index: 42;
+      background-image: radial-gradient(rgba(16,17,22,0.26) 2.1px, transparent 2.3px); background-size: 16px 16px;
+      -webkit-mask-image: radial-gradient(ellipse 72% 72% at 50% 48%, transparent 54%, black 100%);
+      mask-image: radial-gradient(ellipse 72% 72% at 50% 48%, transparent 54%, black 100%);
+      border: 16px solid #101116;
+    }
+    #speed-lines {
+      position: absolute; inset: 0; z-index: 16; pointer-events: none; opacity: 0;
+      background: repeating-conic-gradient(from 0deg at 58% 48%, rgba(216,224,217,0) 0deg 4deg, rgba(232,230,208,0.34) 4deg 5.2deg, rgba(216,224,217,0) 5.2deg 9.5deg, rgba(16,17,22,0.28) 9.5deg 10.6deg, rgba(216,224,217,0) 10.6deg 14deg);
+      -webkit-mask-image: radial-gradient(circle at 58% 48%, transparent 22%, black 66%);
+      mask-image: radial-gradient(circle at 58% 48%, transparent 22%, black 66%);
+    }
+    #gutter-wipe { position: absolute; left: 0; top: -160px; width: 420px; height: 2240px; z-index: 39; pointer-events: none; opacity: 0; background: #101116; border-left: 24px solid #D8E0D9; border-right: 24px solid #D8E0D9; transform: skewX(-12deg) translateX(1500px); }
+    #scene-dim { position: absolute; inset: 0; z-index: 18; pointer-events: none; opacity: 0; background: rgba(16,17,22,0.82); }
+    #clock-panel { position: absolute; left: 56px; top: 418px; width: 455px; height: 455px; z-index: 26; border: 12px solid #101116; box-shadow: 0 0 0 8px #D8E0D9, 18px 18px 0 #101116; background: #172338; opacity: 0; transform: rotate(-1.5deg); }
+    #clock-panel canvas { width: 100%; height: 100%; display: block; }
+    #inset-panel { position: absolute; right: 54px; top: 418px; width: 380px; height: 380px; z-index: 29; border: 11px solid #101116; box-shadow: 0 0 0 7px #D8E0D9, 14px 14px 0 #101116; background: #172338; overflow: hidden; transform: rotate(2.5deg); opacity: 0; }
+    #inset-panel canvas { width: 100%; height: 100%; display: block; }
+    #hud { position: absolute; left: 56px; top: 152px; z-index: 32; color: #D8E0D9; }
+    .hud-night { display: inline-flex; align-items: center; gap: 10px; background: #101116; border: 4px solid #B8B2A4; padding: 5px 15px; font-family: 'Arial Black', sans-serif; font-size: 21px; letter-spacing: 2px; box-shadow: 5px 5px 0 #101116; }
+    .hud-dot { width: 11px; height: 11px; border-radius: 50%; background: #C83B35; }
+    .hud-clock { font-size: 76px; line-height: 0.96; letter-spacing: 1px; margin-top: 7px; color: #D8E0D9; -webkit-text-stroke: 6.5px #101116; paint-order: stroke fill; text-shadow: 6px 6px 0 #101116; }
+    .hud-clock.danger { color: #E2524C; }
+    .hud-loc { display: inline-block; margin-top: 5px; font-family: 'Arial Black', sans-serif; font-size: 18px; letter-spacing: 2px; color: #D99A42; background: rgba(16,17,22,0.90); padding: 4px 12px; border: 3px solid #101116; box-shadow: 4px 4px 0 #101116; }
+    .hud-badges { display: flex; gap: 8px; margin-top: 8px; }
+    .hud-badge { font-family: 'Arial Black', sans-serif; font-size: 20px; letter-spacing: 1px; padding: 6px 14px; border: 4px solid #101116; box-shadow: 4px 4px 0 #101116; background: #172338; color: #D8E0D9; }
+    .hud-badge.alert { background: #C83B35; color: #FFFFFF; }
+    #vote-modal { position: absolute; left: 60px; right: 60px; top: 485px; z-index: 33; background: #D8E0D9; border: 11px solid #101116; border-radius: 22px; box-shadow: 0 0 0 7px #B8B2A4, 22px 22px 0 #101116; padding: 44px 34px 34px; text-align: center; transform: rotate(-1.2deg); opacity: 0; }
+    .vm-eye { font-family: 'Arial Black', sans-serif; font-size: 26px; letter-spacing: 2px; color: #C83B35; margin-bottom: 10px; }
+    .vm-q { font-size: 80px; line-height: 0.98; color: #101116; margin-bottom: 30px; }
+    .vm-btns { display: flex; flex-direction: column; gap: 18px; margin-bottom: 24px; }
+    .vm-btn { padding: 24px 18px; border: 8px solid #101116; border-radius: 16px; font-size: 38px; letter-spacing: 1.2px; color: #FFFFFF; box-shadow: 8px 8px 0 #101116; }
+    .vm-btn.a { background: #2A7B6F; }
+    .vm-btn.b { background: #C83B35; }
+    .vm-foot { font-family: 'Arial Black', sans-serif; font-size: 23px; letter-spacing: 1.4px; color: #2B323A; }
+    #follow-pill { position: absolute; left: 0; right: 0; top: 1090px; z-index: 34; text-align: center; opacity: 0; }
+    #follow-pill > span { display: inline-block; background: #D99A42; color: #101116; border: 7px solid #101116; border-radius: 999px; padding: 13px 34px; font-size: 34px; letter-spacing: 2px; box-shadow: 9px 9px 0 #101116; transform: rotate(1.5deg); }
+    #sfx-word { position: absolute; left: 0; right: 0; top: 940px; z-index: 30; text-align: center; font-size: 92px; letter-spacing: 4px; color: #D99A42; -webkit-text-stroke: 11px #101116; paint-order: stroke fill; text-shadow: 8px 8px 0 #101116; transform: rotate(-6deg); opacity: 0; }
+    #speaker-tag { position: absolute; left: 0; right: 0; top: 1160px; z-index: 35; text-align: center; opacity: 0; }
+    #speaker-tag > span { display: inline-block; font-family: 'Arial Black', sans-serif; font-size: 22px; letter-spacing: 2px; padding: 5px 16px; border: 4px solid #101116; background: #D99A42; color: #101116; box-shadow: 4px 4px 0 #101116; }
+    #speaker-tag.red > span { background: #C83B35; color: #FFFFFF; }
+    #caption-bar { position: absolute; left: 48px; right: 48px; top: 1212px; z-index: 35; text-align: center; opacity: 0; }
+    #caption-bar > span { display: inline-block; font-family: 'Arial Black', 'Impact', sans-serif; font-weight: 900; font-size: 42px; line-height: 1.14; color: #D8E0D9; background: rgba(16,17,22,0.92); padding: 11px 24px; border: 5px solid #101116; border-radius: 10px; box-shadow: 7px 7px 0 #101116; text-transform: uppercase; }
+    #caption-bar .amber { color: #D99A42; }
+    #caption-bar .red { color: #E2524C; }
+  </style>
+</head>
+<body>
+  <canvas id="gl-canvas" width="1080" height="1920"></canvas>
+  <canvas id="panel-canvas" width="1080" height="1920"></canvas>
+  <div id="clock-panel"><canvas id="c-clock" width="700" height="700"></canvas></div>
+  <div id="inset-panel"><canvas id="c-inset" width="410" height="410"></canvas></div>
+  <div id="speed-lines"></div>
+  <div id="scene-dim"></div>
+  <div id="gutter-wipe"></div>
+  <div id="halftone-vignette"></div>
+
+  <div id="hud">
+    <div class="hud-night"><span class="hud-dot"></span> NIGHT 2 / 7</div>
+    <div class="hud-clock" id="hud-clock">12:18 AM</div>
+    <div class="hud-loc">MERIDIAN STATION · PLATFORM 4</div>
+    <div class="hud-badges"><div class="hud-badge" id="hud-b1"></div><div class="hud-badge" id="hud-b2"></div></div>
+  </div>
+
+  <div id="vote-modal">
+    <div class="vm-eye">NIGHT 2 · YOUR CALL</div>
+    <div class="vm-q">WHAT DO YOU DO?</div>
+    <div class="vm-btns">
+      <div class="vm-btn a">A — ANSWER THE INTERCOM</div>
+      <div class="vm-btn b">B — CHECK EMPTY CARRIAGE</div>
+    </div>
+    <div class="vm-foot">COMMENT A OR B · MAJORITY DECIDES NIGHT 3</div>
+  </div>
+  <div id="follow-pill"><span>FOLLOW FOR NIGHT 3</span></div>
+  <div id="sfx-word"></div>
+  <div id="speaker-tag"><span id="speaker-text"></span></div>
+  <div id="caption-bar"><span id="caption-text"></span></div>
+
+  <script src="vendor/three.min.js"></script>
+  <script src="src/halftone-shader.js"></script>
+  <script src="src/character-rigs.js"></script>
+  <script src="src/env-comic.js"></script>
+  <script src="src/night1-panels.js"></script>
+  <script src="src/v3-story-panels.js"></script>
+  <script src="src/night2-panels.js"></script>
+  <script src="src/story-config.js"></script>
+  <script>
+    const W = 1080, H = 1920;
+    const STORY = window.PZ_NIGHT2;
+    const RIGS = window.PZ_RIGS;
+    const P1 = window.PZ_NIGHT1_PANELS;
+    const V3 = window.PZ_V3_PANELS;
+    const N2 = window.PZ_N2_PANELS;
+
+    const canvas = document.getElementById('gl-canvas');
+    const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, preserveDrawingBuffer: true });
+    renderer.setSize(W, H, false); renderer.setPixelRatio(1); renderer.setClearColor('#101116', 1);
+    const scene = new THREE.Scene(); scene.fog = new THREE.Fog('#101116', 10, 32);
+    const camera = new THREE.PerspectiveCamera(42, W / H, 0.1, 70);
+    const world = window.PZ_WORLD.createSubwayWorld();
+    const ctrl = P1.createControlRoomSet();
+    scene.add(world.group); scene.add(ctrl.group);
+
+    const pCanvas = document.getElementById('panel-canvas'), pCtx = pCanvas.getContext('2d');
+    const clockEl = document.getElementById('clock-panel'), clockCtx = document.getElementById('c-clock').getContext('2d');
+    const insetEl = document.getElementById('inset-panel'), insetCtx = document.getElementById('c-inset').getContext('2d');
+    const voteModal = document.getElementById('vote-modal'), followPill = document.getElementById('follow-pill');
+    const hud = document.getElementById('hud'), hudClock = document.getElementById('hud-clock'), hudB1 = document.getElementById('hud-b1'), hudB2 = document.getElementById('hud-b2');
+    const sfxWord = document.getElementById('sfx-word'), speedLines = document.getElementById('speed-lines');
+    const sceneDim = document.getElementById('scene-dim'), gutterWipe = document.getElementById('gutter-wipe');
+    const speakerTag = document.getElementById('speaker-tag'), speakerText = document.getElementById('speaker-text');
+    const capBar = document.getElementById('caption-bar'), capText = document.getElementById('caption-text');
+
+    const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+    const lerp = (a, b, k) => a + (b - a) * k;
+    const smooth = (k) => k * k * (3 - 2 * k);
+    const easeOutBack = (x) => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+
+    function drawClockFace(ctx, w, h, hr, mn, danger, label) {
+      ctx.fillStyle = danger ? '#2B1416' : '#172338'; ctx.fillRect(0, 0, w, h);
+      const cx = w / 2, cy = h / 2 - 22;
+      ctx.beginPath(); ctx.arc(cx, cy, 245, 0, Math.PI * 2); ctx.fillStyle = danger ? '#C83B35' : '#4B4840'; ctx.fill(); ctx.lineWidth = 18; ctx.strokeStyle = '#101116'; ctx.stroke();
+      ctx.beginPath(); ctx.arc(cx, cy, 212, 0, Math.PI * 2); ctx.fillStyle = '#D8E0D9'; ctx.fill(); ctx.lineWidth = 10; ctx.stroke();
+      for (let i = 0; i < 60; i++) {
+        const a = (i / 60) * Math.PI * 2 - Math.PI / 2, maj = i % 5 === 0;
+        ctx.strokeStyle = '#101116'; ctx.lineWidth = maj ? 11 : 4;
+        ctx.beginPath(); ctx.moveTo(cx + Math.cos(a) * (maj ? 165 : 188), cy + Math.sin(a) * (maj ? 165 : 188));
+        ctx.lineTo(cx + Math.cos(a) * 204, cy + Math.sin(a) * 204); ctx.stroke();
+      }
+      const ha = ((hr + mn / 60) / 12) * Math.PI * 2 - Math.PI / 2;
+      ctx.lineCap = 'round'; ctx.strokeStyle = '#101116'; ctx.lineWidth = 18;
+      ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + Math.cos(ha) * 108, cy + Math.sin(ha) * 108); ctx.stroke();
+      const ma = (mn / 60) * Math.PI * 2 - Math.PI / 2; ctx.lineWidth = 12;
+      ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + Math.cos(ma) * 164, cy + Math.sin(ma) * 164); ctx.stroke();
+      ctx.beginPath(); ctx.arc(cx, cy, 16, 0, Math.PI * 2); ctx.fillStyle = '#101116'; ctx.fill();
+      ctx.font = '900 72px Impact, Arial Black, sans-serif'; ctx.textAlign = 'center';
+      ctx.lineWidth = 12; ctx.strokeStyle = '#101116'; ctx.strokeText(label, cx, h - 38);
+      ctx.fillStyle = danger ? '#E2524C' : '#D99A42'; ctx.fillText(label, cx, h - 38);
+    }
+
+    function drawNoahInset(opts) {
+      insetCtx.fillStyle = opts.bg || '#172338'; insetCtx.fillRect(0, 0, 410, 410);
+      insetCtx.strokeStyle = opts.redReflect > 0.2 ? 'rgba(200,59,53,0.34)' : 'rgba(82,109,131,0.30)'; insetCtx.lineWidth = 6;
+      for (let i = -410; i < 820; i += 34) { insetCtx.beginPath(); insetCtx.moveTo(i, 0); insetCtx.lineTo(i - 120, 410); insetCtx.stroke(); }
+      insetCtx.save(); insetCtx.translate(205, 258); insetCtx.scale(2.5, 2.5);
+      RIGS.drawNoahHead(insetCtx, opts); insetCtx.restore();
+    }
+
+    function updateStation(t, danger, trainZ, redAlpha) {
+      world.group.visible = true; world.train.position.z = trainZ; world.train.visible = trainZ > -40;
+      world.boardMesh.position.set(1.92, 3.88, -6.2);
+      world.fogPuffs.forEach(p => { const u = p.userData; p.position.set(u.bx + Math.sin(t * 0.65 + u.p) * 0.6, u.by + Math.cos(t * 0.4 + u.p) * 0.14, u.bz); p.lookAt(camera.position); });
+      world.fluoros.forEach((f, i) => {
+        const fl = ((i === 1 || i === 3) && Math.sin(t * 31 + i * 2) > 0.78) ? 0.12 : (danger ? 0.35 : 0.80);
+        f.glowMat.opacity = fl * 0.62; f.tubeMat.color.set(danger ? '#9D8C8B' : '#D8E0D9');
+      });
+      world.sigBulbMat.color.set(danger ? '#FF5952' : '#3A1414');
+      world.sigBloom.material.opacity = danger ? (0.65 + 0.3 * Math.abs(Math.sin(t * 5))) : 0;
+      world.redWash.material.opacity = redAlpha;
+    }
+
+    const WIPE_CENTERS = [9.15, 14.8, 31.6, 55.1, 72.2];
+    function animateGutters(t) {
+      for (const c of WIPE_CENTERS) {
+        if (Math.abs(t - c) < 0.16) {
+          const p = (t - (c - 0.16)) / 0.32;
+          gutterWipe.style.opacity = 1; gutterWipe.style.transform = `skewX(-12deg) translateX(${lerp(1450, -1450, smooth(p))}px)`;
+          return;
+        }
+      }
+      gutterWipe.style.opacity = 0;
+    }
+
+    function renderAt(t) {
+      world.group.visible = false; ctrl.group.visible = false; pCanvas.style.display = 'none';
+      clockEl.style.opacity = 0; insetEl.style.opacity = 0; voteModal.style.opacity = 0; followPill.style.opacity = 0;
+      sfxWord.style.opacity = 0; speedLines.style.opacity = 0; sceneDim.style.opacity = 0; camera.rotation.z = 0;
+      animateGutters(t);
+
+      const shot = STORY.shots.find(s => t >= s.start && t < s.end) || STORY.shots[STORY.shots.length - 1];
+      const lt = t - shot.start, k = clamp(lt / Math.max(0.01, shot.end - shot.start), 0, 1);
+
+      switch (shot.kind) {
+        case 'branch_a_card':
+        case 'branch_a_rewind':
+          pCanvas.style.display = 'block';
+          N2.drawBranchACctvRewind(pCtx, W, H, shot.kind === 'branch_a_rewind' ? lt + 1.1 : lt * 0.4, t);
+          break;
+        case 'branch_a_turn_empty':
+          pCanvas.style.display = 'block'; N2.drawBranchATurnEmpty(pCtx, W, H, lt); break;
+        case 'ritual_gate':
+          pCanvas.style.display = 'block'; V3.drawGateLockWithHand(pCtx, W, H, k); break;
+        case 'ritual_crt':
+          pCanvas.style.display = 'block'; P1.drawCrtFeedPanel(pCtx, W, H, t); break;
+        case 'platform_zero_ret': {
+          updateStation(t, true, -48, 0.14);
+          world.boardMesh.position.set(2.85, 3.55, -6.2);
+          world.updateBoard('PLATFORM ZERO', '00:00 · AGAIN', true);
+          camera.position.set(-0.4, 2.0, lerp(3.8, 2.8, smooth(k))); camera.lookAt(1.6, 3.55, -6.2);
+          clockEl.style.opacity = 1; drawClockFace(clockCtx, 700, 700, 12, 16, true, '12:16 AM');
+          break;
+        }
+        case 'train_return': {
+          const trainZ = lerp(-23.0, -3.2, 1 - Math.pow(1 - k, 2.1));
+          updateStation(t, true, trainZ, lerp(0.08, 0.16, k));
+          world.boardMesh.position.set(2.85, 3.45, -6.2);
+          world.updateBoard('PLATFORM ZERO', '00:00 · UNLISTED', true);
+          camera.position.set(lerp(-1.2, -0.45, smooth(k)), lerp(0.82, 1.18, k), lerp(4.8, 3.6, smooth(k)));
+          camera.lookAt(1.85, 1.42, trainZ + 2.0);
+          speedLines.style.opacity = (1 - k * 0.6) * 0.72;
+          sfxWord.style.opacity = 1; sfxWord.style.top = '960px'; sfxWord.textContent = 'RUMBLE...';
+          break;
+        }
+        case 'empty_seats':
+          pCanvas.style.display = 'block'; N2.drawEmptyCarriageSeats(pCtx, W, H, lt, t); break;
+        case 'tracking_blank':
+          pCanvas.style.display = 'block'; N2.drawTrackingBlank(pCtx, W, H, lt, t); break;
+        case 'cam_check_empty':
+          pCanvas.style.display = 'block'; P1.drawCrtFeedPanel(pCtx, W, H, t); break;
+        case 'intercom_unplugged':
+          pCanvas.style.display = 'block'; N2.drawIntercomUnplugged(pCtx, W, H, lt, t); break;
+        case 'intercom_call_1':
+          pCanvas.style.display = 'block'; N2.drawIntercomSpeakerCall(pCtx, W, H, lt, t, t >= 39.8 ? '“Noah?”' : ''); break;
+        case 'hand_hover_switch':
+          pCanvas.style.display = 'block'; N2.drawHandHoverSwitch(pCtx, W, H, lt, t); break;
+        case 'memory_flash_beat': {
+          // Two brief warm-amber abstract memory flashes inside Noah's stunned close-up!
+          const isFlash = (lt > 1.8 && lt < 2.55) || (lt > 4.4 && lt < 5.15);
+          if (isFlash) {
+            pCanvas.style.display = 'block'; N2.drawMemoryFlash(pCtx, W, H, lt);
+          } else {
+            ctrl.group.visible = true; ctrl.updateCRT(t, true);
+            camera.position.set(0.0, 2.5, 4.9); camera.lookAt(0, 2.1, -0.5);
+            sceneDim.style.opacity = 0.65;
+            insetEl.style.opacity = 1; insetEl.style.right = '350px'; insetEl.style.top = '480px';
+            insetEl.style.transform = 'rotate(-1deg) scale(1.22)';
+            drawNoahInset({ bg: '#221518', yaw: 0.05, brow: 0.78, widen: 0.88, mouth: 'gasp', redReflect: 0.65, sweat: clamp(lt / 4.5, 0.2, 1) });
+          }
+          break;
+        }
+        case 'intercom_call_2':
+          pCanvas.style.display = 'block'; N2.drawIntercomSpeakerCall(pCtx, W, H, lt, t, '“Little Noey...?”'); break;
+        case 'intercom_dead':
+          pCanvas.style.display = 'block'; N2.drawIntercomDead(pCtx, W, H, lt); break;
+        case 'desk_paper_star':
+          pCanvas.style.display = 'block'; N2.drawDeskPaperStar(pCtx, W, H, lt); break;
+        case 'star_flip':
+          pCanvas.style.display = 'block'; N2.drawPaperStarFlipReveal(pCtx, W, H, lt, false); break;
+        case 'star_message':
+          pCanvas.style.display = 'block'; N2.drawPaperStarFlipReveal(pCtx, W, H, lt, true); break;
+        case 'vote_modal': {
+          ctrl.group.visible = true; ctrl.updateCRT(t, true);
+          camera.position.set(0, 2.5, 4.8); camera.lookAt(0, 2.1, -0.5);
+          sceneDim.style.opacity = 0.86;
+          const mp = clamp(lt / 0.28, 0, 1);
+          voteModal.style.opacity = mp; voteModal.style.transform = `rotate(-1.2deg) scale(${easeOutBack(mp)})`;
+          if (lt >= 1.5) { const fp = clamp((lt - 1.5) / 0.25, 0, 1); followPill.style.opacity = fp; followPill.style.transform = `scale(${easeOutBack(fp)})`; }
+          break;
+        }
+      }
+
+      if (shot.kind !== 'memory_flash_beat') { insetEl.style.right = '54px'; insetEl.style.top = '418px'; }
+      if (shot.kind !== 'vote_modal') {
+        hud.style.opacity = 1; hudClock.textContent = shot.clock; hudClock.className = 'hud-clock' + (shot.danger ? ' danger' : '');
+        hudB1.textContent = shot.b1; hudB1.className = 'hud-badge' + (shot.danger ? ' alert' : '');
+        hudB2.textContent = shot.b2; hudB2.className = 'hud-badge' + (shot.danger ? ' alert' : '');
+      } else hud.style.opacity = 0;
+
+      const cap = STORY.captions.find(c => t >= c.s && t < c.e);
+      if (cap) {
+        capBar.style.opacity = 1; capText.innerHTML = cap.html;
+        if (cap.sp) { speakerTag.style.opacity = 1; speakerTag.className = 'red'; speakerText.textContent = cap.sp; }
+        else speakerTag.style.opacity = 0;
+      } else { capBar.style.opacity = 0; speakerTag.style.opacity = 0; }
+
+      renderer.render(scene, camera);
+    }
+
+    window.renderAt = renderAt;
+    window.__ready = true;
+    renderAt(0.8);
+  </script>
+</body>
+</html>

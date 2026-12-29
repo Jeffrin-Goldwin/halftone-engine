@@ -1,0 +1,253 @@
+{
+  "episode": "night-01",
+  "title": "The New Operator (Full Natural Voice Cut)",
+  "duration_seconds": 123.2,
+  "video_input": "Trial/Platform Zero/night1-animatic/platform-zero-night1-finalcut-full.mp4",
+  "video_output": "Trial/Platform Zero/night1-animatic/platform-zero-night1-voiced-full.mp4",
+  "model_design": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+  "model_base": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+  "dialogue": [
+    {
+      "id": "nar-001",
+      "character": "narrator",
+      "start": 0.20,
+      "max_duration": 6.24,
+      "emotion": "calm",
+      "delivery": "slow_restrained",
+      "fx": "none",
+      "text": "Meridian Station closed in 1998. Tonight, a train arrives.",
+      "output": "narrator/nar-001.wav"
+    },
+    {
+      "id": "nar-002",
+      "character": "narrator",
+      "start": 6.90,
+      "max_duration": 3.76,
+      "emotion": "calm",
+      "delivery": "measured",
+      "fx": "none",
+      "text": "Eleven forty-seven PM. First shift.",
+      "output": "narrator/nar-002.wav"
+    },
+    {
+      "id": "rook-001",
+      "character": "mr-rook",
+      "start": 11.00,
+      "max_duration": 4.24,
+      "emotion": "calm",
+      "delivery": "quiet_warning",
+      "fx": "rook_room",
+      "text": "Whatever happens tonight, do not let the seventh train stop.",
+      "output": "mr-rook/rook-001.wav"
+    },
+    {
+      "id": "nar-003",
+      "character": "narrator",
+      "start": 15.65,
+      "max_duration": 2.16,
+      "emotion": "ominous",
+      "delivery": "quiet_measured",
+      "fx": "none",
+      "text": "Stamped with a zero.",
+      "output": "narrator/nar-003.wav"
+    },
+    {
+      "id": "nar-004",
+      "character": "narrator",
+      "start": 18.50,
+      "max_duration": 10.48,
+      "emotion": "somber",
+      "delivery": "slow_atmospheric",
+      "fx": "none",
+      "text": "Seven passengers vanished here twenty-eight years ago. No bodies. No explanation. Last month, the city quietly reopened it for overnight test runs.",
+      "output": "narrator/nar-004.wav"
+    },
+    {
+      "id": "nar-005",
+      "character": "narrator",
+      "start": 29.60,
+      "max_duration": 4.56,
+      "emotion": "calm",
+      "delivery": "measured",
+      "fx": "none",
+      "text": "Beside the monitors, you find a yellowed sheet. Seven rules.",
+      "output": "narrator/nar-005.wav"
+    },
+    {
+      "id": "nar-006",
+      "character": "narrator",
+      "start": 34.80,
+      "max_duration": 4.00,
+      "emotion": "serious",
+      "delivery": "deliberate",
+      "fx": "none",
+      "text": "One. Never open the platform gates after midnight.",
+      "output": "narrator/nar-006.wav"
+    },
+    {
+      "id": "nar-007",
+      "character": "narrator",
+      "start": 39.15,
+      "max_duration": 4.80,
+      "emotion": "serious",
+      "delivery": "deliberate",
+      "fx": "none",
+      "text": "Two. If you hear footsteps behind you, keep walking.",
+      "output": "narrator/nar-007.wav"
+    },
+    {
+      "id": "nar-008",
+      "character": "narrator",
+      "start": 44.30,
+      "max_duration": 4.32,
+      "emotion": "serious",
+      "delivery": "deliberate",
+      "fx": "none",
+      "text": "Three. Never answer an announcement that uses your name.",
+      "output": "narrator/nar-008.wav"
+    },
+    {
+      "id": "nar-009",
+      "character": "narrator",
+      "start": 48.95,
+      "max_duration": 5.76,
+      "emotion": "serious",
+      "delivery": "deliberate",
+      "fx": "none",
+      "text": "Four. If a train arrives with its lights off, do not look into its windows.",
+      "output": "narrator/nar-009.wav"
+    },
+    {
+      "id": "nar-010",
+      "character": "narrator",
+      "start": 55.05,
+      "max_duration": 4.56,
+      "emotion": "serious",
+      "delivery": "deliberate",
+      "fx": "none",
+      "text": "Five. Never check Platform Four's camera after one AM.",
+      "output": "narrator/nar-010.wav"
+    },
+    {
+      "id": "nar-011",
+      "character": "narrator",
+      "start": 59.95,
+      "max_duration": 5.76,
+      "emotion": "serious",
+      "delivery": "deliberate",
+      "fx": "none",
+      "text": "Six. If the board shows zero-zero-zero-zero, shut down the control room.",
+      "output": "narrator/nar-011.wav"
+    },
+    {
+      "id": "nar-012",
+      "character": "narrator",
+      "start": 66.35,
+      "max_duration": 5.84,
+      "emotion": "uneasy",
+      "delivery": "slow_drop",
+      "fx": "none",
+      "text": "The seventh rule was scratched out. Hard. Just faint red ink underneath.",
+      "output": "narrator/nar-012.wav"
+    },
+    {
+      "id": "nar-013",
+      "character": "narrator",
+      "start": 72.85,
+      "max_duration": 3.60,
+      "emotion": "calm",
+      "delivery": "steady",
+      "fx": "none",
+      "text": "Midnight. Six test runs passed.",
+      "output": "narrator/nar-013.wav"
+    },
+    {
+      "id": "nar-014",
+      "character": "narrator",
+      "start": 77.00,
+      "max_duration": 1.76,
+      "emotion": "calm",
+      "delivery": "crisp",
+      "fx": "none",
+      "text": "Lock Gate Four.",
+      "output": "narrator/nar-014.wav"
+    },
+    {
+      "id": "nar-015",
+      "character": "narrator",
+      "start": 79.35,
+      "max_duration": 1.52,
+      "emotion": "calm",
+      "delivery": "crisp",
+      "fx": "none",
+      "text": "Check the empty feeds.",
+      "output": "narrator/nar-015.wav"
+    },
+    {
+      "id": "nar-016",
+      "character": "narrator",
+      "start": 81.50,
+      "max_duration": 3.52,
+      "emotion": "calm",
+      "delivery": "quiet_measured",
+      "fx": "none",
+      "text": "Write it down. Night one. Quiet.",
+      "output": "narrator/nar-016.wav"
+    },
+    {
+      "id": "nar-017",
+      "character": "narrator",
+      "start": 86.05,
+      "max_duration": 5.76,
+      "emotion": "tense",
+      "delivery": "slow_reveal",
+      "fx": "none",
+      "text": "At twelve-sixteen AM, the board flickers. Platform Zero. There is no Platform Zero.",
+      "output": "narrator/nar-017.wav"
+    },
+    {
+      "id": "nar-018",
+      "character": "narrator",
+      "start": 92.45,
+      "max_duration": 4.08,
+      "emotion": "urgent",
+      "delivery": "tight_controlled",
+      "fx": "none",
+      "text": "You slam the pass lever forward. The signal stays red.",
+      "output": "narrator/nar-018.wav"
+    },
+    {
+      "id": "nar-019",
+      "character": "narrator",
+      "start": 97.15,
+      "max_duration": 7.36,
+      "emotion": "dread",
+      "delivery": "slow_deliberate",
+      "fx": "none",
+      "text": "The seventh train glides out of the dark. Windows pitch black. No driver. It stops.",
+      "output": "narrator/nar-019.wav"
+    },
+    {
+      "id": "nar-020",
+      "character": "narrator",
+      "start": 105.25,
+      "max_duration": 5.44,
+      "emotion": "quiet_dread",
+      "delivery": "intimate_slow",
+      "fx": "none",
+      "text": "The doors slide open. A little girl knocks on the glass. Three times.",
+      "output": "narrator/nar-020.wav"
+    },
+    {
+      "id": "pa-001",
+      "character": "narrator",
+      "start": 115.40,
+      "max_duration": 1.28,
+      "emotion": "eerily_calm",
+      "delivery": "cold_flat",
+      "fx": "pa_radio",
+      "text": "Welcome back, Noah.",
+      "output": "narrator/pa-001.wav"
+    }
+  ]
+}

@@ -1,0 +1,5372 @@
+{
+  "schemaVersion": "1.0.0",
+  "phase": "phase2_full_alignment",
+  "episodeId": "night-02",
+  "episodeTitle": "The Empty Train (Branch A — Timed Master)",
+  "generatedAt": "2026-12-27T18:34:35.436Z",
+  "durationSeconds": 77.7,
+  "fps": 24,
+  "animationCadence": "12 FPS on twos inside 24 FPS output",
+  "inputHashes": {
+    "storyConfigHash": "95e75878aebcd4ab2991c2ce8ea5cc2523be111d75abc5da7b3aacd9e96cf0d7",
+    "narrationManifestHash": "595bfc0bfea844d4fc2f0652213a87a0a521cda4987c4cc6a88473a0c017f650"
+  },
+  "summary": {
+    "totalScenes": 20,
+    "totalNarrationSegments": 16,
+    "totalStoryEvents": 29,
+    "averageEffectiveScore": 89,
+    "averageConfidence": 0.867,
+    "bandCounts": {
+      "Excellent": 10,
+      "Good": 5,
+      "Needs improvement": 5,
+      "Rejected": 0
+    },
+    "criticalDefectsCount": 0,
+    "cacheHits": 16,
+    "cacheMisses": 0
+  },
+  "readinessGate": {
+    "readyForRender": true,
+    "blockingReasons": [],
+    "missingCriticalEventIds": [],
+    "unresolvedCriticalVisualDefectIds": [],
+    "criticalContinuityFailureIds": [],
+    "unvalidatedRequiredSceneIds": [],
+    "manualOverridesApplied": []
+  },
+  "narrationAnalysis": {
+    "episodeId": "night-02",
+    "manifestHash": "c3dfe6e6ad1d010974418c5179e7e4aefedc6de4d12cccff86b6e43c8d56c308",
+    "totalSegments": 16,
+    "totalEvents": 29,
+    "cacheHits": 16,
+    "cacheMisses": 0,
+    "segments": [
+      {
+        "segmentId": "n2-nar-001",
+        "speaker": "narrator",
+        "start": 0.2,
+        "end": 2.95,
+        "rawText": "Night two. You chose to check the camera.",
+        "contentHash": "4a09e1d549aa0ad1907fe920e11790e2b479721f8fb1f416165a8c9756199062",
+        "events": [
+          {
+            "id": "n2-nar-001_e1",
+            "segmentId": "n2-nar-001",
+            "eventIndex": 0,
+            "orderIndex": 0,
+            "start": 0.2,
+            "end": 0.887,
+            "text": "Night two.",
+            "summary": "Night two.",
+            "characters": [],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "calm",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "n2-nar-001_e1_ev1",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"calm\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          },
+          {
+            "id": "n2-nar-001_e2",
+            "segmentId": "n2-nar-001",
+            "eventIndex": 1,
+            "orderIndex": 1,
+            "start": 0.887,
+            "end": 2.95,
+            "text": "You chose to check the camera.",
+            "summary": "You chose to check the camera.",
+            "characters": [
+              "noah"
+            ],
+            "actions": [],
+            "props": [
+              "monitors"
+            ],
+            "environments": [],
+            "emotionalState": "calm",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "n2-nar-001_e2_ev1",
+                "category": "character",
+                "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": true
+              },
+              {
+                "id": "n2-nar-001_e2_ev2",
+                "category": "prop",
+                "description": "Story prop \"monitors\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "n2-nar-001_e2_ev3",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"calm\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "n2-nar-002",
+        "speaker": "narrator",
+        "start": 3.25,
+        "end": 8.82,
+        "rawText": "On the monitor, a figure stands directly behind you. You turn around. Nobody is there.",
+        "contentHash": "6724c33bac69b4932207f960bb8a93b86f594f322fddc30e31dfc34f4b4b02d0",
+        "events": [
+          {
+            "id": "n2-nar-002_e1",
+            "segmentId": "n2-nar-002",
+            "eventIndex": 0,
+            "orderIndex": 2,
+            "start": 3.25,
+            "end": 6.592,
+            "text": "On the monitor, a figure stands directly behind you.",
+            "summary": "On the monitor, a figure stands directly behind you.",
+            "characters": [
+              "noah"
+            ],
+            "actions": [],
+            "props": [
+              "monitors"
+            ],
+            "environments": [
+              "control-room"
+            ],
+            "emotionalState": "tense",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "n2-nar-002_e1_ev1",
+                "category": "character",
+                "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": true
+              },
+              {
+                "id": "n2-nar-002_e1_ev2",
+                "category": "prop",
+                "description": "Story prop \"monitors\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "n2-nar-002_e1_ev3",
+                "category": "environment",
+                "description": "Scene staging matches environment \"control-room\".",
+                "required": true
+              },
+              {
+                "id": "n2-nar-002_e1_ev4",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"tense\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          },
+          {
+            "id": "n2-nar-002_e2",
+            "segmentId": "n2-nar-002",
+            "eventIndex": 1,
+            "orderIndex": 3,
+            "start": 6.592,
+            "end": 7.706,
+            "text": "You turn around.",
+            "summary": "You turn around.",
+            "characters": [
+              "noah"
+            ],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "tense",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "n2-nar-002_e2_ev1",
+                "category": "character",
+                "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": true
+              },
+              {
+                "id": "n2-nar-002_e2_ev2",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"tense\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          },
+          {
+            "id": "n2-nar-002_e3",
+            "segmentId": "n2-nar-002",
+            "eventIndex": 2,
+            "orderIndex": 4,
+            "start": 7.706,
+            "end": 8.82,
+            "text": "Nobody is there.",
+            "summary": "Nobody is there.",
+            "characters": [],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "tense",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "n2-nar-002_e3_ev1",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"tense\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "n2-nar-003",
+        "speaker": "narrator",
+        "start": 9.25,
+        "end": 14.5,
+        "rawText": "The next night starts just like the last. Lock Gate Four. Check the feeds.",
+        "contentHash": "14530f65ceb1068a062d91777710c4849d2c3d3e0c161b5fe9aa907e1de67de7",
+        "events": [
+          {
+            "id": "n2-nar-003_e1",
+            "segmentId": "n2-nar-003",
+            "eventIndex": 0,
+            "orderIndex": 5,
+            "start": 9.25,
+            "end": 12.25,
+            "text": "The next night starts just like the last.",
+            "summary": "The next night starts just like the last.",
+            "characters": [],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "calm",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "n2-nar-003_e1_ev1",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"calm\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          },
+          {
+            "id": "n2-nar-003_e2",
+            "segmentId": "n2-nar-003",
+            "eventIndex": 1,
+            "orderIndex": 6,
+            "start": 12.25,
+            "end": 13.375,
+            "text": "Lock Gate Four.",
+            "summary": "Lock Gate Four.",
+            "characters": [],
+            "actions": [
+              "lock_gate"
+            ],
+            "props": [
+              "gate-4"
+            ],
+            "environments": [
+              "gate-4"
+            ],
+            "emotionalState": "calm",
+            "narrativeImportance": "high",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "n2-nar-003_e2_ev1",
+                "category": "prop",
+                "description": "Story prop \"gate-4\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "n2-nar-003_e2_ev2",
+                "category": "action",
+                "description": "Visual beat depicts action \"lock_gate\".",
+                "required": true
+              },
+              {
+                "id": "n2-nar-003_e2_ev3",
+                "category": "environment",
+                "description": "Scene staging matches environment \"gate-4\".",
+                "required": true
+              },
+              {
+                "id": "n2-nar-003_e2_ev4",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"calm\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          },
+          {
+            "id": "n2-nar-003_e3",
+            "segmentId": "n2-nar-003",
+            "eventIndex": 2,
+            "orderIndex": 7,
+            "start": 13.375,
+            "end": 14.5,
+            "text": "Check the feeds.",
+            "summary": "Check the feeds.",
+            "characters": [],
+            "actions": [
+              "check_monitors"
+            ],
+            "props": [
+              "monitors"
+            ],
+            "environments": [
+              "control-room"
+            ],
+            "emotionalState": "calm",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "n2-nar-003_e3_ev1",
+                "category": "prop",
+                "description": "Story prop \"monitors\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "n2-nar-003_e3_ev2",
+                "category": "action",
+                "description": "Visual beat depicts action \"check_monitors\".",
+                "required": true
+              },
+              {
+                "id": "n2-nar-003_e3_ev3",
+                "category": "environment",
+                "description": "Scene staging matches environment \"control-room\".",
+                "required": true
+              },
+              {
+                "id": "n2-nar-003_e3_ev4",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"calm\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "n2-nar-004",
+        "speaker": "narrator",
+        "start": 14.9,
+        "end": 18.9,
+        "rawText": "Then, at twelve-sixteen AM, the same red signal ignites.",
+        "contentHash": "e7bedcb08c79d6658c80e2ba8cfc6a82580955906be2004bce590e3874e18e4c",
+        "events": [
+          {
+            "id": "n2-nar-004_e1",
+            "segmentId": "n2-nar-004",
+            "eventIndex": 0,
+            "orderIndex": 8,
+            "start": 14.9,
+            "end": 18.9,
+            "text": "Then, at twelve-sixteen AM, the same red signal ignites.",
+            "summary": "Then, at twelve-sixteen AM, the same red signal ignites.",
+            "characters": [],
+            "actions": [],
+            "props": [
+              "signal-lamp",
+              "clock"
+            ],
+            "environments": [],
+            "emotionalState": "tense",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "n2-nar-004_e1_ev1",
+                "category": "prop",
+                "description": "Story prop \"signal-lamp\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "n2-nar-004_e1_ev2",
+                "category": "prop",
+                "description": "Story prop \"clock\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "n2-nar-004_e1_ev3",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"tense\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "n2-nar-005",
+        "speaker": "narrator",
+        "start": 19.3,
+        "end": 25.73,
+        "rawText": "The same steel-grey train glides out of the tunnel. This time, every carriage is completely empty.",
+        "contentHash": "8de886f3b24cb47f76027fed25a92877e2ee0b35f7932a7c079fc9d5d1342081",
+        "events": [
+          {
+            "id": "n2-nar-005_e1",
+            "segmentId": "n2-nar-005",
+            "eventIndex": 0,
+            "orderIndex": 9,
+            "start": 19.3,
+            "end": 22.917,
+            "text": "The same steel-grey train glides out of the tunnel.",
+            "summary": "The same steel-grey train glides out of the tunnel.",
+            "characters": [],
+            "actions": [
+              "train_arrive"
+            ],
+            "props": [
+              "train"
+            ],
+            "environments": [],
+            "emotionalState": "dread",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "n2-nar-005_e1_ev1",
+                "category": "prop",
+                "description": "Story prop \"train\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "n2-nar-005_e1_ev2",
+                "category": "action",
+                "description": "Visual beat depicts action \"train_arrive\".",
+                "required": true
+              },
+              {
+                "id": "n2-nar-005_e1_ev3",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"dread\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          },
+          {
+            "id": "n2-nar-005_e2",
+            "segmentId": "n2-nar-005",
+            "eventIndex": 1,
+            "orderIndex": 10,
+            "start": 22.917,
+            "end": 25.73,
+            "text": "This time, every carriage is completely empty.",
+            "summary": "This time, every carriage is completely empty.",
+            "characters": [],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "dread",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "n2-nar-005_e2_ev1",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"dread\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "n2-nar-006",
+        "speaker": "narrator",
+        "start": 26.15,
+        "end": 31.26,
+        "rawText": "You check the tracking system. Nothing. You check the platform cameras. Nothing.",
+        "contentHash": "29b9a37259dddb7a6babeaede7291c3f5749dd767bd76b258374045a8145e4ac",
+        "events": [
+          {
+            "id": "n2-nar-006_e1",
+            "segmentId": "n2-nar-006",
+            "eventIndex": 0,
+            "orderIndex": 11,
+            "start": 26.15,
+            "end": 28.705,
+            "text": "You check the tracking system. Nothing.",
+            "summary": "You check the tracking system. Nothing.",
+            "characters": [
+              "noah"
+            ],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "uneasy",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "n2-nar-006_e1_ev1",
+                "category": "character",
+                "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": true
+              },
+              {
+                "id": "n2-nar-006_e1_ev2",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"uneasy\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          },
+          {
+            "id": "n2-nar-006_e2",
+            "segmentId": "n2-nar-006",
+            "eventIndex": 1,
+            "orderIndex": 12,
+            "start": 28.705,
+            "end": 31.26,
+            "text": "You check the platform cameras. Nothing.",
+            "summary": "You check the platform cameras. Nothing.",
+            "characters": [
+              "noah"
+            ],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "uneasy",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "n2-nar-006_e2_ev1",
+                "category": "character",
+                "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": true
+              },
+              {
+                "id": "n2-nar-006_e2_ev2",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"uneasy\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "n2-nar-007",
+        "speaker": "narrator",
+        "start": 31.7,
+        "end": 36.49,
+        "rawText": "Then the old intercom clicks on. Its cord hangs unplugged beside the desk.",
+        "contentHash": "1ff05c33c1670a80640e83d3cac2ee70238a5abe30df287c7868de8762510335",
+        "events": [
+          {
+            "id": "n2-nar-007_e1",
+            "segmentId": "n2-nar-007",
+            "eventIndex": 0,
+            "orderIndex": 13,
+            "start": 31.7,
+            "end": 33.911,
+            "text": "Then the old intercom clicks on.",
+            "summary": "Then the old intercom clicks on.",
+            "characters": [],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "tense",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "n2-nar-007_e1_ev1",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"tense\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          },
+          {
+            "id": "n2-nar-007_e2",
+            "segmentId": "n2-nar-007",
+            "eventIndex": 1,
+            "orderIndex": 14,
+            "start": 33.911,
+            "end": 36.49,
+            "text": "Its cord hangs unplugged beside the desk.",
+            "summary": "Its cord hangs unplugged beside the desk.",
+            "characters": [],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "tense",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "n2-nar-007_e2_ev1",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"tense\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          }
+        ],
+        "confidence": 0.62,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "n2-nar-008",
+        "speaker": "narrator",
+        "start": 36.95,
+        "end": 39.18,
+        "rawText": "A little girl's voice whispers through the static.",
+        "contentHash": "37167c86cd5876962ea89421b29e2cf414801bae12f25a4c74c416d0fc86d795",
+        "events": [
+          {
+            "id": "n2-nar-008_e1",
+            "segmentId": "n2-nar-008",
+            "eventIndex": 0,
+            "orderIndex": 15,
+            "start": 36.95,
+            "end": 39.18,
+            "text": "A little girl's voice whispers through the static.",
+            "summary": "A little girl's voice whispers through the static.",
+            "characters": [
+              "june"
+            ],
+            "actions": [],
+            "props": [],
+            "environments": [
+              "train-interior"
+            ],
+            "emotionalState": "quiet_dread",
+            "narrativeImportance": "medium",
+            "isRevelation": true,
+            "requiredVisualEvidence": [
+              {
+                "id": "n2-nar-008_e1_ev1",
+                "category": "character",
+                "description": "Character \"june\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": true
+              },
+              {
+                "id": "n2-nar-008_e1_ev2",
+                "category": "environment",
+                "description": "Scene staging matches environment \"train-interior\".",
+                "required": true
+              },
+              {
+                "id": "n2-nar-008_e1_ev3",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"quiet_dread\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "n2-june-001",
+        "speaker": "little-girl",
+        "start": 39.85,
+        "end": 40.97,
+        "rawText": "Noah?",
+        "contentHash": "d742fd1369bbcf519a8b3f34ff57cc5f995c1825e8f142f4fed07dd52bd99926",
+        "events": [
+          {
+            "id": "n2-june-001_e1",
+            "segmentId": "n2-june-001",
+            "eventIndex": 0,
+            "orderIndex": 16,
+            "start": 39.85,
+            "end": 40.97,
+            "text": "Noah?",
+            "summary": "Noah?",
+            "characters": [
+              "noah"
+            ],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "quiet_dread",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "n2-june-001_e1_ev1",
+                "category": "character",
+                "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": true
+              },
+              {
+                "id": "n2-june-001_e1_ev2",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"quiet_dread\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "n2-nar-009",
+        "speaker": "narrator",
+        "start": 42,
+        "end": 44.1,
+        "rawText": "Your hand freezes above the switch.",
+        "contentHash": "1731216eabd5afacdf79ebb99c0dff6b6c7a2770b3a0d34b9444b92aa5170c4c",
+        "events": [
+          {
+            "id": "n2-nar-009_e1",
+            "segmentId": "n2-nar-009",
+            "eventIndex": 0,
+            "orderIndex": 17,
+            "start": 42,
+            "end": 44.1,
+            "text": "Your hand freezes above the switch.",
+            "summary": "Your hand freezes above the switch.",
+            "characters": [
+              "noah"
+            ],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "uneasy",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "n2-nar-009_e1_ev1",
+                "category": "character",
+                "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": true
+              },
+              {
+                "id": "n2-nar-009_e1_ev2",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"uneasy\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "n2-nar-010",
+        "speaker": "narrator",
+        "start": 44.55,
+        "end": 51.24,
+        "rawText": "The voice says something you haven't heard since you were three years old. A name your family stopped using after your sister disappeared.",
+        "contentHash": "65f046d924af3d8edfcb601ed628483717a6dc88dbfdac49616c40e9bc63db01",
+        "events": [
+          {
+            "id": "n2-nar-010_e1",
+            "segmentId": "n2-nar-010",
+            "eventIndex": 0,
+            "orderIndex": 18,
+            "start": 44.55,
+            "end": 48.331,
+            "text": "The voice says something you haven't heard since you were three years old.",
+            "summary": "The voice says something you haven't heard since you were three years old.",
+            "characters": [
+              "noah"
+            ],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "somber",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "n2-nar-010_e1_ev1",
+                "category": "character",
+                "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": true
+              },
+              {
+                "id": "n2-nar-010_e1_ev2",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"somber\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          },
+          {
+            "id": "n2-nar-010_e2",
+            "segmentId": "n2-nar-010",
+            "eventIndex": 1,
+            "orderIndex": 19,
+            "start": 48.331,
+            "end": 51.24,
+            "text": "A name your family stopped using after your sister disappeared.",
+            "summary": "A name your family stopped using after your sister disappeared.",
+            "characters": [
+              "noah"
+            ],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "somber",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "n2-nar-010_e2_ev1",
+                "category": "character",
+                "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": true
+              },
+              {
+                "id": "n2-nar-010_e2_ev2",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"somber\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "n2-june-002",
+        "speaker": "little-girl",
+        "start": 51.75,
+        "end": 54.23,
+        "rawText": "Little Noey... are you still there?",
+        "contentHash": "cb5636aedee3d4cff31efffd227d15e15bc5963d1a7212277908ca904b8e45f8",
+        "events": [
+          {
+            "id": "n2-june-002_e1",
+            "segmentId": "n2-june-002",
+            "eventIndex": 0,
+            "orderIndex": 20,
+            "start": 51.75,
+            "end": 52.577,
+            "text": "Little Noey...",
+            "summary": "Little Noey...",
+            "characters": [],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "quiet_dread",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "n2-june-002_e1_ev1",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"quiet_dread\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          },
+          {
+            "id": "n2-june-002_e2",
+            "segmentId": "n2-june-002",
+            "eventIndex": 1,
+            "orderIndex": 21,
+            "start": 52.577,
+            "end": 54.23,
+            "text": "are you still there?",
+            "summary": "are you still there?",
+            "characters": [
+              "noah"
+            ],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "quiet_dread",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "n2-june-002_e2_ev1",
+                "category": "character",
+                "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": true
+              },
+              {
+                "id": "n2-june-002_e2_ev2",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"quiet_dread\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "n2-nar-011",
+        "speaker": "narrator",
+        "start": 55.35,
+        "end": 60.4,
+        "rawText": "The intercom goes dead. On the desk, beside your brass key, something is waiting.",
+        "contentHash": "df7ebe343fd2bfef60dfb94bc476c8b66526eda739249f951da2ed91d9c9ded5",
+        "events": [
+          {
+            "id": "n2-nar-011_e1",
+            "segmentId": "n2-nar-011",
+            "eventIndex": 0,
+            "orderIndex": 22,
+            "start": 55.35,
+            "end": 56.793,
+            "text": "The intercom goes dead.",
+            "summary": "The intercom goes dead.",
+            "characters": [],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "quiet_dread",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "n2-nar-011_e1_ev1",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"quiet_dread\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          },
+          {
+            "id": "n2-nar-011_e2",
+            "segmentId": "n2-nar-011",
+            "eventIndex": 1,
+            "orderIndex": 23,
+            "start": 56.793,
+            "end": 60.4,
+            "text": "On the desk, beside your brass key, something is waiting.",
+            "summary": "On the desk, beside your brass key, something is waiting.",
+            "characters": [
+              "noah"
+            ],
+            "actions": [
+              "hand_off"
+            ],
+            "props": [
+              "brass-key"
+            ],
+            "environments": [],
+            "emotionalState": "quiet_dread",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "n2-nar-011_e2_ev1",
+                "category": "character",
+                "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": true
+              },
+              {
+                "id": "n2-nar-011_e2_ev2",
+                "category": "prop",
+                "description": "Story prop \"brass-key\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "n2-nar-011_e2_ev3",
+                "category": "action",
+                "description": "Visual beat depicts action \"hand_off\".",
+                "required": true
+              },
+              {
+                "id": "n2-nar-011_e2_ev4",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"quiet_dread\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "n2-nar-012",
+        "speaker": "narrator",
+        "start": 60.75,
+        "end": 64.16,
+        "rawText": "A folded paper star. You didn't bring it in.",
+        "contentHash": "2dccf9a595493a2a8f78fa395791599bb962643978bbe2ad6ccaf7d35a369bdf",
+        "events": [
+          {
+            "id": "n2-nar-012_e1",
+            "segmentId": "n2-nar-012",
+            "eventIndex": 0,
+            "orderIndex": 24,
+            "start": 60.75,
+            "end": 62.266,
+            "text": "A folded paper star.",
+            "summary": "A folded paper star.",
+            "characters": [],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "uneasy",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "n2-nar-012_e1_ev1",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"uneasy\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          },
+          {
+            "id": "n2-nar-012_e2",
+            "segmentId": "n2-nar-012",
+            "eventIndex": 1,
+            "orderIndex": 25,
+            "start": 62.266,
+            "end": 64.16,
+            "text": "You didn't bring it in.",
+            "summary": "You didn't bring it in.",
+            "characters": [
+              "noah"
+            ],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "uneasy",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "n2-nar-012_e2_ev1",
+                "category": "character",
+                "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": true
+              },
+              {
+                "id": "n2-nar-012_e2_ev2",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"uneasy\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "n2-nar-013",
+        "speaker": "narrator",
+        "start": 64.55,
+        "end": 68.48,
+        "rawText": "You slowly turn it over. In a child's handwriting, five words.",
+        "contentHash": "d0f20e90e03e5f8ed0d57a4a17ec5389e78ac2796b58ec5f2b99ee459e64007f",
+        "events": [
+          {
+            "id": "n2-nar-013_e1",
+            "segmentId": "n2-nar-013",
+            "eventIndex": 0,
+            "orderIndex": 26,
+            "start": 64.55,
+            "end": 66.336,
+            "text": "You slowly turn it over.",
+            "summary": "You slowly turn it over.",
+            "characters": [
+              "noah"
+            ],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "tense",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "n2-nar-013_e1_ev1",
+                "category": "character",
+                "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": true
+              },
+              {
+                "id": "n2-nar-013_e1_ev2",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"tense\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          },
+          {
+            "id": "n2-nar-013_e2",
+            "segmentId": "n2-nar-013",
+            "eventIndex": 1,
+            "orderIndex": 27,
+            "start": 66.336,
+            "end": 68.48,
+            "text": "In a child's handwriting, five words.",
+            "summary": "In a child's handwriting, five words.",
+            "characters": [
+              "june"
+            ],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "tense",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "n2-nar-013_e2_ev1",
+                "category": "character",
+                "description": "Character \"june\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": true
+              },
+              {
+                "id": "n2-nar-013_e2_ev2",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"tense\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "n2-nar-014",
+        "speaker": "narrator",
+        "start": 69,
+        "end": 70.44,
+        "rawText": "You promised to find me.",
+        "contentHash": "afeaa171c1ce81b7a4e2014cb47c6d003cc95e51fc81b89ecb795a5840a224d8",
+        "events": [
+          {
+            "id": "n2-nar-014_e1",
+            "segmentId": "n2-nar-014",
+            "eventIndex": 0,
+            "orderIndex": 28,
+            "start": 69,
+            "end": 70.44,
+            "text": "You promised to find me.",
+            "summary": "You promised to find me.",
+            "characters": [
+              "noah"
+            ],
+            "actions": [
+              "find"
+            ],
+            "props": [],
+            "environments": [],
+            "emotionalState": "dread",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "n2-nar-014_e1_ev1",
+                "category": "character",
+                "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": true
+              },
+              {
+                "id": "n2-nar-014_e1_ev2",
+                "category": "action",
+                "description": "Visual beat depicts action \"find\".",
+                "required": true
+              },
+              {
+                "id": "n2-nar-014_e1_ev3",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"dread\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      }
+    ],
+    "events": [
+      {
+        "id": "n2-nar-001_e1",
+        "segmentId": "n2-nar-001",
+        "eventIndex": 0,
+        "orderIndex": 0,
+        "start": 0.2,
+        "end": 0.887,
+        "text": "Night two.",
+        "summary": "Night two.",
+        "characters": [],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "calm",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "n2-nar-001_e1_ev1",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"calm\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "n2-nar-001_e2",
+        "segmentId": "n2-nar-001",
+        "eventIndex": 1,
+        "orderIndex": 1,
+        "start": 0.887,
+        "end": 2.95,
+        "text": "You chose to check the camera.",
+        "summary": "You chose to check the camera.",
+        "characters": [
+          "noah"
+        ],
+        "actions": [],
+        "props": [
+          "monitors"
+        ],
+        "environments": [],
+        "emotionalState": "calm",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "n2-nar-001_e2_ev1",
+            "category": "character",
+            "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": true
+          },
+          {
+            "id": "n2-nar-001_e2_ev2",
+            "category": "prop",
+            "description": "Story prop \"monitors\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "n2-nar-001_e2_ev3",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"calm\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "n2-nar-002_e1",
+        "segmentId": "n2-nar-002",
+        "eventIndex": 0,
+        "orderIndex": 2,
+        "start": 3.25,
+        "end": 6.592,
+        "text": "On the monitor, a figure stands directly behind you.",
+        "summary": "On the monitor, a figure stands directly behind you.",
+        "characters": [
+          "noah"
+        ],
+        "actions": [],
+        "props": [
+          "monitors"
+        ],
+        "environments": [
+          "control-room"
+        ],
+        "emotionalState": "tense",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "n2-nar-002_e1_ev1",
+            "category": "character",
+            "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": true
+          },
+          {
+            "id": "n2-nar-002_e1_ev2",
+            "category": "prop",
+            "description": "Story prop \"monitors\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "n2-nar-002_e1_ev3",
+            "category": "environment",
+            "description": "Scene staging matches environment \"control-room\".",
+            "required": true
+          },
+          {
+            "id": "n2-nar-002_e1_ev4",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"tense\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "n2-nar-002_e2",
+        "segmentId": "n2-nar-002",
+        "eventIndex": 1,
+        "orderIndex": 3,
+        "start": 6.592,
+        "end": 7.706,
+        "text": "You turn around.",
+        "summary": "You turn around.",
+        "characters": [
+          "noah"
+        ],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "tense",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "n2-nar-002_e2_ev1",
+            "category": "character",
+            "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": true
+          },
+          {
+            "id": "n2-nar-002_e2_ev2",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"tense\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "n2-nar-002_e3",
+        "segmentId": "n2-nar-002",
+        "eventIndex": 2,
+        "orderIndex": 4,
+        "start": 7.706,
+        "end": 8.82,
+        "text": "Nobody is there.",
+        "summary": "Nobody is there.",
+        "characters": [],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "tense",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "n2-nar-002_e3_ev1",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"tense\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "n2-nar-003_e1",
+        "segmentId": "n2-nar-003",
+        "eventIndex": 0,
+        "orderIndex": 5,
+        "start": 9.25,
+        "end": 12.25,
+        "text": "The next night starts just like the last.",
+        "summary": "The next night starts just like the last.",
+        "characters": [],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "calm",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "n2-nar-003_e1_ev1",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"calm\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "n2-nar-003_e2",
+        "segmentId": "n2-nar-003",
+        "eventIndex": 1,
+        "orderIndex": 6,
+        "start": 12.25,
+        "end": 13.375,
+        "text": "Lock Gate Four.",
+        "summary": "Lock Gate Four.",
+        "characters": [],
+        "actions": [
+          "lock_gate"
+        ],
+        "props": [
+          "gate-4"
+        ],
+        "environments": [
+          "gate-4"
+        ],
+        "emotionalState": "calm",
+        "narrativeImportance": "high",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "n2-nar-003_e2_ev1",
+            "category": "prop",
+            "description": "Story prop \"gate-4\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "n2-nar-003_e2_ev2",
+            "category": "action",
+            "description": "Visual beat depicts action \"lock_gate\".",
+            "required": true
+          },
+          {
+            "id": "n2-nar-003_e2_ev3",
+            "category": "environment",
+            "description": "Scene staging matches environment \"gate-4\".",
+            "required": true
+          },
+          {
+            "id": "n2-nar-003_e2_ev4",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"calm\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "n2-nar-003_e3",
+        "segmentId": "n2-nar-003",
+        "eventIndex": 2,
+        "orderIndex": 7,
+        "start": 13.375,
+        "end": 14.5,
+        "text": "Check the feeds.",
+        "summary": "Check the feeds.",
+        "characters": [],
+        "actions": [
+          "check_monitors"
+        ],
+        "props": [
+          "monitors"
+        ],
+        "environments": [
+          "control-room"
+        ],
+        "emotionalState": "calm",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "n2-nar-003_e3_ev1",
+            "category": "prop",
+            "description": "Story prop \"monitors\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "n2-nar-003_e3_ev2",
+            "category": "action",
+            "description": "Visual beat depicts action \"check_monitors\".",
+            "required": true
+          },
+          {
+            "id": "n2-nar-003_e3_ev3",
+            "category": "environment",
+            "description": "Scene staging matches environment \"control-room\".",
+            "required": true
+          },
+          {
+            "id": "n2-nar-003_e3_ev4",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"calm\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "n2-nar-004_e1",
+        "segmentId": "n2-nar-004",
+        "eventIndex": 0,
+        "orderIndex": 8,
+        "start": 14.9,
+        "end": 18.9,
+        "text": "Then, at twelve-sixteen AM, the same red signal ignites.",
+        "summary": "Then, at twelve-sixteen AM, the same red signal ignites.",
+        "characters": [],
+        "actions": [],
+        "props": [
+          "signal-lamp",
+          "clock"
+        ],
+        "environments": [],
+        "emotionalState": "tense",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "n2-nar-004_e1_ev1",
+            "category": "prop",
+            "description": "Story prop \"signal-lamp\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "n2-nar-004_e1_ev2",
+            "category": "prop",
+            "description": "Story prop \"clock\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "n2-nar-004_e1_ev3",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"tense\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "n2-nar-005_e1",
+        "segmentId": "n2-nar-005",
+        "eventIndex": 0,
+        "orderIndex": 9,
+        "start": 19.3,
+        "end": 22.917,
+        "text": "The same steel-grey train glides out of the tunnel.",
+        "summary": "The same steel-grey train glides out of the tunnel.",
+        "characters": [],
+        "actions": [
+          "train_arrive"
+        ],
+        "props": [
+          "train"
+        ],
+        "environments": [],
+        "emotionalState": "dread",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "n2-nar-005_e1_ev1",
+            "category": "prop",
+            "description": "Story prop \"train\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "n2-nar-005_e1_ev2",
+            "category": "action",
+            "description": "Visual beat depicts action \"train_arrive\".",
+            "required": true
+          },
+          {
+            "id": "n2-nar-005_e1_ev3",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"dread\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "n2-nar-005_e2",
+        "segmentId": "n2-nar-005",
+        "eventIndex": 1,
+        "orderIndex": 10,
+        "start": 22.917,
+        "end": 25.73,
+        "text": "This time, every carriage is completely empty.",
+        "summary": "This time, every carriage is completely empty.",
+        "characters": [],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "dread",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "n2-nar-005_e2_ev1",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"dread\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "n2-nar-006_e1",
+        "segmentId": "n2-nar-006",
+        "eventIndex": 0,
+        "orderIndex": 11,
+        "start": 26.15,
+        "end": 28.705,
+        "text": "You check the tracking system. Nothing.",
+        "summary": "You check the tracking system. Nothing.",
+        "characters": [
+          "noah"
+        ],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "uneasy",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "n2-nar-006_e1_ev1",
+            "category": "character",
+            "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": true
+          },
+          {
+            "id": "n2-nar-006_e1_ev2",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"uneasy\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "n2-nar-006_e2",
+        "segmentId": "n2-nar-006",
+        "eventIndex": 1,
+        "orderIndex": 12,
+        "start": 28.705,
+        "end": 31.26,
+        "text": "You check the platform cameras. Nothing.",
+        "summary": "You check the platform cameras. Nothing.",
+        "characters": [
+          "noah"
+        ],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "uneasy",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "n2-nar-006_e2_ev1",
+            "category": "character",
+            "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": true
+          },
+          {
+            "id": "n2-nar-006_e2_ev2",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"uneasy\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "n2-nar-007_e1",
+        "segmentId": "n2-nar-007",
+        "eventIndex": 0,
+        "orderIndex": 13,
+        "start": 31.7,
+        "end": 33.911,
+        "text": "Then the old intercom clicks on.",
+        "summary": "Then the old intercom clicks on.",
+        "characters": [],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "tense",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "n2-nar-007_e1_ev1",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"tense\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "n2-nar-007_e2",
+        "segmentId": "n2-nar-007",
+        "eventIndex": 1,
+        "orderIndex": 14,
+        "start": 33.911,
+        "end": 36.49,
+        "text": "Its cord hangs unplugged beside the desk.",
+        "summary": "Its cord hangs unplugged beside the desk.",
+        "characters": [],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "tense",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "n2-nar-007_e2_ev1",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"tense\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "n2-nar-008_e1",
+        "segmentId": "n2-nar-008",
+        "eventIndex": 0,
+        "orderIndex": 15,
+        "start": 36.95,
+        "end": 39.18,
+        "text": "A little girl's voice whispers through the static.",
+        "summary": "A little girl's voice whispers through the static.",
+        "characters": [
+          "june"
+        ],
+        "actions": [],
+        "props": [],
+        "environments": [
+          "train-interior"
+        ],
+        "emotionalState": "quiet_dread",
+        "narrativeImportance": "medium",
+        "isRevelation": true,
+        "requiredVisualEvidence": [
+          {
+            "id": "n2-nar-008_e1_ev1",
+            "category": "character",
+            "description": "Character \"june\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": true
+          },
+          {
+            "id": "n2-nar-008_e1_ev2",
+            "category": "environment",
+            "description": "Scene staging matches environment \"train-interior\".",
+            "required": true
+          },
+          {
+            "id": "n2-nar-008_e1_ev3",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"quiet_dread\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "n2-june-001_e1",
+        "segmentId": "n2-june-001",
+        "eventIndex": 0,
+        "orderIndex": 16,
+        "start": 39.85,
+        "end": 40.97,
+        "text": "Noah?",
+        "summary": "Noah?",
+        "characters": [
+          "noah"
+        ],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "quiet_dread",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "n2-june-001_e1_ev1",
+            "category": "character",
+            "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": true
+          },
+          {
+            "id": "n2-june-001_e1_ev2",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"quiet_dread\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "n2-nar-009_e1",
+        "segmentId": "n2-nar-009",
+        "eventIndex": 0,
+        "orderIndex": 17,
+        "start": 42,
+        "end": 44.1,
+        "text": "Your hand freezes above the switch.",
+        "summary": "Your hand freezes above the switch.",
+        "characters": [
+          "noah"
+        ],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "uneasy",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "n2-nar-009_e1_ev1",
+            "category": "character",
+            "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": true
+          },
+          {
+            "id": "n2-nar-009_e1_ev2",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"uneasy\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "n2-nar-010_e1",
+        "segmentId": "n2-nar-010",
+        "eventIndex": 0,
+        "orderIndex": 18,
+        "start": 44.55,
+        "end": 48.331,
+        "text": "The voice says something you haven't heard since you were three years old.",
+        "summary": "The voice says something you haven't heard since you were three years old.",
+        "characters": [
+          "noah"
+        ],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "somber",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "n2-nar-010_e1_ev1",
+            "category": "character",
+            "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": true
+          },
+          {
+            "id": "n2-nar-010_e1_ev2",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"somber\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "n2-nar-010_e2",
+        "segmentId": "n2-nar-010",
+        "eventIndex": 1,
+        "orderIndex": 19,
+        "start": 48.331,
+        "end": 51.24,
+        "text": "A name your family stopped using after your sister disappeared.",
+        "summary": "A name your family stopped using after your sister disappeared.",
+        "characters": [
+          "noah"
+        ],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "somber",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "n2-nar-010_e2_ev1",
+            "category": "character",
+            "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": true
+          },
+          {
+            "id": "n2-nar-010_e2_ev2",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"somber\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "n2-june-002_e1",
+        "segmentId": "n2-june-002",
+        "eventIndex": 0,
+        "orderIndex": 20,
+        "start": 51.75,
+        "end": 52.577,
+        "text": "Little Noey...",
+        "summary": "Little Noey...",
+        "characters": [],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "quiet_dread",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "n2-june-002_e1_ev1",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"quiet_dread\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "n2-june-002_e2",
+        "segmentId": "n2-june-002",
+        "eventIndex": 1,
+        "orderIndex": 21,
+        "start": 52.577,
+        "end": 54.23,
+        "text": "are you still there?",
+        "summary": "are you still there?",
+        "characters": [
+          "noah"
+        ],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "quiet_dread",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "n2-june-002_e2_ev1",
+            "category": "character",
+            "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": true
+          },
+          {
+            "id": "n2-june-002_e2_ev2",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"quiet_dread\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "n2-nar-011_e1",
+        "segmentId": "n2-nar-011",
+        "eventIndex": 0,
+        "orderIndex": 22,
+        "start": 55.35,
+        "end": 56.793,
+        "text": "The intercom goes dead.",
+        "summary": "The intercom goes dead.",
+        "characters": [],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "quiet_dread",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "n2-nar-011_e1_ev1",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"quiet_dread\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "n2-nar-011_e2",
+        "segmentId": "n2-nar-011",
+        "eventIndex": 1,
+        "orderIndex": 23,
+        "start": 56.793,
+        "end": 60.4,
+        "text": "On the desk, beside your brass key, something is waiting.",
+        "summary": "On the desk, beside your brass key, something is waiting.",
+        "characters": [
+          "noah"
+        ],
+        "actions": [
+          "hand_off"
+        ],
+        "props": [
+          "brass-key"
+        ],
+        "environments": [],
+        "emotionalState": "quiet_dread",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "n2-nar-011_e2_ev1",
+            "category": "character",
+            "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": true
+          },
+          {
+            "id": "n2-nar-011_e2_ev2",
+            "category": "prop",
+            "description": "Story prop \"brass-key\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "n2-nar-011_e2_ev3",
+            "category": "action",
+            "description": "Visual beat depicts action \"hand_off\".",
+            "required": true
+          },
+          {
+            "id": "n2-nar-011_e2_ev4",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"quiet_dread\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "n2-nar-012_e1",
+        "segmentId": "n2-nar-012",
+        "eventIndex": 0,
+        "orderIndex": 24,
+        "start": 60.75,
+        "end": 62.266,
+        "text": "A folded paper star.",
+        "summary": "A folded paper star.",
+        "characters": [],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "uneasy",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "n2-nar-012_e1_ev1",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"uneasy\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "n2-nar-012_e2",
+        "segmentId": "n2-nar-012",
+        "eventIndex": 1,
+        "orderIndex": 25,
+        "start": 62.266,
+        "end": 64.16,
+        "text": "You didn't bring it in.",
+        "summary": "You didn't bring it in.",
+        "characters": [
+          "noah"
+        ],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "uneasy",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "n2-nar-012_e2_ev1",
+            "category": "character",
+            "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": true
+          },
+          {
+            "id": "n2-nar-012_e2_ev2",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"uneasy\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "n2-nar-013_e1",
+        "segmentId": "n2-nar-013",
+        "eventIndex": 0,
+        "orderIndex": 26,
+        "start": 64.55,
+        "end": 66.336,
+        "text": "You slowly turn it over.",
+        "summary": "You slowly turn it over.",
+        "characters": [
+          "noah"
+        ],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "tense",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "n2-nar-013_e1_ev1",
+            "category": "character",
+            "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": true
+          },
+          {
+            "id": "n2-nar-013_e1_ev2",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"tense\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "n2-nar-013_e2",
+        "segmentId": "n2-nar-013",
+        "eventIndex": 1,
+        "orderIndex": 27,
+        "start": 66.336,
+        "end": 68.48,
+        "text": "In a child's handwriting, five words.",
+        "summary": "In a child's handwriting, five words.",
+        "characters": [
+          "june"
+        ],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "tense",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "n2-nar-013_e2_ev1",
+            "category": "character",
+            "description": "Character \"june\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": true
+          },
+          {
+            "id": "n2-nar-013_e2_ev2",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"tense\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "n2-nar-014_e1",
+        "segmentId": "n2-nar-014",
+        "eventIndex": 0,
+        "orderIndex": 28,
+        "start": 69,
+        "end": 70.44,
+        "text": "You promised to find me.",
+        "summary": "You promised to find me.",
+        "characters": [
+          "noah"
+        ],
+        "actions": [
+          "find"
+        ],
+        "props": [],
+        "environments": [],
+        "emotionalState": "dread",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "n2-nar-014_e1_ev1",
+            "category": "character",
+            "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": true
+          },
+          {
+            "id": "n2-nar-014_e1_ev2",
+            "category": "action",
+            "description": "Visual beat depicts action \"find\".",
+            "required": true
+          },
+          {
+            "id": "n2-nar-014_e1_ev3",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"dread\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      }
+    ]
+  },
+  "storyboardValidation": {
+    "episodeId": "night-02",
+    "totalEvents": 29,
+    "coveredEvents": 20,
+    "partialEvents": 3,
+    "missingEvents": 6,
+    "missingCriticalEventIds": [],
+    "eventLinks": [
+      {
+        "eventId": "n2-nar-001_e1",
+        "segmentId": "n2-nar-001",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_02_S01_BRANCH_A_CARD"
+        ],
+        "primarySceneId": "NIGHT_02_S01_BRANCH_A_CARD",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "n2-nar-001_e2",
+        "segmentId": "n2-nar-001",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_02_S01_BRANCH_A_CARD"
+        ],
+        "primarySceneId": "NIGHT_02_S01_BRANCH_A_CARD",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "n2-nar-002_e1",
+        "segmentId": "n2-nar-002",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_02_S02_BRANCH_A_REWIND",
+          "NIGHT_02_S03_BRANCH_A_TURN_EMPTY"
+        ],
+        "primarySceneId": "NIGHT_02_S02_BRANCH_A_REWIND",
+        "coverageScore": 96,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "n2-nar-002_e2",
+        "segmentId": "n2-nar-002",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_02_S03_BRANCH_A_TURN_EMPTY"
+        ],
+        "primarySceneId": "NIGHT_02_S03_BRANCH_A_TURN_EMPTY",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "n2-nar-002_e3",
+        "segmentId": "n2-nar-002",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_02_S03_BRANCH_A_TURN_EMPTY"
+        ],
+        "primarySceneId": "NIGHT_02_S03_BRANCH_A_TURN_EMPTY",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "n2-nar-003_e1",
+        "segmentId": "n2-nar-003",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_02_S04_RITUAL_GATE"
+        ],
+        "primarySceneId": "NIGHT_02_S04_RITUAL_GATE",
+        "coverageScore": 97,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "n2-nar-003_e2",
+        "segmentId": "n2-nar-003",
+        "importance": "high",
+        "matchedSceneIds": [
+          "NIGHT_02_S05_RITUAL_CRT"
+        ],
+        "primarySceneId": "NIGHT_02_S05_RITUAL_CRT",
+        "coverageScore": 25,
+        "missingCharacters": [],
+        "missingActions": [
+          "lock_gate"
+        ],
+        "missingProps": [
+          "gate-4"
+        ],
+        "missingEnvironments": [
+          "gate-4"
+        ],
+        "status": "missing",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "n2-nar-003_e3",
+        "segmentId": "n2-nar-003",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_02_S05_RITUAL_CRT"
+        ],
+        "primarySceneId": "NIGHT_02_S05_RITUAL_CRT",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "n2-nar-004_e1",
+        "segmentId": "n2-nar-004",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_02_S06_PLATFORM_ZERO_RET"
+        ],
+        "primarySceneId": "NIGHT_02_S06_PLATFORM_ZERO_RET",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "n2-nar-005_e1",
+        "segmentId": "n2-nar-005",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_02_S07_TRAIN_RETURN",
+          "NIGHT_02_S08_EMPTY_SEATS"
+        ],
+        "primarySceneId": "NIGHT_02_S07_TRAIN_RETURN",
+        "coverageScore": 97,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "n2-nar-005_e2",
+        "segmentId": "n2-nar-005",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_02_S08_EMPTY_SEATS"
+        ],
+        "primarySceneId": "NIGHT_02_S08_EMPTY_SEATS",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "n2-nar-006_e1",
+        "segmentId": "n2-nar-006",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_02_S09_TRACKING_BLANK"
+        ],
+        "primarySceneId": "NIGHT_02_S09_TRACKING_BLANK",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "n2-nar-006_e2",
+        "segmentId": "n2-nar-006",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_02_S09_TRACKING_BLANK",
+          "NIGHT_02_S10_CAM_CHECK_EMPTY"
+        ],
+        "primarySceneId": "NIGHT_02_S09_TRACKING_BLANK",
+        "coverageScore": 73,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "partial",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "n2-nar-007_e1",
+        "segmentId": "n2-nar-007",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_02_S11_INTERCOM_UNPLUGGED"
+        ],
+        "primarySceneId": "NIGHT_02_S11_INTERCOM_UNPLUGGED",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "n2-nar-007_e2",
+        "segmentId": "n2-nar-007",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_02_S11_INTERCOM_UNPLUGGED"
+        ],
+        "primarySceneId": "NIGHT_02_S11_INTERCOM_UNPLUGGED",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "n2-nar-008_e1",
+        "segmentId": "n2-nar-008",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_02_S12_INTERCOM_CALL_1"
+        ],
+        "primarySceneId": "NIGHT_02_S12_INTERCOM_CALL_1",
+        "coverageScore": 70,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [
+          "train-interior"
+        ],
+        "status": "partial",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "n2-june-001_e1",
+        "segmentId": "n2-june-001",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_02_S12_INTERCOM_CALL_1"
+        ],
+        "primarySceneId": "NIGHT_02_S12_INTERCOM_CALL_1",
+        "coverageScore": 25,
+        "missingCharacters": [
+          "noah"
+        ],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "missing",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "n2-nar-009_e1",
+        "segmentId": "n2-nar-009",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_02_S13_HAND_HOVER_SWITCH"
+        ],
+        "primarySceneId": "NIGHT_02_S13_HAND_HOVER_SWITCH",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "n2-nar-010_e1",
+        "segmentId": "n2-nar-010",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_02_S14_MEMORY_FLASH_BEAT"
+        ],
+        "primarySceneId": "NIGHT_02_S14_MEMORY_FLASH_BEAT",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "n2-nar-010_e2",
+        "segmentId": "n2-nar-010",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_02_S14_MEMORY_FLASH_BEAT"
+        ],
+        "primarySceneId": "NIGHT_02_S14_MEMORY_FLASH_BEAT",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "n2-june-002_e1",
+        "segmentId": "n2-june-002",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_02_S15_INTERCOM_CALL_2"
+        ],
+        "primarySceneId": "NIGHT_02_S15_INTERCOM_CALL_2",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "n2-june-002_e2",
+        "segmentId": "n2-june-002",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_02_S15_INTERCOM_CALL_2"
+        ],
+        "primarySceneId": "NIGHT_02_S15_INTERCOM_CALL_2",
+        "coverageScore": 25,
+        "missingCharacters": [
+          "noah"
+        ],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "missing",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "n2-nar-011_e1",
+        "segmentId": "n2-nar-011",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_02_S16_INTERCOM_DEAD"
+        ],
+        "primarySceneId": "NIGHT_02_S16_INTERCOM_DEAD",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "n2-nar-011_e2",
+        "segmentId": "n2-nar-011",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_02_S16_INTERCOM_DEAD"
+        ],
+        "primarySceneId": "NIGHT_02_S16_INTERCOM_DEAD",
+        "coverageScore": 25,
+        "missingCharacters": [
+          "noah"
+        ],
+        "missingActions": [
+          "hand_off"
+        ],
+        "missingProps": [
+          "brass-key"
+        ],
+        "missingEnvironments": [],
+        "status": "missing",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "n2-nar-012_e1",
+        "segmentId": "n2-nar-012",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_02_S17_DESK_PAPER_STAR"
+        ],
+        "primarySceneId": "NIGHT_02_S17_DESK_PAPER_STAR",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "n2-nar-012_e2",
+        "segmentId": "n2-nar-012",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_02_S17_DESK_PAPER_STAR"
+        ],
+        "primarySceneId": "NIGHT_02_S17_DESK_PAPER_STAR",
+        "coverageScore": 25,
+        "missingCharacters": [
+          "noah"
+        ],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "missing",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "n2-nar-013_e1",
+        "segmentId": "n2-nar-013",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_02_S18_STAR_FLIP"
+        ],
+        "primarySceneId": "NIGHT_02_S18_STAR_FLIP",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "n2-nar-013_e2",
+        "segmentId": "n2-nar-013",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_02_S18_STAR_FLIP"
+        ],
+        "primarySceneId": "NIGHT_02_S18_STAR_FLIP",
+        "coverageScore": 25,
+        "missingCharacters": [
+          "june"
+        ],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "missing",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "n2-nar-014_e1",
+        "segmentId": "n2-nar-014",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "NIGHT_02_S19_STAR_MESSAGE"
+        ],
+        "primarySceneId": "NIGHT_02_S19_STAR_MESSAGE",
+        "coverageScore": 58,
+        "missingCharacters": [],
+        "missingActions": [
+          "find"
+        ],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "partial",
+        "evidenceModeUsed": "literal"
+      }
+    ],
+    "sceneEventMap": {
+      "NIGHT_02_S01_BRANCH_A_CARD": [
+        "n2-nar-001_e1",
+        "n2-nar-001_e2"
+      ],
+      "NIGHT_02_S02_BRANCH_A_REWIND": [
+        "n2-nar-002_e1"
+      ],
+      "NIGHT_02_S03_BRANCH_A_TURN_EMPTY": [
+        "n2-nar-002_e1",
+        "n2-nar-002_e2",
+        "n2-nar-002_e3"
+      ],
+      "NIGHT_02_S04_RITUAL_GATE": [
+        "n2-nar-003_e1"
+      ],
+      "NIGHT_02_S05_RITUAL_CRT": [
+        "n2-nar-003_e2",
+        "n2-nar-003_e3"
+      ],
+      "NIGHT_02_S06_PLATFORM_ZERO_RET": [
+        "n2-nar-004_e1"
+      ],
+      "NIGHT_02_S07_TRAIN_RETURN": [
+        "n2-nar-005_e1"
+      ],
+      "NIGHT_02_S08_EMPTY_SEATS": [
+        "n2-nar-005_e1",
+        "n2-nar-005_e2"
+      ],
+      "NIGHT_02_S09_TRACKING_BLANK": [
+        "n2-nar-006_e1",
+        "n2-nar-006_e2"
+      ],
+      "NIGHT_02_S10_CAM_CHECK_EMPTY": [
+        "n2-nar-006_e2"
+      ],
+      "NIGHT_02_S11_INTERCOM_UNPLUGGED": [
+        "n2-nar-007_e1",
+        "n2-nar-007_e2"
+      ],
+      "NIGHT_02_S12_INTERCOM_CALL_1": [
+        "n2-nar-008_e1",
+        "n2-june-001_e1"
+      ],
+      "NIGHT_02_S13_HAND_HOVER_SWITCH": [
+        "n2-nar-009_e1"
+      ],
+      "NIGHT_02_S14_MEMORY_FLASH_BEAT": [
+        "n2-nar-010_e1",
+        "n2-nar-010_e2"
+      ],
+      "NIGHT_02_S15_INTERCOM_CALL_2": [
+        "n2-june-002_e1",
+        "n2-june-002_e2"
+      ],
+      "NIGHT_02_S16_INTERCOM_DEAD": [
+        "n2-nar-011_e1",
+        "n2-nar-011_e2"
+      ],
+      "NIGHT_02_S17_DESK_PAPER_STAR": [
+        "n2-nar-012_e1",
+        "n2-nar-012_e2"
+      ],
+      "NIGHT_02_S18_STAR_FLIP": [
+        "n2-nar-013_e1",
+        "n2-nar-013_e2"
+      ],
+      "NIGHT_02_S19_STAR_MESSAGE": [
+        "n2-nar-014_e1"
+      ],
+      "NIGHT_02_S20_VOTE_MODAL": []
+    },
+    "issues": [
+      {
+        "id": "SB_MISS_001",
+        "type": "missing_event",
+        "severity": "major",
+        "sceneIds": [
+          "NIGHT_02_S05_RITUAL_CRT"
+        ],
+        "eventIds": [
+          "n2-nar-003_e2"
+        ],
+        "message": "Story event \"Lock Gate Four.\" has insufficient storyboard coverage (25/100).",
+        "why": "Missing visual grounding — characters: [none], actions: [lock_gate], props: [gate-4], env: [gate-4].",
+        "whatToChange": "Update scene NIGHT_02_S05_RITUAL_CRT storyboard spec (or add a dedicated insert shot) to depict: Lock Gate Four.",
+        "exempted": false
+      },
+      {
+        "id": "SB_PART_002",
+        "type": "partial_event_coverage",
+        "severity": "minor",
+        "sceneIds": [
+          "NIGHT_02_S09_TRACKING_BLANK",
+          "NIGHT_02_S10_CAM_CHECK_EMPTY"
+        ],
+        "eventIds": [
+          "n2-nar-006_e2"
+        ],
+        "message": "Story event \"You check the platform cameras. Nothing.\" is only partially represented (73/100).",
+        "why": "Storyboard scene matches timing but omits: required evidence.",
+        "whatToChange": "Add missing visual elements () to NIGHT_02_S09_TRACKING_BLANK so the beat reads clearly even with sound off.",
+        "exempted": false
+      },
+      {
+        "id": "SB_PART_003",
+        "type": "partial_event_coverage",
+        "severity": "minor",
+        "sceneIds": [
+          "NIGHT_02_S12_INTERCOM_CALL_1"
+        ],
+        "eventIds": [
+          "n2-nar-008_e1"
+        ],
+        "message": "Story event \"A little girl's voice whispers through the static.\" is only partially represented (70/100).",
+        "why": "Storyboard scene matches timing but omits: env(train-interior).",
+        "whatToChange": "Add missing visual elements (env(train-interior)) to NIGHT_02_S12_INTERCOM_CALL_1 so the beat reads clearly even with sound off.",
+        "exempted": false
+      },
+      {
+        "id": "SB_MISS_004",
+        "type": "missing_event",
+        "severity": "minor",
+        "sceneIds": [
+          "NIGHT_02_S12_INTERCOM_CALL_1"
+        ],
+        "eventIds": [
+          "n2-june-001_e1"
+        ],
+        "message": "Story event \"Noah?\" has insufficient storyboard coverage (25/100).",
+        "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+        "whatToChange": "Update scene NIGHT_02_S12_INTERCOM_CALL_1 storyboard spec (or add a dedicated insert shot) to depict: Noah?",
+        "exempted": false
+      },
+      {
+        "id": "SB_MISS_005",
+        "type": "missing_event",
+        "severity": "minor",
+        "sceneIds": [
+          "NIGHT_02_S15_INTERCOM_CALL_2"
+        ],
+        "eventIds": [
+          "n2-june-002_e2"
+        ],
+        "message": "Story event \"are you still there?\" has insufficient storyboard coverage (25/100).",
+        "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+        "whatToChange": "Update scene NIGHT_02_S15_INTERCOM_CALL_2 storyboard spec (or add a dedicated insert shot) to depict: are you still there?",
+        "exempted": false
+      },
+      {
+        "id": "SB_MISS_006",
+        "type": "missing_event",
+        "severity": "minor",
+        "sceneIds": [
+          "NIGHT_02_S16_INTERCOM_DEAD"
+        ],
+        "eventIds": [
+          "n2-nar-011_e2"
+        ],
+        "message": "Story event \"On the desk, beside your brass key, something is waiting.\" has insufficient storyboard coverage (25/100).",
+        "why": "Missing visual grounding — characters: [noah], actions: [hand_off], props: [brass-key], env: [none].",
+        "whatToChange": "Update scene NIGHT_02_S16_INTERCOM_DEAD storyboard spec (or add a dedicated insert shot) to depict: On the desk, beside your brass key, something is waiting.",
+        "exempted": false
+      },
+      {
+        "id": "SB_MISS_007",
+        "type": "missing_event",
+        "severity": "minor",
+        "sceneIds": [
+          "NIGHT_02_S17_DESK_PAPER_STAR"
+        ],
+        "eventIds": [
+          "n2-nar-012_e2"
+        ],
+        "message": "Story event \"You didn't bring it in.\" has insufficient storyboard coverage (25/100).",
+        "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+        "whatToChange": "Update scene NIGHT_02_S17_DESK_PAPER_STAR storyboard spec (or add a dedicated insert shot) to depict: You didn't bring it in.",
+        "exempted": false
+      },
+      {
+        "id": "SB_MISS_008",
+        "type": "missing_event",
+        "severity": "minor",
+        "sceneIds": [
+          "NIGHT_02_S18_STAR_FLIP"
+        ],
+        "eventIds": [
+          "n2-nar-013_e2"
+        ],
+        "message": "Story event \"In a child's handwriting, five words.\" has insufficient storyboard coverage (25/100).",
+        "why": "Missing visual grounding — characters: [june], actions: [none], props: [none], env: [none].",
+        "whatToChange": "Update scene NIGHT_02_S18_STAR_FLIP storyboard spec (or add a dedicated insert shot) to depict: In a child's handwriting, five words.",
+        "exempted": false
+      },
+      {
+        "id": "SB_PART_009",
+        "type": "partial_event_coverage",
+        "severity": "minor",
+        "sceneIds": [
+          "NIGHT_02_S19_STAR_MESSAGE"
+        ],
+        "eventIds": [
+          "n2-nar-014_e1"
+        ],
+        "message": "Story event \"You promised to find me.\" is only partially represented (58/100).",
+        "why": "Storyboard scene matches timing but omits: actions(find).",
+        "whatToChange": "Add missing visual elements (actions(find)) to NIGHT_02_S19_STAR_MESSAGE so the beat reads clearly even with sound off.",
+        "exempted": false
+      },
+      {
+        "id": "SB_UNMAP_010",
+        "type": "redundant_scene",
+        "severity": "info",
+        "sceneIds": [
+          "NIGHT_02_S20_VOTE_MODAL"
+        ],
+        "eventIds": [],
+        "message": "Scene NIGHT_02_S20_VOTE_MODAL (vote_modal) has no directly overlapping narration events.",
+        "why": "Exempted: Intentional serialized interactive ending card with zero narration overlap.",
+        "whatToChange": "No change required (intentional serialized beat).",
+        "exempted": true,
+        "exemptionReason": "Intentional serialized interactive ending card with zero narration overlap."
+      }
+    ],
+    "exemptedFindingsCount": 1,
+    "metrics": {
+      "eventCoverageRatio": 0.69,
+      "chronologicalOrderValid": true,
+      "uniqueShotKindRatio": 1,
+      "meanShotDurationSec": 3.89,
+      "medianShotDurationSec": 3.45,
+      "revelationCoverageRatio": 1
+    }
+  },
+  "scenes": [
+    {
+      "sceneId": "NIGHT_02_S01_BRANCH_A_CARD",
+      "shotNumber": 1,
+      "kind": "branch_a_card",
+      "timeRange": {
+        "start": 0,
+        "end": 3.2,
+        "duration": 3.2
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "n2-nar-001_e1",
+        "n2-nar-001_e2"
+      ],
+      "associatedSegmentIds": [
+        "n2-nar-001"
+      ],
+      "storyboardIssues": [],
+      "visualInspection": {
+        "sceneId": "NIGHT_02_S01_BRANCH_A_CARD",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_00.jpg"
+        ],
+        "providerId": "recorded-visual-qc-review-n2",
+        "modelConfidence": 0.95,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 96,
+            "notes": "Branch A opening card pays off Night 1 vote."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 96,
+            "notes": "n2a_00.jpg clearly renders CAM 4 rewind."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 96,
+            "notes": "Direct match."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [
+          "noah"
+        ],
+        "observedActions": [
+          "check_monitors"
+        ],
+        "observedProps": [
+          "monitors"
+        ],
+        "observedEnvironment": "control-room",
+        "observedEmotion": "tense",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_02_S01_BRANCH_A_CARD",
+        "breakdown": {
+          "narrationRelevance": 98,
+          "actionAccuracy": 98,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 0,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 88,
+        "effectiveScore": 88,
+        "rawBand": "Good",
+        "effectiveBand": "Good",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.865,
+          "narrationConfidence": 0.78,
+          "visualConfidence": 0.95,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_00.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Character_design_reference_Noah_…_d4e025c2.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Noah_Vale_character_design_refer…_2ec595dc.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Control_room_interior_with_desk_5378e1b6.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Railway_control_room_with_monitors_9447f2b2.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_02_S02_BRANCH_A_REWIND",
+      "shotNumber": 2,
+      "kind": "branch_a_rewind",
+      "timeRange": {
+        "start": 3.2,
+        "end": 6.2,
+        "duration": 3
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "n2-nar-002_e1"
+      ],
+      "associatedSegmentIds": [
+        "n2-nar-002"
+      ],
+      "storyboardIssues": [],
+      "visualInspection": {
+        "sceneId": "NIGHT_02_S02_BRANCH_A_REWIND",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_01.jpg"
+        ],
+        "providerId": "recorded-visual-qc-review-n2",
+        "modelConfidence": 0.96,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 97,
+            "notes": "Figure behind chair matches Branch A exact canon."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 97,
+            "notes": "n2a_01.jpg shows red-rimmed shadow behind seated Noah."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 97,
+            "notes": "Chilling instant hook."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [
+          "noah"
+        ],
+        "observedActions": [
+          "check_monitors"
+        ],
+        "observedProps": [
+          "monitors"
+        ],
+        "observedEnvironment": "control-room",
+        "observedEmotion": "tense",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_02_S02_BRANCH_A_REWIND",
+        "breakdown": {
+          "narrationRelevance": 97,
+          "actionAccuracy": 99,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 98,
+        "effectiveScore": 98,
+        "rawBand": "Excellent",
+        "effectiveBand": "Excellent",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.87,
+          "narrationConfidence": 0.78,
+          "visualConfidence": 0.96,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_01.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Character_design_reference_Noah_…_d4e025c2.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Noah_Vale_character_design_refer…_2ec595dc.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Control_room_interior_with_desk_5378e1b6.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Railway_control_room_with_monitors_9447f2b2.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_02_S03_BRANCH_A_TURN_EMPTY",
+      "shotNumber": 3,
+      "kind": "branch_a_turn_empty",
+      "timeRange": {
+        "start": 6.2,
+        "end": 9.15,
+        "duration": 2.95
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "n2-nar-002_e1",
+        "n2-nar-002_e2",
+        "n2-nar-002_e3"
+      ],
+      "associatedSegmentIds": [
+        "n2-nar-002"
+      ],
+      "storyboardIssues": [],
+      "visualInspection": {
+        "sceneId": "NIGHT_02_S03_BRANCH_A_TURN_EMPTY",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_02.jpg"
+        ],
+        "providerId": "recorded-visual-qc-review-n2",
+        "modelConfidence": 0.95,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 96,
+            "notes": "Empty room payoff."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 94,
+            "notes": "n2a_02.jpg shows Noah jacket collar/lapels whipping toward empty chair & NOBODY THERE."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 95,
+            "notes": "Clear visual contrast."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [
+          "noah"
+        ],
+        "observedActions": [
+          "turn_around"
+        ],
+        "observedProps": [],
+        "observedEnvironment": "control-room",
+        "observedEmotion": "tense",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_02_S03_BRANCH_A_TURN_EMPTY",
+        "breakdown": {
+          "narrationRelevance": 97,
+          "actionAccuracy": 97,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 78
+        },
+        "rawWeightedScore": 96,
+        "effectiveScore": 96,
+        "rawBand": "Excellent",
+        "effectiveBand": "Excellent",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.865,
+          "narrationConfidence": 0.78,
+          "visualConfidence": 0.95,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_02.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Character_design_reference_Noah_…_d4e025c2.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Noah_Vale_character_design_refer…_2ec595dc.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Control_room_interior_with_desk_5378e1b6.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Railway_control_room_with_monitors_9447f2b2.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_02_S04_RITUAL_GATE",
+      "shotNumber": 4,
+      "kind": "ritual_gate",
+      "timeRange": {
+        "start": 9.15,
+        "end": 12,
+        "duration": 2.85
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "n2-nar-003_e1"
+      ],
+      "associatedSegmentIds": [
+        "n2-nar-003"
+      ],
+      "storyboardIssues": [],
+      "visualInspection": {
+        "sceneId": "NIGHT_02_S04_RITUAL_GATE",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_03.jpg"
+        ],
+        "providerId": "recorded-visual-qc-review-n2",
+        "modelConfidence": 0.96,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 97,
+            "notes": "Fast Ritual callback."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 96,
+            "notes": "n2a_03.jpg padlock hand + CLANK!."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 97,
+            "notes": "Exact continuity from Night 1."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [
+          "noah"
+        ],
+        "observedActions": [
+          "lock_gate"
+        ],
+        "observedProps": [
+          "gate-4",
+          "padlock"
+        ],
+        "observedEnvironment": "gate-4",
+        "observedEmotion": "calm",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_02_S04_RITUAL_GATE",
+        "breakdown": {
+          "narrationRelevance": 97,
+          "actionAccuracy": 98,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 98,
+        "effectiveScore": 98,
+        "rawBand": "Excellent",
+        "effectiveBand": "Excellent",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.87,
+          "narrationConfidence": 0.78,
+          "visualConfidence": 0.96,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_03.jpg"
+      ],
+      "referenceAssets": []
+    },
+    {
+      "sceneId": "NIGHT_02_S05_RITUAL_CRT",
+      "shotNumber": 5,
+      "kind": "ritual_crt",
+      "timeRange": {
+        "start": 12,
+        "end": 14.8,
+        "duration": 2.8
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "n2-nar-003_e2",
+        "n2-nar-003_e3"
+      ],
+      "associatedSegmentIds": [
+        "n2-nar-003"
+      ],
+      "storyboardIssues": [
+        {
+          "id": "SB_MISS_001",
+          "type": "missing_event",
+          "severity": "major",
+          "sceneIds": [
+            "NIGHT_02_S05_RITUAL_CRT"
+          ],
+          "eventIds": [
+            "n2-nar-003_e2"
+          ],
+          "message": "Story event \"Lock Gate Four.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [none], actions: [lock_gate], props: [gate-4], env: [gate-4].",
+          "whatToChange": "Update scene NIGHT_02_S05_RITUAL_CRT storyboard spec (or add a dedicated insert shot) to depict: Lock Gate Four.",
+          "exempted": false
+        }
+      ],
+      "visualInspection": {
+        "sceneId": "NIGHT_02_S05_RITUAL_CRT",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_04.jpg"
+        ],
+        "providerId": "recorded-visual-qc-review-n2",
+        "modelConfidence": 0.95,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 96,
+            "notes": "Routine empty CRT sweep."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 96,
+            "notes": "n2a_04.jpg fixed textAlign renders PLAT 1-4 · EMPTY cleanly."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 96,
+            "notes": "Clean ritual beat."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [],
+        "observedActions": [
+          "check_monitors"
+        ],
+        "observedProps": [
+          "monitors"
+        ],
+        "observedEnvironment": "control-room",
+        "observedEmotion": "calm",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_02_S05_RITUAL_CRT",
+        "breakdown": {
+          "narrationRelevance": 79,
+          "actionAccuracy": 73,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 78
+        },
+        "rawWeightedScore": 86,
+        "effectiveScore": 86,
+        "rawBand": "Good",
+        "effectiveBand": "Good",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.865,
+          "narrationConfidence": 0.78,
+          "visualConfidence": 0.95,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [
+        {
+          "id": "REC_001",
+          "sceneId": "NIGHT_02_S05_RITUAL_CRT",
+          "priority": "p1_high",
+          "regenerationLevel": 2,
+          "regenerationLabel": "Storyboard correction and visual regeneration",
+          "issueSummary": "Story event \"Lock Gate Four.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [none], actions: [lock_gate], props: [gate-4], env: [gate-4].",
+          "whatToChange": "Update scene NIGHT_02_S05_RITUAL_CRT storyboard spec (or add a dedicated insert shot) to depict: Lock Gate Four.",
+          "affectedDownstreamSceneIds": []
+        }
+      ],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_04.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Control_room_interior_with_desk_5378e1b6.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Railway_control_room_with_monitors_9447f2b2.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_02_S06_PLATFORM_ZERO_RET",
+      "shotNumber": 6,
+      "kind": "platform_zero_ret",
+      "timeRange": {
+        "start": 14.8,
+        "end": 19.2,
+        "duration": 4.4
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "n2-nar-004_e1"
+      ],
+      "associatedSegmentIds": [
+        "n2-nar-004"
+      ],
+      "storyboardIssues": [],
+      "visualInspection": {
+        "sceneId": "NIGHT_02_S06_PLATFORM_ZERO_RET",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_05.jpg"
+        ],
+        "providerId": "recorded-visual-qc-review-n2",
+        "modelConfidence": 0.96,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 97,
+            "notes": "12:16 AM breaks routine early."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 96,
+            "notes": "n2a_05.jpg empty dark tracks, clock, clear PLATFORM ZERO · 00:00 · AGAIN board."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 97,
+            "notes": "Clear dread escalation."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [],
+        "observedActions": [
+          "display_anomaly"
+        ],
+        "observedProps": [
+          "clock",
+          "departure-board",
+          "signal-lamp"
+        ],
+        "observedEnvironment": "meridian-station",
+        "observedEmotion": "tense",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_02_S06_PLATFORM_ZERO_RET",
+        "breakdown": {
+          "narrationRelevance": 99,
+          "actionAccuracy": 98,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 99,
+        "effectiveScore": 99,
+        "rawBand": "Excellent",
+        "effectiveBand": "Excellent",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.87,
+          "narrationConfidence": 0.78,
+          "visualConfidence": 0.96,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_05.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Abandoned_subway_station_at_night_bd3caee8.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Abandoned_subway_station_at_night_d482d58e.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_02_S07_TRAIN_RETURN",
+      "shotNumber": 7,
+      "kind": "train_return",
+      "timeRange": {
+        "start": 19.2,
+        "end": 22.6,
+        "duration": 3.4
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "n2-nar-005_e1"
+      ],
+      "associatedSegmentIds": [
+        "n2-nar-005"
+      ],
+      "storyboardIssues": [],
+      "visualInspection": {
+        "sceneId": "NIGHT_02_S07_TRAIN_RETURN",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_06.jpg"
+        ],
+        "providerId": "recorded-visual-qc-review-n2",
+        "modelConfidence": 0.96,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 97,
+            "notes": "Same steel-grey train returns."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 96,
+            "notes": "n2a_06.jpg clears HUD completely with RUMBLE... & speed lines."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 97,
+            "notes": "Seamless Night 1 continuity."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [],
+        "observedActions": [
+          "train_arrive"
+        ],
+        "observedProps": [
+          "train",
+          "signal-lamp",
+          "departure-board"
+        ],
+        "observedEnvironment": "platform-zero",
+        "observedEmotion": "dread",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_02_S07_TRAIN_RETURN",
+        "breakdown": {
+          "narrationRelevance": 97,
+          "actionAccuracy": 98,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 98,
+        "effectiveScore": 98,
+        "rawBand": "Excellent",
+        "effectiveBand": "Excellent",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.87,
+          "narrationConfidence": 0.78,
+          "visualConfidence": 0.96,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_06.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Subway_train_at_underground_plat…_52e7a23e.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Subway_train_at_underground_plat…_992ed064.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_02_S08_EMPTY_SEATS",
+      "shotNumber": 8,
+      "kind": "empty_seats",
+      "timeRange": {
+        "start": 22.6,
+        "end": 26.05,
+        "duration": 3.45
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "n2-nar-005_e1",
+        "n2-nar-005_e2"
+      ],
+      "associatedSegmentIds": [
+        "n2-nar-005"
+      ],
+      "storyboardIssues": [],
+      "visualInspection": {
+        "sceneId": "NIGHT_02_S08_EMPTY_SEATS",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_07.jpg"
+        ],
+        "providerId": "recorded-visual-qc-review-n2",
+        "modelConfidence": 0.96,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 97,
+            "notes": "Literal proof every carriage is empty."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 96,
+            "notes": "n2a_07.jpg displays empty benches, swaying straps, clear label."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 97,
+            "notes": "Eerie contrast to Night 1."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [],
+        "observedActions": [
+          "establish"
+        ],
+        "observedProps": [
+          "train",
+          "train-windows"
+        ],
+        "observedEnvironment": "platform-zero",
+        "observedEmotion": "dread",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_02_S08_EMPTY_SEATS",
+        "breakdown": {
+          "narrationRelevance": 98,
+          "actionAccuracy": 48,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 88,
+        "effectiveScore": 88,
+        "rawBand": "Good",
+        "effectiveBand": "Good",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.87,
+          "narrationConfidence": 0.78,
+          "visualConfidence": 0.96,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_07.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Subway_train_at_underground_plat…_52e7a23e.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Subway_train_at_underground_plat…_992ed064.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_02_S09_TRACKING_BLANK",
+      "shotNumber": 9,
+      "kind": "tracking_blank",
+      "timeRange": {
+        "start": 26.05,
+        "end": 29,
+        "duration": 2.95
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "n2-nar-006_e1",
+        "n2-nar-006_e2"
+      ],
+      "associatedSegmentIds": [
+        "n2-nar-006"
+      ],
+      "storyboardIssues": [
+        {
+          "id": "SB_PART_002",
+          "type": "partial_event_coverage",
+          "severity": "minor",
+          "sceneIds": [
+            "NIGHT_02_S09_TRACKING_BLANK",
+            "NIGHT_02_S10_CAM_CHECK_EMPTY"
+          ],
+          "eventIds": [
+            "n2-nar-006_e2"
+          ],
+          "message": "Story event \"You check the platform cameras. Nothing.\" is only partially represented (73/100).",
+          "why": "Storyboard scene matches timing but omits: required evidence.",
+          "whatToChange": "Add missing visual elements () to NIGHT_02_S09_TRACKING_BLANK so the beat reads clearly even with sound off.",
+          "exempted": false
+        }
+      ],
+      "visualInspection": {
+        "sceneId": "NIGHT_02_S09_TRACKING_BLANK",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_08.jpg"
+        ],
+        "providerId": "recorded-visual-qc-review-n2",
+        "modelConfidence": 0.95,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 96,
+            "notes": "Blank radar proves impossible train."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 95,
+            "notes": "n2a_08.jpg fixes Noah inset clear below TRACKS 1-4: CLEAR · ERR."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 96,
+            "notes": "Readable on mute."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [
+          "noah"
+        ],
+        "observedActions": [
+          "check_monitors"
+        ],
+        "observedProps": [
+          "monitors"
+        ],
+        "observedEnvironment": "control-room",
+        "observedEmotion": "uneasy",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_02_S09_TRACKING_BLANK",
+        "breakdown": {
+          "narrationRelevance": 91,
+          "actionAccuracy": 98,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 96,
+        "effectiveScore": 96,
+        "rawBand": "Excellent",
+        "effectiveBand": "Excellent",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.865,
+          "narrationConfidence": 0.78,
+          "visualConfidence": 0.95,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [
+        {
+          "id": "REC_002",
+          "sceneId": "NIGHT_02_S09_TRACKING_BLANK",
+          "priority": "p2_medium",
+          "regenerationLevel": 2,
+          "regenerationLabel": "Storyboard correction and visual regeneration",
+          "issueSummary": "Story event \"You check the platform cameras. Nothing.\" is only partially represented (73/100).",
+          "why": "Storyboard scene matches timing but omits: required evidence.",
+          "whatToChange": "Add missing visual elements () to NIGHT_02_S09_TRACKING_BLANK so the beat reads clearly even with sound off.",
+          "affectedDownstreamSceneIds": []
+        }
+      ],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_08.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Character_design_reference_Noah_…_d4e025c2.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Noah_Vale_character_design_refer…_2ec595dc.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Control_room_interior_with_desk_5378e1b6.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Railway_control_room_with_monitors_9447f2b2.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_02_S10_CAM_CHECK_EMPTY",
+      "shotNumber": 10,
+      "kind": "cam_check_empty",
+      "timeRange": {
+        "start": 29,
+        "end": 31.6,
+        "duration": 2.6
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "n2-nar-006_e2"
+      ],
+      "associatedSegmentIds": [
+        "n2-nar-006"
+      ],
+      "storyboardIssues": [
+        {
+          "id": "SB_PART_002",
+          "type": "partial_event_coverage",
+          "severity": "minor",
+          "sceneIds": [
+            "NIGHT_02_S09_TRACKING_BLANK",
+            "NIGHT_02_S10_CAM_CHECK_EMPTY"
+          ],
+          "eventIds": [
+            "n2-nar-006_e2"
+          ],
+          "message": "Story event \"You check the platform cameras. Nothing.\" is only partially represented (73/100).",
+          "why": "Storyboard scene matches timing but omits: required evidence.",
+          "whatToChange": "Add missing visual elements () to NIGHT_02_S09_TRACKING_BLANK so the beat reads clearly even with sound off.",
+          "exempted": false
+        }
+      ],
+      "visualInspection": {
+        "sceneId": "NIGHT_02_S10_CAM_CHECK_EMPTY",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_09.jpg"
+        ],
+        "providerId": "recorded-visual-qc-review-n2",
+        "modelConfidence": 0.95,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 96,
+            "notes": "Cameras show nothing."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 96,
+            "notes": "n2a_09.jpg clean 4-cam empty grid."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 96,
+            "notes": "Matches narration directly."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [],
+        "observedActions": [
+          "check_monitors"
+        ],
+        "observedProps": [
+          "monitors"
+        ],
+        "observedEnvironment": "control-room",
+        "observedEmotion": "uneasy",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_02_S10_CAM_CHECK_EMPTY",
+        "breakdown": {
+          "narrationRelevance": 85,
+          "actionAccuracy": 98,
+          "characterConsistency": 0,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 79,
+        "effectiveScore": 79,
+        "rawBand": "Needs improvement",
+        "effectiveBand": "Needs improvement",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.865,
+          "narrationConfidence": 0.78,
+          "visualConfidence": 0.95,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [
+        {
+          "id": "REC_003",
+          "sceneId": "NIGHT_02_S10_CAM_CHECK_EMPTY",
+          "priority": "p2_medium",
+          "regenerationLevel": 2,
+          "regenerationLabel": "Storyboard correction and visual regeneration",
+          "issueSummary": "Story event \"You check the platform cameras. Nothing.\" is only partially represented (73/100).",
+          "why": "Storyboard scene matches timing but omits: required evidence.",
+          "whatToChange": "Add missing visual elements () to NIGHT_02_S09_TRACKING_BLANK so the beat reads clearly even with sound off.",
+          "affectedDownstreamSceneIds": []
+        }
+      ],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_09.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Control_room_interior_with_desk_5378e1b6.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Railway_control_room_with_monitors_9447f2b2.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_02_S11_INTERCOM_UNPLUGGED",
+      "shotNumber": 11,
+      "kind": "intercom_unplugged",
+      "timeRange": {
+        "start": 31.6,
+        "end": 36.85,
+        "duration": 5.25
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "n2-nar-007_e1",
+        "n2-nar-007_e2"
+      ],
+      "associatedSegmentIds": [
+        "n2-nar-007"
+      ],
+      "storyboardIssues": [],
+      "visualInspection": {
+        "sceneId": "NIGHT_02_S11_INTERCOM_UNPLUGGED",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_10.jpg"
+        ],
+        "providerId": "recorded-visual-qc-review-n2",
+        "modelConfidence": 0.97,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 98,
+            "notes": "Unplugged dangling cord literally proves impossible transmission."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 97,
+            "notes": "n2a_10.jpg clearly frames EMPTY wall socket, metallic plug, and UNPLUGGED · ACTIVE badge."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 98,
+            "notes": "Signature visual horror clue."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [],
+        "observedActions": [
+          "display_anomaly"
+        ],
+        "observedProps": [
+          "intercom"
+        ],
+        "observedEnvironment": "control-room",
+        "observedEmotion": "tense",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_02_S11_INTERCOM_UNPLUGGED",
+        "breakdown": {
+          "narrationRelevance": 99,
+          "actionAccuracy": 99,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 99,
+        "effectiveScore": 99,
+        "rawBand": "Excellent",
+        "effectiveBand": "Excellent",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.795,
+          "narrationConfidence": 0.62,
+          "visualConfidence": 0.97,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_10.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Control_room_interior_with_desk_5378e1b6.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Railway_control_room_with_monitors_9447f2b2.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_02_S12_INTERCOM_CALL_1",
+      "shotNumber": 12,
+      "kind": "intercom_call_1",
+      "timeRange": {
+        "start": 36.85,
+        "end": 41.8,
+        "duration": 4.95
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "n2-nar-008_e1",
+        "n2-june-001_e1"
+      ],
+      "associatedSegmentIds": [
+        "n2-nar-008",
+        "n2-june-001"
+      ],
+      "storyboardIssues": [
+        {
+          "id": "SB_PART_003",
+          "type": "partial_event_coverage",
+          "severity": "minor",
+          "sceneIds": [
+            "NIGHT_02_S12_INTERCOM_CALL_1"
+          ],
+          "eventIds": [
+            "n2-nar-008_e1"
+          ],
+          "message": "Story event \"A little girl's voice whispers through the static.\" is only partially represented (70/100).",
+          "why": "Storyboard scene matches timing but omits: env(train-interior).",
+          "whatToChange": "Add missing visual elements (env(train-interior)) to NIGHT_02_S12_INTERCOM_CALL_1 so the beat reads clearly even with sound off.",
+          "exempted": false
+        },
+        {
+          "id": "SB_MISS_004",
+          "type": "missing_event",
+          "severity": "minor",
+          "sceneIds": [
+            "NIGHT_02_S12_INTERCOM_CALL_1"
+          ],
+          "eventIds": [
+            "n2-june-001_e1"
+          ],
+          "message": "Story event \"Noah?\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+          "whatToChange": "Update scene NIGHT_02_S12_INTERCOM_CALL_1 storyboard spec (or add a dedicated insert shot) to depict: Noah?",
+          "exempted": false
+        }
+      ],
+      "visualInspection": {
+        "sceneId": "NIGHT_02_S12_INTERCOM_CALL_1",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_11.jpg"
+        ],
+        "providerId": "recorded-visual-qc-review-n2",
+        "modelConfidence": 0.97,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 98,
+            "notes": "Dead-silence whisper 'Noah?' from locked June profile."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 96,
+            "notes": "n2a_11.jpg vibrating speaker grille + radiating whisper rings."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 98,
+            "notes": "Spine-tingling climax beat."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [
+          "june"
+        ],
+        "observedActions": [
+          "whisper"
+        ],
+        "observedProps": [
+          "intercom"
+        ],
+        "observedEnvironment": "control-room",
+        "observedEmotion": "quiet_dread",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_02_S12_INTERCOM_CALL_1",
+        "breakdown": {
+          "narrationRelevance": 73,
+          "actionAccuracy": 98,
+          "characterConsistency": 50,
+          "environmentConsistency": 45,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 75,
+        "effectiveScore": 75,
+        "rawBand": "Needs improvement",
+        "effectiveBand": "Needs improvement",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.875,
+          "narrationConfidence": 0.78,
+          "visualConfidence": 0.97,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [
+        {
+          "id": "REC_004",
+          "sceneId": "NIGHT_02_S12_INTERCOM_CALL_1",
+          "priority": "p2_medium",
+          "regenerationLevel": 2,
+          "regenerationLabel": "Storyboard correction and visual regeneration",
+          "issueSummary": "Story event \"A little girl's voice whispers through the static.\" is only partially represented (70/100).",
+          "why": "Storyboard scene matches timing but omits: env(train-interior).",
+          "whatToChange": "Add missing visual elements (env(train-interior)) to NIGHT_02_S12_INTERCOM_CALL_1 so the beat reads clearly even with sound off.",
+          "affectedDownstreamSceneIds": []
+        },
+        {
+          "id": "REC_005",
+          "sceneId": "NIGHT_02_S12_INTERCOM_CALL_1",
+          "priority": "p2_medium",
+          "regenerationLevel": 2,
+          "regenerationLabel": "Storyboard correction and visual regeneration",
+          "issueSummary": "Story event \"Noah?\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+          "whatToChange": "Update scene NIGHT_02_S12_INTERCOM_CALL_1 storyboard spec (or add a dedicated insert shot) to depict: Noah?",
+          "affectedDownstreamSceneIds": []
+        }
+      ],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_11.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\June_Vale_character_design_refer…_732dabb6.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\June_Vale_character_design_refer…_e241a4cc.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Control_room_interior_with_desk_5378e1b6.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Railway_control_room_with_monitors_9447f2b2.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_02_S13_HAND_HOVER_SWITCH",
+      "shotNumber": 13,
+      "kind": "hand_hover_switch",
+      "timeRange": {
+        "start": 41.8,
+        "end": 44.45,
+        "duration": 2.65
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "n2-nar-009_e1"
+      ],
+      "associatedSegmentIds": [
+        "n2-nar-009"
+      ],
+      "storyboardIssues": [],
+      "visualInspection": {
+        "sceneId": "NIGHT_02_S13_HAND_HOVER_SWITCH",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_12.jpg"
+        ],
+        "providerId": "recorded-visual-qc-review-n2",
+        "modelConfidence": 0.96,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 97,
+            "notes": "Physical hand agency frozen over TALK switch."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 96,
+            "notes": "n2a_12.jpg crisp fingers/sleeve hovering above red TALK toggle."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 97,
+            "notes": "Strong tension hold."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [
+          "noah"
+        ],
+        "observedActions": [
+          "hesitate"
+        ],
+        "observedProps": [
+          "intercom"
+        ],
+        "observedEnvironment": "control-room",
+        "observedEmotion": "uneasy",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_02_S13_HAND_HOVER_SWITCH",
+        "breakdown": {
+          "narrationRelevance": 99,
+          "actionAccuracy": 98,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 99,
+        "effectiveScore": 99,
+        "rawBand": "Excellent",
+        "effectiveBand": "Excellent",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.87,
+          "narrationConfidence": 0.78,
+          "visualConfidence": 0.96,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_12.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Character_design_reference_Noah_…_d4e025c2.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Noah_Vale_character_design_refer…_2ec595dc.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Control_room_interior_with_desk_5378e1b6.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Railway_control_room_with_monitors_9447f2b2.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_02_S14_MEMORY_FLASH_BEAT",
+      "shotNumber": 14,
+      "kind": "memory_flash_beat",
+      "timeRange": {
+        "start": 44.45,
+        "end": 51.55,
+        "duration": 7.1
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "n2-nar-010_e1",
+        "n2-nar-010_e2"
+      ],
+      "associatedSegmentIds": [
+        "n2-nar-010"
+      ],
+      "storyboardIssues": [],
+      "visualInspection": {
+        "sceneId": "NIGHT_02_S14_MEMORY_FLASH_BEAT",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_13.jpg",
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_14.jpg"
+        ],
+        "providerId": "recorded-visual-qc-review-n2",
+        "modelConfidence": 0.97,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 97,
+            "notes": "Warm amber abstract memory flash — NOT realistic flashback."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 96,
+            "notes": "n2a_13/14.jpg render June mustard sleeve clasping tiny Noah hand under warm star + '...1998...'."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 97,
+            "notes": "Emotional core lands clearly."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [
+          "noah",
+          "june"
+        ],
+        "observedActions": [
+          "remember"
+        ],
+        "observedProps": [
+          "paper-star"
+        ],
+        "observedEnvironment": "control-room",
+        "observedEmotion": "somber",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_02_S14_MEMORY_FLASH_BEAT",
+        "breakdown": {
+          "narrationRelevance": 99,
+          "actionAccuracy": 98,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 99,
+        "effectiveScore": 99,
+        "rawBand": "Excellent",
+        "effectiveBand": "Excellent",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.875,
+          "narrationConfidence": 0.78,
+          "visualConfidence": 0.97,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_13.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_14.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Character_design_reference_Noah_…_d4e025c2.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Noah_Vale_character_design_refer…_2ec595dc.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\June_Vale_character_design_refer…_732dabb6.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\June_Vale_character_design_refer…_e241a4cc.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Control_room_interior_with_desk_5378e1b6.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Railway_control_room_with_monitors_9447f2b2.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_02_S15_INTERCOM_CALL_2",
+      "shotNumber": 15,
+      "kind": "intercom_call_2",
+      "timeRange": {
+        "start": 51.55,
+        "end": 55.1,
+        "duration": 3.55
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "n2-june-002_e1",
+        "n2-june-002_e2"
+      ],
+      "associatedSegmentIds": [
+        "n2-june-002"
+      ],
+      "storyboardIssues": [
+        {
+          "id": "SB_MISS_005",
+          "type": "missing_event",
+          "severity": "minor",
+          "sceneIds": [
+            "NIGHT_02_S15_INTERCOM_CALL_2"
+          ],
+          "eventIds": [
+            "n2-june-002_e2"
+          ],
+          "message": "Story event \"are you still there?\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+          "whatToChange": "Update scene NIGHT_02_S15_INTERCOM_CALL_2 storyboard spec (or add a dedicated insert shot) to depict: are you still there?",
+          "exempted": false
+        }
+      ],
+      "visualInspection": {
+        "sceneId": "NIGHT_02_S15_INTERCOM_CALL_2",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_15.jpg"
+        ],
+        "providerId": "recorded-visual-qc-review-n2",
+        "modelConfidence": 0.97,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 98,
+            "notes": "June whispers 'Little Noey... are you still there?' in dead silence."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 96,
+            "notes": "n2a_15.jpg speaker grille pulsing cleanly."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 98,
+            "notes": "Devastating reveal."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [
+          "june"
+        ],
+        "observedActions": [
+          "whisper"
+        ],
+        "observedProps": [
+          "intercom"
+        ],
+        "observedEnvironment": "control-room",
+        "observedEmotion": "quiet_dread",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_02_S15_INTERCOM_CALL_2",
+        "breakdown": {
+          "narrationRelevance": 80,
+          "actionAccuracy": 98,
+          "characterConsistency": 0,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 78,
+        "effectiveScore": 78,
+        "rawBand": "Needs improvement",
+        "effectiveBand": "Needs improvement",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.875,
+          "narrationConfidence": 0.78,
+          "visualConfidence": 0.97,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [
+        {
+          "id": "REC_006",
+          "sceneId": "NIGHT_02_S15_INTERCOM_CALL_2",
+          "priority": "p2_medium",
+          "regenerationLevel": 2,
+          "regenerationLabel": "Storyboard correction and visual regeneration",
+          "issueSummary": "Story event \"are you still there?\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+          "whatToChange": "Update scene NIGHT_02_S15_INTERCOM_CALL_2 storyboard spec (or add a dedicated insert shot) to depict: are you still there?",
+          "affectedDownstreamSceneIds": []
+        }
+      ],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2a_15.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\June_Vale_character_design_refer…_732dabb6.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\June_Vale_character_design_refer…_e241a4cc.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Control_room_interior_with_desk_5378e1b6.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Railway_control_room_with_monitors_9447f2b2.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_02_S16_INTERCOM_DEAD",
+      "shotNumber": 16,
+      "kind": "intercom_dead",
+      "timeRange": {
+        "start": 55.1,
+        "end": 60.65,
+        "duration": 5.55
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "n2-nar-011_e1",
+        "n2-nar-011_e2"
+      ],
+      "associatedSegmentIds": [
+        "n2-nar-011"
+      ],
+      "storyboardIssues": [
+        {
+          "id": "SB_MISS_006",
+          "type": "missing_event",
+          "severity": "minor",
+          "sceneIds": [
+            "NIGHT_02_S16_INTERCOM_DEAD"
+          ],
+          "eventIds": [
+            "n2-nar-011_e2"
+          ],
+          "message": "Story event \"On the desk, beside your brass key, something is waiting.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [noah], actions: [hand_off], props: [brass-key], env: [none].",
+          "whatToChange": "Update scene NIGHT_02_S16_INTERCOM_DEAD storyboard spec (or add a dedicated insert shot) to depict: On the desk, beside your brass key, something is waiting.",
+          "exempted": false
+        }
+      ],
+      "visualInspection": {
+        "sceneId": "NIGHT_02_S16_INTERCOM_DEAD",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2b_00.jpg"
+        ],
+        "providerId": "recorded-visual-qc-review-n2",
+        "modelConfidence": 0.95,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 96,
+            "notes": "Distinct dead-intercom beat before paper star reveal."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 95,
+            "notes": "n2b_00.jpg dead LED + flatline + LINE DEAD."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 96,
+            "notes": "No repeated shot."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [],
+        "observedActions": [
+          "display_status"
+        ],
+        "observedProps": [
+          "intercom"
+        ],
+        "observedEnvironment": "control-room",
+        "observedEmotion": "quiet_dread",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_02_S16_INTERCOM_DEAD",
+        "breakdown": {
+          "narrationRelevance": 79,
+          "actionAccuracy": 48,
+          "characterConsistency": 0,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 78
+        },
+        "rawWeightedScore": 66,
+        "effectiveScore": 66,
+        "rawBand": "Needs improvement",
+        "effectiveBand": "Needs improvement",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.865,
+          "narrationConfidence": 0.78,
+          "visualConfidence": 0.95,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [
+        {
+          "id": "REC_007",
+          "sceneId": "NIGHT_02_S16_INTERCOM_DEAD",
+          "priority": "p2_medium",
+          "regenerationLevel": 2,
+          "regenerationLabel": "Storyboard correction and visual regeneration",
+          "issueSummary": "Story event \"On the desk, beside your brass key, something is waiting.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [noah], actions: [hand_off], props: [brass-key], env: [none].",
+          "whatToChange": "Update scene NIGHT_02_S16_INTERCOM_DEAD storyboard spec (or add a dedicated insert shot) to depict: On the desk, beside your brass key, something is waiting.",
+          "affectedDownstreamSceneIds": []
+        }
+      ],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2b_00.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Control_room_interior_with_desk_5378e1b6.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Railway_control_room_with_monitors_9447f2b2.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_02_S17_DESK_PAPER_STAR",
+      "shotNumber": 17,
+      "kind": "desk_paper_star",
+      "timeRange": {
+        "start": 60.65,
+        "end": 64.45,
+        "duration": 3.8
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "n2-nar-012_e1",
+        "n2-nar-012_e2"
+      ],
+      "associatedSegmentIds": [
+        "n2-nar-012"
+      ],
+      "storyboardIssues": [
+        {
+          "id": "SB_MISS_007",
+          "type": "missing_event",
+          "severity": "minor",
+          "sceneIds": [
+            "NIGHT_02_S17_DESK_PAPER_STAR"
+          ],
+          "eventIds": [
+            "n2-nar-012_e2"
+          ],
+          "message": "Story event \"You didn't bring it in.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+          "whatToChange": "Update scene NIGHT_02_S17_DESK_PAPER_STAR storyboard spec (or add a dedicated insert shot) to depict: You didn't bring it in.",
+          "exempted": false
+        }
+      ],
+      "visualInspection": {
+        "sceneId": "NIGHT_02_S17_DESK_PAPER_STAR",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2b_01.jpg"
+        ],
+        "providerId": "recorded-visual-qc-review-n2",
+        "modelConfidence": 0.97,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 98,
+            "notes": "Exact desk continuity with brass key stamped 0."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 97,
+            "notes": "n2b_01.jpg frames brass key 0 beside unexplained folded paper star."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 98,
+            "notes": "Crisp physical clue."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [],
+        "observedActions": [
+          "reveal"
+        ],
+        "observedProps": [
+          "brass-key",
+          "paper-star"
+        ],
+        "observedEnvironment": "control-room",
+        "observedEmotion": "uneasy",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_02_S17_DESK_PAPER_STAR",
+        "breakdown": {
+          "narrationRelevance": 80,
+          "actionAccuracy": 99,
+          "characterConsistency": 0,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 78,
+        "effectiveScore": 78,
+        "rawBand": "Needs improvement",
+        "effectiveBand": "Needs improvement",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.875,
+          "narrationConfidence": 0.78,
+          "visualConfidence": 0.97,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [
+        {
+          "id": "REC_008",
+          "sceneId": "NIGHT_02_S17_DESK_PAPER_STAR",
+          "priority": "p2_medium",
+          "regenerationLevel": 2,
+          "regenerationLabel": "Storyboard correction and visual regeneration",
+          "issueSummary": "Story event \"You didn't bring it in.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+          "whatToChange": "Update scene NIGHT_02_S17_DESK_PAPER_STAR storyboard spec (or add a dedicated insert shot) to depict: You didn't bring it in.",
+          "affectedDownstreamSceneIds": []
+        }
+      ],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2b_01.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Control_room_interior_with_desk_5378e1b6.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Railway_control_room_with_monitors_9447f2b2.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_02_S18_STAR_FLIP",
+      "shotNumber": 18,
+      "kind": "star_flip",
+      "timeRange": {
+        "start": 64.45,
+        "end": 68.75,
+        "duration": 4.3
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "n2-nar-013_e1",
+        "n2-nar-013_e2"
+      ],
+      "associatedSegmentIds": [
+        "n2-nar-013"
+      ],
+      "storyboardIssues": [
+        {
+          "id": "SB_MISS_008",
+          "type": "missing_event",
+          "severity": "minor",
+          "sceneIds": [
+            "NIGHT_02_S18_STAR_FLIP"
+          ],
+          "eventIds": [
+            "n2-nar-013_e2"
+          ],
+          "message": "Story event \"In a child's handwriting, five words.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [june], actions: [none], props: [none], env: [none].",
+          "whatToChange": "Update scene NIGHT_02_S18_STAR_FLIP storyboard spec (or add a dedicated insert shot) to depict: In a child's handwriting, five words.",
+          "exempted": false
+        }
+      ],
+      "visualInspection": {
+        "sceneId": "NIGHT_02_S18_STAR_FLIP",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2b_02.jpg"
+        ],
+        "providerId": "recorded-visual-qc-review-n2",
+        "modelConfidence": 0.96,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 97,
+            "notes": "Real Noah hands & sleeves flipping paper star over."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 96,
+            "notes": "n2b_02.jpg fixes mirroring bug — sleeves extend cleanly outward."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 97,
+            "notes": "Clear physical motion."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [
+          "noah"
+        ],
+        "observedActions": [
+          "turn_star"
+        ],
+        "observedProps": [
+          "paper-star"
+        ],
+        "observedEnvironment": "control-room",
+        "observedEmotion": "tense",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_02_S18_STAR_FLIP",
+        "breakdown": {
+          "narrationRelevance": 80,
+          "actionAccuracy": 98,
+          "characterConsistency": 50,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 85,
+        "effectiveScore": 85,
+        "rawBand": "Good",
+        "effectiveBand": "Good",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.87,
+          "narrationConfidence": 0.78,
+          "visualConfidence": 0.96,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [
+        {
+          "id": "REC_009",
+          "sceneId": "NIGHT_02_S18_STAR_FLIP",
+          "priority": "p2_medium",
+          "regenerationLevel": 2,
+          "regenerationLabel": "Storyboard correction and visual regeneration",
+          "issueSummary": "Story event \"In a child's handwriting, five words.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [june], actions: [none], props: [none], env: [none].",
+          "whatToChange": "Update scene NIGHT_02_S18_STAR_FLIP storyboard spec (or add a dedicated insert shot) to depict: In a child's handwriting, five words.",
+          "affectedDownstreamSceneIds": []
+        }
+      ],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2b_02.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Character_design_reference_Noah_…_d4e025c2.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Noah_Vale_character_design_refer…_2ec595dc.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Control_room_interior_with_desk_5378e1b6.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Railway_control_room_with_monitors_9447f2b2.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_02_S19_STAR_MESSAGE",
+      "shotNumber": 19,
+      "kind": "star_message",
+      "timeRange": {
+        "start": 68.75,
+        "end": 72.2,
+        "duration": 3.45
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "n2-nar-014_e1"
+      ],
+      "associatedSegmentIds": [
+        "n2-nar-014"
+      ],
+      "storyboardIssues": [
+        {
+          "id": "SB_PART_009",
+          "type": "partial_event_coverage",
+          "severity": "minor",
+          "sceneIds": [
+            "NIGHT_02_S19_STAR_MESSAGE"
+          ],
+          "eventIds": [
+            "n2-nar-014_e1"
+          ],
+          "message": "Story event \"You promised to find me.\" is only partially represented (58/100).",
+          "why": "Storyboard scene matches timing but omits: actions(find).",
+          "whatToChange": "Add missing visual elements (actions(find)) to NIGHT_02_S19_STAR_MESSAGE so the beat reads clearly even with sound off.",
+          "exempted": false
+        }
+      ],
+      "visualInspection": {
+        "sceneId": "NIGHT_02_S19_STAR_MESSAGE",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2b_03.jpg"
+        ],
+        "providerId": "recorded-visual-qc-review-n2",
+        "modelConfidence": 0.98,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 99,
+            "notes": "Fixed 'four words' script bug -> exact FIVE words: YOU PROMISED TO FIND ME."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 98,
+            "notes": "n2b_03.jpg crisp unobstructed handwriting centered in folded star."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 99,
+            "notes": "Unforgettable cliffhanger."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [
+          "noah"
+        ],
+        "observedActions": [
+          "reveal"
+        ],
+        "observedProps": [
+          "paper-star"
+        ],
+        "observedEnvironment": "control-room",
+        "observedEmotion": "dread",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_02_S19_STAR_MESSAGE",
+        "breakdown": {
+          "narrationRelevance": 79,
+          "actionAccuracy": 49,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 83,
+        "effectiveScore": 83,
+        "rawBand": "Good",
+        "effectiveBand": "Good",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.88,
+          "narrationConfidence": 0.78,
+          "visualConfidence": 0.98,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [
+        {
+          "id": "REC_010",
+          "sceneId": "NIGHT_02_S19_STAR_MESSAGE",
+          "priority": "p2_medium",
+          "regenerationLevel": 2,
+          "regenerationLabel": "Storyboard correction and visual regeneration",
+          "issueSummary": "Story event \"You promised to find me.\" is only partially represented (58/100).",
+          "why": "Storyboard scene matches timing but omits: actions(find).",
+          "whatToChange": "Add missing visual elements (actions(find)) to NIGHT_02_S19_STAR_MESSAGE so the beat reads clearly even with sound off.",
+          "affectedDownstreamSceneIds": []
+        }
+      ],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2b_03.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Character_design_reference_Noah_…_d4e025c2.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Noah_Vale_character_design_refer…_2ec595dc.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Control_room_interior_with_desk_5378e1b6.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Railway_control_room_with_monitors_9447f2b2.png"
+      ]
+    },
+    {
+      "sceneId": "NIGHT_02_S20_VOTE_MODAL",
+      "shotNumber": 20,
+      "kind": "vote_modal",
+      "timeRange": {
+        "start": 72.2,
+        "end": 77.7,
+        "duration": 5.5
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [],
+      "associatedSegmentIds": [],
+      "storyboardIssues": [
+        {
+          "id": "SB_UNMAP_010",
+          "type": "redundant_scene",
+          "severity": "info",
+          "sceneIds": [
+            "NIGHT_02_S20_VOTE_MODAL"
+          ],
+          "eventIds": [],
+          "message": "Scene NIGHT_02_S20_VOTE_MODAL (vote_modal) has no directly overlapping narration events.",
+          "why": "Exempted: Intentional serialized interactive ending card with zero narration overlap.",
+          "whatToChange": "No change required (intentional serialized beat).",
+          "exempted": true,
+          "exemptionReason": "Intentional serialized interactive ending card with zero narration overlap."
+        }
+      ],
+      "visualInspection": {
+        "sceneId": "NIGHT_02_S20_VOTE_MODAL",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2b_04.jpg"
+        ],
+        "providerId": "recorded-visual-qc-review-n2",
+        "modelConfidence": 0.97,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 98,
+            "notes": "Clear Night 2 binary dilemma leading into Night 3."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 98,
+            "notes": "n2b_04.jpg crisp modal + delayed FOLLOW FOR NIGHT 3 pill."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 98,
+            "notes": "5.5s hold with zero clipping."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [],
+        "observedActions": [
+          "prompt_vote"
+        ],
+        "observedProps": [
+          "monitors"
+        ],
+        "observedEnvironment": "control-room",
+        "observedEmotion": "tense",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "NIGHT_02_S20_VOTE_MODAL",
+        "breakdown": {
+          "narrationRelevance": 99,
+          "actionAccuracy": 99,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 99,
+        "effectiveScore": 99,
+        "rawBand": "Excellent",
+        "effectiveBand": "Excellent",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.885,
+          "narrationConfidence": 0.8,
+          "visualConfidence": 0.97,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night2-animatic\\qc\\n2b_04.jpg"
+      ],
+      "referenceAssets": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Control_room_interior_with_desk_5378e1b6.png",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\refs\\Railway_control_room_with_monitors_9447f2b2.png"
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "REC_001",
+      "sceneId": "NIGHT_02_S05_RITUAL_CRT",
+      "priority": "p1_high",
+      "regenerationLevel": 2,
+      "regenerationLabel": "Storyboard correction and visual regeneration",
+      "issueSummary": "Story event \"Lock Gate Four.\" has insufficient storyboard coverage (25/100).",
+      "why": "Missing visual grounding — characters: [none], actions: [lock_gate], props: [gate-4], env: [gate-4].",
+      "whatToChange": "Update scene NIGHT_02_S05_RITUAL_CRT storyboard spec (or add a dedicated insert shot) to depict: Lock Gate Four.",
+      "affectedDownstreamSceneIds": []
+    },
+    {
+      "id": "REC_002",
+      "sceneId": "NIGHT_02_S09_TRACKING_BLANK",
+      "priority": "p2_medium",
+      "regenerationLevel": 2,
+      "regenerationLabel": "Storyboard correction and visual regeneration",
+      "issueSummary": "Story event \"You check the platform cameras. Nothing.\" is only partially represented (73/100).",
+      "why": "Storyboard scene matches timing but omits: required evidence.",
+      "whatToChange": "Add missing visual elements () to NIGHT_02_S09_TRACKING_BLANK so the beat reads clearly even with sound off.",
+      "affectedDownstreamSceneIds": []
+    },
+    {
+      "id": "REC_003",
+      "sceneId": "NIGHT_02_S10_CAM_CHECK_EMPTY",
+      "priority": "p2_medium",
+      "regenerationLevel": 2,
+      "regenerationLabel": "Storyboard correction and visual regeneration",
+      "issueSummary": "Story event \"You check the platform cameras. Nothing.\" is only partially represented (73/100).",
+      "why": "Storyboard scene matches timing but omits: required evidence.",
+      "whatToChange": "Add missing visual elements () to NIGHT_02_S09_TRACKING_BLANK so the beat reads clearly even with sound off.",
+      "affectedDownstreamSceneIds": []
+    },
+    {
+      "id": "REC_004",
+      "sceneId": "NIGHT_02_S12_INTERCOM_CALL_1",
+      "priority": "p2_medium",
+      "regenerationLevel": 2,
+      "regenerationLabel": "Storyboard correction and visual regeneration",
+      "issueSummary": "Story event \"A little girl's voice whispers through the static.\" is only partially represented (70/100).",
+      "why": "Storyboard scene matches timing but omits: env(train-interior).",
+      "whatToChange": "Add missing visual elements (env(train-interior)) to NIGHT_02_S12_INTERCOM_CALL_1 so the beat reads clearly even with sound off.",
+      "affectedDownstreamSceneIds": []
+    },
+    {
+      "id": "REC_005",
+      "sceneId": "NIGHT_02_S12_INTERCOM_CALL_1",
+      "priority": "p2_medium",
+      "regenerationLevel": 2,
+      "regenerationLabel": "Storyboard correction and visual regeneration",
+      "issueSummary": "Story event \"Noah?\" has insufficient storyboard coverage (25/100).",
+      "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+      "whatToChange": "Update scene NIGHT_02_S12_INTERCOM_CALL_1 storyboard spec (or add a dedicated insert shot) to depict: Noah?",
+      "affectedDownstreamSceneIds": []
+    },
+    {
+      "id": "REC_006",
+      "sceneId": "NIGHT_02_S15_INTERCOM_CALL_2",
+      "priority": "p2_medium",
+      "regenerationLevel": 2,
+      "regenerationLabel": "Storyboard correction and visual regeneration",
+      "issueSummary": "Story event \"are you still there?\" has insufficient storyboard coverage (25/100).",
+      "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+      "whatToChange": "Update scene NIGHT_02_S15_INTERCOM_CALL_2 storyboard spec (or add a dedicated insert shot) to depict: are you still there?",
+      "affectedDownstreamSceneIds": []
+    },
+    {
+      "id": "REC_007",
+      "sceneId": "NIGHT_02_S16_INTERCOM_DEAD",
+      "priority": "p2_medium",
+      "regenerationLevel": 2,
+      "regenerationLabel": "Storyboard correction and visual regeneration",
+      "issueSummary": "Story event \"On the desk, beside your brass key, something is waiting.\" has insufficient storyboard coverage (25/100).",
+      "why": "Missing visual grounding — characters: [noah], actions: [hand_off], props: [brass-key], env: [none].",
+      "whatToChange": "Update scene NIGHT_02_S16_INTERCOM_DEAD storyboard spec (or add a dedicated insert shot) to depict: On the desk, beside your brass key, something is waiting.",
+      "affectedDownstreamSceneIds": []
+    },
+    {
+      "id": "REC_008",
+      "sceneId": "NIGHT_02_S17_DESK_PAPER_STAR",
+      "priority": "p2_medium",
+      "regenerationLevel": 2,
+      "regenerationLabel": "Storyboard correction and visual regeneration",
+      "issueSummary": "Story event \"You didn't bring it in.\" has insufficient storyboard coverage (25/100).",
+      "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+      "whatToChange": "Update scene NIGHT_02_S17_DESK_PAPER_STAR storyboard spec (or add a dedicated insert shot) to depict: You didn't bring it in.",
+      "affectedDownstreamSceneIds": []
+    },
+    {
+      "id": "REC_009",
+      "sceneId": "NIGHT_02_S18_STAR_FLIP",
+      "priority": "p2_medium",
+      "regenerationLevel": 2,
+      "regenerationLabel": "Storyboard correction and visual regeneration",
+      "issueSummary": "Story event \"In a child's handwriting, five words.\" has insufficient storyboard coverage (25/100).",
+      "why": "Missing visual grounding — characters: [june], actions: [none], props: [none], env: [none].",
+      "whatToChange": "Update scene NIGHT_02_S18_STAR_FLIP storyboard spec (or add a dedicated insert shot) to depict: In a child's handwriting, five words.",
+      "affectedDownstreamSceneIds": []
+    },
+    {
+      "id": "REC_010",
+      "sceneId": "NIGHT_02_S19_STAR_MESSAGE",
+      "priority": "p2_medium",
+      "regenerationLevel": 2,
+      "regenerationLabel": "Storyboard correction and visual regeneration",
+      "issueSummary": "Story event \"You promised to find me.\" is only partially represented (58/100).",
+      "why": "Storyboard scene matches timing but omits: actions(find).",
+      "whatToChange": "Add missing visual elements (actions(find)) to NIGHT_02_S19_STAR_MESSAGE so the beat reads clearly even with sound off.",
+      "affectedDownstreamSceneIds": []
+    }
+  ]
+}

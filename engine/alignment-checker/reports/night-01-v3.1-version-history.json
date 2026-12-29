@@ -1,0 +1,1109 @@
+{
+  "NIGHT_01_V3_1_S01_STATION_OPEN": [
+    {
+      "sceneId": "NIGHT_01_V3_1_S01_STATION_OPEN",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_00.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "cf9420546d2905af83661c6fa99d5e292eebf1cec3d8bd3164c81a15eb730cd7",
+      "score": 86,
+      "band": "Good",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 1,
+      "createdAt": "2026-12-27T14:39:01.856Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S01_STATION_OPEN",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_00.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "8e642fae4754069909a839306b597c3ed4d332578b8fd897d6cab362500a3daa",
+      "score": 86,
+      "band": "Good",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 2,
+      "createdAt": "2026-12-27T15:20:16.084Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S01_STATION_OPEN",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_00.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "e72e1eb77583bac254b5ff57a7c08c1640efbb8a42b52aff9d87171daf5ca235",
+      "score": 86,
+      "band": "Good",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 3,
+      "createdAt": "2026-12-27T15:21:35.356Z"
+    }
+  ],
+  "NIGHT_01_V3_1_S02_NOAH_BADGE_ARRIVAL": [
+    {
+      "sceneId": "NIGHT_01_V3_1_S02_NOAH_BADGE_ARRIVAL",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_01.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "cf9420546d2905af83661c6fa99d5e292eebf1cec3d8bd3164c81a15eb730cd7",
+      "score": 90,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 1,
+      "createdAt": "2026-12-27T14:39:01.858Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S02_NOAH_BADGE_ARRIVAL",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_01.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "8e642fae4754069909a839306b597c3ed4d332578b8fd897d6cab362500a3daa",
+      "score": 90,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 2,
+      "createdAt": "2026-12-27T15:20:16.085Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S02_NOAH_BADGE_ARRIVAL",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_01.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "e72e1eb77583bac254b5ff57a7c08c1640efbb8a42b52aff9d87171daf5ca235",
+      "score": 90,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 3,
+      "createdAt": "2026-12-27T15:21:35.357Z"
+    }
+  ],
+  "NIGHT_01_V3_1_S03_ROOK_WARNING": [
+    {
+      "sceneId": "NIGHT_01_V3_1_S03_ROOK_WARNING",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_02.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "cf9420546d2905af83661c6fa99d5e292eebf1cec3d8bd3164c81a15eb730cd7",
+      "score": 96,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 1,
+      "createdAt": "2026-12-27T14:39:01.860Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S03_ROOK_WARNING",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_02.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "8e642fae4754069909a839306b597c3ed4d332578b8fd897d6cab362500a3daa",
+      "score": 96,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 2,
+      "createdAt": "2026-12-27T15:20:16.086Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S03_ROOK_WARNING",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_02.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "e72e1eb77583bac254b5ff57a7c08c1640efbb8a42b52aff9d87171daf5ca235",
+      "score": 96,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 3,
+      "createdAt": "2026-12-27T15:21:35.358Z"
+    }
+  ],
+  "NIGHT_01_V3_1_S04_KEY_HANDOFF": [
+    {
+      "sceneId": "NIGHT_01_V3_1_S04_KEY_HANDOFF",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_03.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "cf9420546d2905af83661c6fa99d5e292eebf1cec3d8bd3164c81a15eb730cd7",
+      "score": 98,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 1,
+      "createdAt": "2026-12-27T14:39:01.862Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S04_KEY_HANDOFF",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_03.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "8e642fae4754069909a839306b597c3ed4d332578b8fd897d6cab362500a3daa",
+      "score": 98,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 2,
+      "createdAt": "2026-12-27T15:20:16.086Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S04_KEY_HANDOFF",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_03.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "e72e1eb77583bac254b5ff57a7c08c1640efbb8a42b52aff9d87171daf5ca235",
+      "score": 98,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 3,
+      "createdAt": "2026-12-27T15:21:35.359Z"
+    }
+  ],
+  "NIGHT_01_V3_1_S05_ABANDONED_1998": [
+    {
+      "sceneId": "NIGHT_01_V3_1_S05_ABANDONED_1998",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_04.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "cf9420546d2905af83661c6fa99d5e292eebf1cec3d8bd3164c81a15eb730cd7",
+      "score": 96,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 1,
+      "createdAt": "2026-12-27T14:39:01.864Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S05_ABANDONED_1998",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_04.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "8e642fae4754069909a839306b597c3ed4d332578b8fd897d6cab362500a3daa",
+      "score": 96,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 2,
+      "createdAt": "2026-12-27T15:20:16.087Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S05_ABANDONED_1998",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_04.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "e72e1eb77583bac254b5ff57a7c08c1640efbb8a42b52aff9d87171daf5ca235",
+      "score": 96,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 3,
+      "createdAt": "2026-12-27T15:21:35.360Z"
+    }
+  ],
+  "NIGHT_01_V3_1_S06_LIGHTS_BACK_ON": [
+    {
+      "sceneId": "NIGHT_01_V3_1_S06_LIGHTS_BACK_ON",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_05.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "cf9420546d2905af83661c6fa99d5e292eebf1cec3d8bd3164c81a15eb730cd7",
+      "score": 81,
+      "band": "Good",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 1,
+      "createdAt": "2026-12-27T14:39:01.865Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S06_LIGHTS_BACK_ON",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_05.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "8e642fae4754069909a839306b597c3ed4d332578b8fd897d6cab362500a3daa",
+      "score": 81,
+      "band": "Good",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 2,
+      "createdAt": "2026-12-27T15:20:16.087Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S06_LIGHTS_BACK_ON",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_05.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "e72e1eb77583bac254b5ff57a7c08c1640efbb8a42b52aff9d87171daf5ca235",
+      "score": 81,
+      "band": "Good",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 3,
+      "createdAt": "2026-12-27T15:21:35.360Z"
+    }
+  ],
+  "NIGHT_01_V3_1_S07_CONTROL_REVEAL": [
+    {
+      "sceneId": "NIGHT_01_V3_1_S07_CONTROL_REVEAL",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_06.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "cf9420546d2905af83661c6fa99d5e292eebf1cec3d8bd3164c81a15eb730cd7",
+      "score": 99,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 1,
+      "createdAt": "2026-12-27T14:39:01.866Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S07_CONTROL_REVEAL",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_06.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "8e642fae4754069909a839306b597c3ed4d332578b8fd897d6cab362500a3daa",
+      "score": 99,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 2,
+      "createdAt": "2026-12-27T15:20:16.088Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S07_CONTROL_REVEAL",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_06.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "e72e1eb77583bac254b5ff57a7c08c1640efbb8a42b52aff9d87171daf5ca235",
+      "score": 99,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 3,
+      "createdAt": "2026-12-27T15:21:35.361Z"
+    }
+  ],
+  "NIGHT_01_V3_1_S08_RULE1_GATE": [
+    {
+      "sceneId": "NIGHT_01_V3_1_S08_RULE1_GATE",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_07.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "cf9420546d2905af83661c6fa99d5e292eebf1cec3d8bd3164c81a15eb730cd7",
+      "score": 97,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 1,
+      "createdAt": "2026-12-27T14:39:01.866Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S08_RULE1_GATE",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_07.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "8e642fae4754069909a839306b597c3ed4d332578b8fd897d6cab362500a3daa",
+      "score": 97,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 2,
+      "createdAt": "2026-12-27T15:20:16.089Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S08_RULE1_GATE",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_07.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "e72e1eb77583bac254b5ff57a7c08c1640efbb8a42b52aff9d87171daf5ca235",
+      "score": 97,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 3,
+      "createdAt": "2026-12-27T15:21:35.361Z"
+    }
+  ],
+  "NIGHT_01_V3_1_S09_RULE2_CORRIDOR": [
+    {
+      "sceneId": "NIGHT_01_V3_1_S09_RULE2_CORRIDOR",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_08.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "cf9420546d2905af83661c6fa99d5e292eebf1cec3d8bd3164c81a15eb730cd7",
+      "score": 87,
+      "band": "Good",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 1,
+      "createdAt": "2026-12-27T14:39:01.868Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S09_RULE2_CORRIDOR",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_08.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "8e642fae4754069909a839306b597c3ed4d332578b8fd897d6cab362500a3daa",
+      "score": 87,
+      "band": "Good",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 2,
+      "createdAt": "2026-12-27T15:20:16.089Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S09_RULE2_CORRIDOR",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_08.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "e72e1eb77583bac254b5ff57a7c08c1640efbb8a42b52aff9d87171daf5ca235",
+      "score": 87,
+      "band": "Good",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 3,
+      "createdAt": "2026-12-27T15:21:35.362Z"
+    }
+  ],
+  "NIGHT_01_V3_1_S10_RULE3_PA": [
+    {
+      "sceneId": "NIGHT_01_V3_1_S10_RULE3_PA",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_09.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "cf9420546d2905af83661c6fa99d5e292eebf1cec3d8bd3164c81a15eb730cd7",
+      "score": 87,
+      "band": "Good",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 1,
+      "createdAt": "2026-12-27T14:39:01.869Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S10_RULE3_PA",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_09.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "8e642fae4754069909a839306b597c3ed4d332578b8fd897d6cab362500a3daa",
+      "score": 87,
+      "band": "Good",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 2,
+      "createdAt": "2026-12-27T15:20:16.090Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S10_RULE3_PA",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_09.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "e72e1eb77583bac254b5ff57a7c08c1640efbb8a42b52aff9d87171daf5ca235",
+      "score": 87,
+      "band": "Good",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 3,
+      "createdAt": "2026-12-27T15:21:35.363Z"
+    }
+  ],
+  "NIGHT_01_V3_1_S11_RULE4_WINDOWS": [
+    {
+      "sceneId": "NIGHT_01_V3_1_S11_RULE4_WINDOWS",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_10.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "cf9420546d2905af83661c6fa99d5e292eebf1cec3d8bd3164c81a15eb730cd7",
+      "score": 86,
+      "band": "Good",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 1,
+      "createdAt": "2026-12-27T14:39:01.870Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S11_RULE4_WINDOWS",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_10.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "8e642fae4754069909a839306b597c3ed4d332578b8fd897d6cab362500a3daa",
+      "score": 86,
+      "band": "Good",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 2,
+      "createdAt": "2026-12-27T15:20:16.090Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S11_RULE4_WINDOWS",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_10.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "e72e1eb77583bac254b5ff57a7c08c1640efbb8a42b52aff9d87171daf5ca235",
+      "score": 86,
+      "band": "Good",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 3,
+      "createdAt": "2026-12-27T15:21:35.364Z"
+    }
+  ],
+  "NIGHT_01_V3_1_S12_RULE5_CAM4": [
+    {
+      "sceneId": "NIGHT_01_V3_1_S12_RULE5_CAM4",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_11.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "cf9420546d2905af83661c6fa99d5e292eebf1cec3d8bd3164c81a15eb730cd7",
+      "score": 87,
+      "band": "Good",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 1,
+      "createdAt": "2026-12-27T14:39:01.871Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S12_RULE5_CAM4",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_11.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "8e642fae4754069909a839306b597c3ed4d332578b8fd897d6cab362500a3daa",
+      "score": 87,
+      "band": "Good",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 2,
+      "createdAt": "2026-12-27T15:20:16.091Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S12_RULE5_CAM4",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_11.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "e72e1eb77583bac254b5ff57a7c08c1640efbb8a42b52aff9d87171daf5ca235",
+      "score": 87,
+      "band": "Good",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 3,
+      "createdAt": "2026-12-27T15:21:35.364Z"
+    }
+  ],
+  "NIGHT_01_V3_1_S13_RULE6_BOARD": [
+    {
+      "sceneId": "NIGHT_01_V3_1_S13_RULE6_BOARD",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_12.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "cf9420546d2905af83661c6fa99d5e292eebf1cec3d8bd3164c81a15eb730cd7",
+      "score": 86,
+      "band": "Good",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 1,
+      "createdAt": "2026-12-27T14:39:01.871Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S13_RULE6_BOARD",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_12.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "8e642fae4754069909a839306b597c3ed4d332578b8fd897d6cab362500a3daa",
+      "score": 86,
+      "band": "Good",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 2,
+      "createdAt": "2026-12-27T15:20:16.091Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S13_RULE6_BOARD",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_12.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "e72e1eb77583bac254b5ff57a7c08c1640efbb8a42b52aff9d87171daf5ca235",
+      "score": 86,
+      "band": "Good",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 3,
+      "createdAt": "2026-12-27T15:21:35.365Z"
+    }
+  ],
+  "NIGHT_01_V3_1_S14_RULE_7_SCRATCH": [
+    {
+      "sceneId": "NIGHT_01_V3_1_S14_RULE_7_SCRATCH",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_13.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "cf9420546d2905af83661c6fa99d5e292eebf1cec3d8bd3164c81a15eb730cd7",
+      "score": 99,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 1,
+      "createdAt": "2026-12-27T14:39:01.872Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S14_RULE_7_SCRATCH",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_13.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "8e642fae4754069909a839306b597c3ed4d332578b8fd897d6cab362500a3daa",
+      "score": 99,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 2,
+      "createdAt": "2026-12-27T15:20:16.092Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S14_RULE_7_SCRATCH",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_13.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "e72e1eb77583bac254b5ff57a7c08c1640efbb8a42b52aff9d87171daf5ca235",
+      "score": 99,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 3,
+      "createdAt": "2026-12-27T15:21:35.365Z"
+    }
+  ],
+  "NIGHT_01_V3_1_S15_RITUAL_BOARD": [
+    {
+      "sceneId": "NIGHT_01_V3_1_S15_RITUAL_BOARD",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_14.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "cf9420546d2905af83661c6fa99d5e292eebf1cec3d8bd3164c81a15eb730cd7",
+      "score": 91,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 1,
+      "createdAt": "2026-12-27T14:39:01.872Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S15_RITUAL_BOARD",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_14.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "8e642fae4754069909a839306b597c3ed4d332578b8fd897d6cab362500a3daa",
+      "score": 91,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 2,
+      "createdAt": "2026-12-27T15:20:16.093Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S15_RITUAL_BOARD",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_14.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "e72e1eb77583bac254b5ff57a7c08c1640efbb8a42b52aff9d87171daf5ca235",
+      "score": 91,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 3,
+      "createdAt": "2026-12-27T15:21:35.366Z"
+    }
+  ],
+  "NIGHT_01_V3_1_S16_RITUAL_GATE": [
+    {
+      "sceneId": "NIGHT_01_V3_1_S16_RITUAL_GATE",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_15.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "cf9420546d2905af83661c6fa99d5e292eebf1cec3d8bd3164c81a15eb730cd7",
+      "score": 99,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 1,
+      "createdAt": "2026-12-27T14:39:01.873Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S16_RITUAL_GATE",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_15.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "8e642fae4754069909a839306b597c3ed4d332578b8fd897d6cab362500a3daa",
+      "score": 99,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 2,
+      "createdAt": "2026-12-27T15:20:16.094Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S16_RITUAL_GATE",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3a_15.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "e72e1eb77583bac254b5ff57a7c08c1640efbb8a42b52aff9d87171daf5ca235",
+      "score": 99,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 3,
+      "createdAt": "2026-12-27T15:21:35.367Z"
+    }
+  ],
+  "NIGHT_01_V3_1_S17_RITUAL_CRT": [
+    {
+      "sceneId": "NIGHT_01_V3_1_S17_RITUAL_CRT",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_00.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "cf9420546d2905af83661c6fa99d5e292eebf1cec3d8bd3164c81a15eb730cd7",
+      "score": 98,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 1,
+      "createdAt": "2026-12-27T14:39:01.874Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S17_RITUAL_CRT",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_00.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "8e642fae4754069909a839306b597c3ed4d332578b8fd897d6cab362500a3daa",
+      "score": 98,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 2,
+      "createdAt": "2026-12-27T15:20:16.094Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S17_RITUAL_CRT",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_00.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "e72e1eb77583bac254b5ff57a7c08c1640efbb8a42b52aff9d87171daf5ca235",
+      "score": 98,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 3,
+      "createdAt": "2026-12-27T15:21:35.367Z"
+    }
+  ],
+  "NIGHT_01_V3_1_S18_RITUAL_DESK": [
+    {
+      "sceneId": "NIGHT_01_V3_1_S18_RITUAL_DESK",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_01.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "cf9420546d2905af83661c6fa99d5e292eebf1cec3d8bd3164c81a15eb730cd7",
+      "score": 99,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 1,
+      "createdAt": "2026-12-27T14:39:01.874Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S18_RITUAL_DESK",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_01.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "8e642fae4754069909a839306b597c3ed4d332578b8fd897d6cab362500a3daa",
+      "score": 99,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 2,
+      "createdAt": "2026-12-27T15:20:16.095Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S18_RITUAL_DESK",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_01.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "e72e1eb77583bac254b5ff57a7c08c1640efbb8a42b52aff9d87171daf5ca235",
+      "score": 99,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 3,
+      "createdAt": "2026-12-27T15:21:35.368Z"
+    }
+  ],
+  "NIGHT_01_V3_1_S19_PLATFORM_ZERO": [
+    {
+      "sceneId": "NIGHT_01_V3_1_S19_PLATFORM_ZERO",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_02.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "cf9420546d2905af83661c6fa99d5e292eebf1cec3d8bd3164c81a15eb730cd7",
+      "score": 97,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 1,
+      "createdAt": "2026-12-27T14:39:01.876Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S19_PLATFORM_ZERO",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_02.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "8e642fae4754069909a839306b597c3ed4d332578b8fd897d6cab362500a3daa",
+      "score": 97,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 2,
+      "createdAt": "2026-12-27T15:20:16.096Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S19_PLATFORM_ZERO",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_02.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "e72e1eb77583bac254b5ff57a7c08c1640efbb8a42b52aff9d87171daf5ca235",
+      "score": 97,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 3,
+      "createdAt": "2026-12-27T15:21:35.369Z"
+    }
+  ],
+  "NIGHT_01_V3_1_S20_LEVER_SLAM": [
+    {
+      "sceneId": "NIGHT_01_V3_1_S20_LEVER_SLAM",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_03.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "cf9420546d2905af83661c6fa99d5e292eebf1cec3d8bd3164c81a15eb730cd7",
+      "score": 99,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 1,
+      "createdAt": "2026-12-27T14:39:01.877Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S20_LEVER_SLAM",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_03.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "8e642fae4754069909a839306b597c3ed4d332578b8fd897d6cab362500a3daa",
+      "score": 99,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 2,
+      "createdAt": "2026-12-27T15:20:16.096Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S20_LEVER_SLAM",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_03.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "e72e1eb77583bac254b5ff57a7c08c1640efbb8a42b52aff9d87171daf5ca235",
+      "score": 99,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 3,
+      "createdAt": "2026-12-27T15:21:35.369Z"
+    }
+  ],
+  "NIGHT_01_V3_1_S21_SIGNAL_RED_LOCK": [
+    {
+      "sceneId": "NIGHT_01_V3_1_S21_SIGNAL_RED_LOCK",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_04.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "cf9420546d2905af83661c6fa99d5e292eebf1cec3d8bd3164c81a15eb730cd7",
+      "score": 99,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 1,
+      "createdAt": "2026-12-27T14:39:01.880Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S21_SIGNAL_RED_LOCK",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_04.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "8e642fae4754069909a839306b597c3ed4d332578b8fd897d6cab362500a3daa",
+      "score": 99,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 2,
+      "createdAt": "2026-12-27T15:20:16.097Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S21_SIGNAL_RED_LOCK",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_04.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "e72e1eb77583bac254b5ff57a7c08c1640efbb8a42b52aff9d87171daf5ca235",
+      "score": 99,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 3,
+      "createdAt": "2026-12-27T15:21:35.370Z"
+    }
+  ],
+  "NIGHT_01_V3_1_S22_TRAIN_ARRIVAL": [
+    {
+      "sceneId": "NIGHT_01_V3_1_S22_TRAIN_ARRIVAL",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_05.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "cf9420546d2905af83661c6fa99d5e292eebf1cec3d8bd3164c81a15eb730cd7",
+      "score": 98,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 1,
+      "createdAt": "2026-12-27T14:39:01.881Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S22_TRAIN_ARRIVAL",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_05.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "8e642fae4754069909a839306b597c3ed4d332578b8fd897d6cab362500a3daa",
+      "score": 98,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 2,
+      "createdAt": "2026-12-27T15:20:16.098Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S22_TRAIN_ARRIVAL",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_05.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "e72e1eb77583bac254b5ff57a7c08c1640efbb8a42b52aff9d87171daf5ca235",
+      "score": 98,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 3,
+      "createdAt": "2026-12-27T15:21:35.371Z"
+    }
+  ],
+  "NIGHT_01_V3_1_S23_EMPTY_CAB": [
+    {
+      "sceneId": "NIGHT_01_V3_1_S23_EMPTY_CAB",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_06.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "cf9420546d2905af83661c6fa99d5e292eebf1cec3d8bd3164c81a15eb730cd7",
+      "score": 88,
+      "band": "Good",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 1,
+      "createdAt": "2026-12-27T14:39:01.883Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S23_EMPTY_CAB",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_06.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "8e642fae4754069909a839306b597c3ed4d332578b8fd897d6cab362500a3daa",
+      "score": 88,
+      "band": "Good",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 2,
+      "createdAt": "2026-12-27T15:20:16.099Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S23_EMPTY_CAB",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_06.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "e72e1eb77583bac254b5ff57a7c08c1640efbb8a42b52aff9d87171daf5ca235",
+      "score": 88,
+      "band": "Good",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 3,
+      "createdAt": "2026-12-27T15:21:35.371Z"
+    }
+  ],
+  "NIGHT_01_V3_1_S24_TRAIN_STOP": [
+    {
+      "sceneId": "NIGHT_01_V3_1_S24_TRAIN_STOP",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_07.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "cf9420546d2905af83661c6fa99d5e292eebf1cec3d8bd3164c81a15eb730cd7",
+      "score": 98,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 1,
+      "createdAt": "2026-12-27T14:39:01.884Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S24_TRAIN_STOP",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_07.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "8e642fae4754069909a839306b597c3ed4d332578b8fd897d6cab362500a3daa",
+      "score": 98,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 2,
+      "createdAt": "2026-12-27T15:20:16.099Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S24_TRAIN_STOP",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_07.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "e72e1eb77583bac254b5ff57a7c08c1640efbb8a42b52aff9d87171daf5ca235",
+      "score": 98,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 3,
+      "createdAt": "2026-12-27T15:21:35.372Z"
+    }
+  ],
+  "NIGHT_01_V3_1_S25_JUNE_KNOCKS": [
+    {
+      "sceneId": "NIGHT_01_V3_1_S25_JUNE_KNOCKS",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_08.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "cf9420546d2905af83661c6fa99d5e292eebf1cec3d8bd3164c81a15eb730cd7",
+      "score": 94,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 1,
+      "createdAt": "2026-12-27T14:39:01.886Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S25_JUNE_KNOCKS",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_08.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "8e642fae4754069909a839306b597c3ed4d332578b8fd897d6cab362500a3daa",
+      "score": 94,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 2,
+      "createdAt": "2026-12-27T15:20:16.100Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S25_JUNE_KNOCKS",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_08.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "e72e1eb77583bac254b5ff57a7c08c1640efbb8a42b52aff9d87171daf5ca235",
+      "score": 98,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 3,
+      "createdAt": "2026-12-27T15:21:35.372Z"
+    }
+  ],
+  "NIGHT_01_V3_1_S26_PA_WELCOME_BACK": [
+    {
+      "sceneId": "NIGHT_01_V3_1_S26_PA_WELCOME_BACK",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_09.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "cf9420546d2905af83661c6fa99d5e292eebf1cec3d8bd3164c81a15eb730cd7",
+      "score": 99,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 1,
+      "createdAt": "2026-12-27T14:39:01.887Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S26_PA_WELCOME_BACK",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_09.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "8e642fae4754069909a839306b597c3ed4d332578b8fd897d6cab362500a3daa",
+      "score": 99,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 2,
+      "createdAt": "2026-12-27T15:20:16.100Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S26_PA_WELCOME_BACK",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_09.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "e72e1eb77583bac254b5ff57a7c08c1640efbb8a42b52aff9d87171daf5ca235",
+      "score": 99,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 3,
+      "createdAt": "2026-12-27T15:21:35.373Z"
+    }
+  ],
+  "NIGHT_01_V3_1_S27_VOTE_MODAL": [
+    {
+      "sceneId": "NIGHT_01_V3_1_S27_VOTE_MODAL",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_10.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "cf9420546d2905af83661c6fa99d5e292eebf1cec3d8bd3164c81a15eb730cd7",
+      "score": 99,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 1,
+      "createdAt": "2026-12-27T14:39:01.888Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S27_VOTE_MODAL",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_10.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "8e642fae4754069909a839306b597c3ed4d332578b8fd897d6cab362500a3daa",
+      "score": 99,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 2,
+      "createdAt": "2026-12-27T15:20:16.101Z"
+    },
+    {
+      "sceneId": "NIGHT_01_V3_1_S27_VOTE_MODAL",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\night1-animatic-v3.1\\qc\\v3b_10.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "e72e1eb77583bac254b5ff57a7c08c1640efbb8a42b52aff9d87171daf5ca235",
+      "score": 99,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-visual-qc-review-v3.1)",
+      "version": 3,
+      "createdAt": "2026-12-27T15:21:35.374Z"
+    }
+  ]
+}

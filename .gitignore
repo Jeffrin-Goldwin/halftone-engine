@@ -1,0 +1,52 @@
+# Rendered videos & audio outputs (never commit)
+*.mp4
+*.webm
+*.mov
+*.mkv
+*.avi
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+*.aac
+
+# Frame dumps, QA screenshots & raw generated images
+frames/
+frames_*/
+outputs/
+out/
+qc/qa_shots/
+qc/*.jpg
+qc/*.jpeg
+qc/*.png
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# Reference inspiration media (keep locally outside git)
+Inspiration/
+Inspiration_Analysis/
+
+# Local Python / TTS / Node environments & caches
+.venv*/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+.cache/
+*.log
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+.vscode/
+.idea/
+
+# Secrets & local env
+.env
+.env.*
+!.env.example

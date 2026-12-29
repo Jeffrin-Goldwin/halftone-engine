@@ -1,0 +1,233 @@
+{
+  "validationMethod": "Deterministic Script-to-Screen Fidelity Check",
+  "scriptSlug": "bellview-night-02",
+  "lockSha256": "c4f6834784cbb6687c79cae2f1704741924cc0be022f882ae29276fba7e81e2c",
+  "generatedAt": "2026-12-29T07:45:56.863Z",
+  "overallStatus": "PASS",
+  "counts": {
+    "pass": 7,
+    "warn": 0,
+    "fail": 0
+  },
+  "checks": [
+    {
+      "name": "lock_integrity",
+      "status": "PASS",
+      "detail": "SHA-256 verified (c4f6834784cb)"
+    },
+    {
+      "name": "tts_line_coverage",
+      "status": "PASS",
+      "detail": "All 12/12 spoken lines present"
+    },
+    {
+      "name": "tts_text_parity",
+      "status": "PASS",
+      "detail": "Exact normalized text match on every spoken line"
+    },
+    {
+      "name": "tts_zero_overlaps",
+      "status": "PASS",
+      "detail": "Zero overlaps across 12 lines (tempo=1.28x)"
+    },
+    {
+      "name": "story_shot_coverage",
+      "status": "PASS",
+      "detail": "All 14/14 locked beats mapped to shots"
+    },
+    {
+      "name": "story_forbidden_reveals",
+      "status": "PASS",
+      "detail": "All locked forbiddenReveals enforced in story-config.js"
+    },
+    {
+      "name": "qa_probe_clean",
+      "status": "PASS",
+      "detail": "critical=0, major=0, minor=0"
+    }
+  ],
+  "visualChecklist": [
+    {
+      "beatId": "n2_b01",
+      "shotKind": "branch_b_press_call",
+      "clock": "2:17 AM",
+      "spokenLine": "You chose to call the elevator. Rule two is broken.",
+      "mustSeeVisual": "Direct Night 1 Option B payoff: Inked finger physically presses the brass call button on the OUTER wall frame beside bronze doors. Dial pointer ticks down from unlit blank plate (between 12 and 14) toward 1.",
+      "handPropAgency": "Inked finger presses brass wall-frame elevator call button.",
+      "forbiddenReveals": [
+        "rule_5_text",
+        "dial_blank_plate_lit"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "n2_b02",
+      "shotKind": "empty_car_pin",
+      "clock": "2:18 AM",
+      "spokenLine": "The doors slide open. Nobody is inside. Just the brass pin from Maren's tray, wet on the floor.",
+      "mustSeeVisual": "Bronze elevator doors slide open on an empty wood-paneled cab. Inside a cold cyan pool on the floor lies a rainwater puddle cradling Maren's tarnished brass lapel pin ('MAREN').",
+      "handPropAgency": false,
+      "forbiddenReveals": [
+        "rule_5_text",
+        "dial_blank_plate_lit"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "n2_b03",
+      "shotKind": "daylight_lobby",
+      "clock": "12:00 PM",
+      "spokenLine": "Noon finally breaks through the glass. Four oh seven is already back on its hook. You check Maren's ledger.",
+      "mustSeeVisual": "Cool crisp DAYLIGHT variant of the aligned Bellview lobby (pale slate-cream sunbeam through revolving door left, lamp off, aligned 12-key board centered cleanly with all 12 brass keys back on hooks, permanent red 'RULE 2: BROKEN' HUD scar).",
+      "handPropAgency": false,
+      "forbiddenReveals": [
+        "rule_5_text",
+        "dial_blank_plate_lit"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "n2_b04",
+      "shotKind": "folio_1989",
+      "clock": "12:04 PM",
+      "spokenLine": "Tucked inside is a nineteen eighty-nine blueprint. The Bellview once had thirteen floors. Thirteen is circled in red.",
+      "mustSeeVisual": "Top-down daylight desk insert: inked hands unfold a faded blue-and-cream 1989 blueprint showing floors 1–12, a red-circled '13 · SEALED ANNEX (ROUTE 407)', and 14 above.",
+      "handPropAgency": "Inked hands hold open edges of faded 1989 blueprint.",
+      "forbiddenReveals": [
+        "rule_5_text",
+        "dial_blank_plate_lit"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "n2_b05",
+      "shotKind": "maren_note_1989",
+      "clock": "12:06 PM",
+      "spokenLine": "Beside it, Maren left one warning. Once locked, never open before dawn. Break a rule, and it learns your door.",
+      "mustSeeVisual": "Close-up of Maren's open ledger margin with red-ink handwriting verbatim: 'Once locked, never open before dawn. Break a rule, and it learns your door.' Her DRY tarnished pin sits neatly beside the page on the cream/sage blotter.",
+      "handPropAgency": false,
+      "forbiddenReveals": [
+        "rule_5_text",
+        "dial_blank_plate_lit"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "n2_b06",
+      "shotKind": "ritual_lock_door",
+      "clock": "12:00 AM",
+      "spokenLine": "Midnight. Lock the door.",
+      "mustSeeVisual": "Identical Night 1 ritual cut 1: Inked hand slides waist-height brass deadbolt shut across revolving glass door.",
+      "handPropAgency": "Hand slides waist-height brass deadbolt home.",
+      "forbiddenReveals": [
+        "rule_5_text",
+        "dial_blank_plate_lit"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "n2_b07",
+      "shotKind": "ritual_count_keys",
+      "clock": "12:00 AM",
+      "spokenLine": "Twelve brass keys.",
+      "mustSeeVisual": "Identical Night 1 ritual cut 2: Finger sweeps both rows of 6 brass keys and taps hook 407 (bottom-right); yellow '12 / 12 KEYS' badge snaps below frame.",
+      "handPropAgency": "Finger sweeps both rows and taps twelfth hook.",
+      "forbiddenReveals": [
+        "rule_5_text",
+        "dial_blank_plate_lit"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "n2_b08",
+      "shotKind": "ritual_lamp",
+      "clock": "12:01 AM",
+      "spokenLine": "Pull the lamp.",
+      "mustSeeVisual": "Identical Night 1 ritual cut 3: Fingers yank beaded brass pull-chain under green banker's shade — amber flips instantaneously to cyan moonlight.",
+      "handPropAgency": "Inked fingers pull beaded brass lamp chain.",
+      "forbiddenReveals": [
+        "rule_5_text",
+        "dial_blank_plate_lit"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "n2_b09",
+      "shotKind": "ritual_ledger_n2",
+      "clock": "12:01 AM",
+      "spokenLine": "Log it. Night two. Quiet.",
+      "mustSeeVisual": "Identical Night 1 ritual cut 4: Fountain pen finishes 'Night 2. Quiet.' right beneath Night 1's entry inside the open moonlit ledger.",
+      "handPropAgency": "Inked fingers hold fountain pen writing 'Night 2. Quiet.'",
+      "forbiddenReveals": [
+        "rule_5_text",
+        "dial_blank_plate_lit"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "n2_b10",
+      "shotKind": "anomaly_facedown_photo",
+      "clock": "2:31 AM",
+      "spokenLine": "Two thirty-one a.m. Her photo is face down. Her pin is gone.",
+      "mustSeeVisual": "Music bed drops dead! Desk tray macro: Maren's framed photo now lies FACE DOWN on the cream/sage blotter beside a dusty empty outline where her brass pin sat.",
+      "handPropAgency": false,
+      "forbiddenReveals": [
+        "rule_5_text",
+        "dial_blank_plate_lit"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "n2_b11",
+      "shotKind": "dead_air_door_shadow",
+      "clock": "2:31 AM",
+      "spokenLine": "",
+      "mustSeeVisual": "Pure dead air: revolving glass door in heavy rain and cyan moonlight. Pressed tight against the OUTSIDE glass is a dark coat-clad silhouette with a silver-streaked bun holding Maren's tarnished brass pin ('MAREN') flat against the pane.",
+      "handPropAgency": false,
+      "forbiddenReveals": [
+        "rule_5_text",
+        "dial_blank_plate_lit"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "n2_b12",
+      "shotKind": "door_maren_voice",
+      "clock": "2:31 AM",
+      "spokenLine": "Please, open up. It's Maren. I'm freezing out here.",
+      "mustSeeVisual": "Tight push-in on waist-height brass deadbolt and the rain-wet hand pressing tarnished brass pin 'MAREN' flat against the glass; subtle crimson comic ripple arcs radiate directly from the cold glass pane (NO wall intercom grille at door!).",
+      "handPropAgency": false,
+      "forbiddenReveals": [
+        "rule_5_text",
+        "dial_blank_plate_lit"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "n2_b13",
+      "shotKind": "narrated_dilemma_lobby_n2",
+      "clock": "2:31 AM",
+      "spokenLine": "Maren wrote never open before dawn. That's her pin, and her voice. Do you unlock it?",
+      "mustSeeVisual": "Slow eerie push across dimmed moonlight lobby (lamp off, aligned 12-key board intact, dark silhouette outside revolving door left) — NO static flash card.",
+      "handPropAgency": false,
+      "forbiddenReveals": [
+        "rule_5_text",
+        "dial_blank_plate_lit"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "n2_b14",
+      "shotKind": "choice_modal",
+      "clock": "2:31 AM",
+      "spokenLine": "",
+      "mustSeeVisual": "High-stakes binary comic modal centered inside y=390–1340px (canon red/ink shadow): '2:31 AM · MAREN IS OUTSIDE IN THE RAIN' -> 'OPEN THE DOOR?' -> Green 'A · UNLOCK IT' (COST · 2 RULES BROKEN) vs Red 'B · KEEP IT LOCKED' (COST · MAREN: LOST) + delayed yellow 'FOLLOW FOR NIGHT 3' pill (+1.5s).",
+      "handPropAgency": false,
+      "forbiddenReveals": [
+        "rule_5_text",
+        "dial_blank_plate_lit"
+      ],
+      "visualVerified": false
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Platform Zero — Night 3: The Passenger List</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 1080px; height: 1920px; overflow: hidden; background: #101116; font-family: 'Impact', 'Arial Black', sans-serif; }
+    #gl-canvas { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; }
+    #panel-canvas { position: absolute; inset: 0; width: 1080px; height: 1920px; display: none; z-index: 20; }
+    #halftone-vignette {
+      position: absolute; inset: 0; pointer-events: none; z-index: 42;
+      background-image: radial-gradient(rgba(16,17,22,0.26) 2.1px, transparent 2.3px); background-size: 16px 16px;
+      -webkit-mask-image: radial-gradient(ellipse 72% 72% at 50% 48%, transparent 54%, black 100%);
+      mask-image: radial-gradient(ellipse 72% 72% at 50% 48%, transparent 54%, black 100%);
+      border: 16px solid #101116;
+    }
+    #gutter-wipe { position: absolute; left: 0; top: -160px; width: 420px; height: 2240px; z-index: 39; pointer-events: none; opacity: 0; background: #101116; border-left: 24px solid #D8E0D9; border-right: 24px solid #D8E0D9; transform: skewX(-12deg) translateX(1500px); }
+    #scene-dim { position: absolute; inset: 0; z-index: 18; pointer-events: none; opacity: 0; background: rgba(16,17,22,0.82); }
+    #inset-panel { position: absolute; right: 54px; top: 418px; width: 380px; height: 380px; z-index: 29; border: 11px solid #101116; box-shadow: 0 0 0 7px #D8E0D9, 14px 14px 0 #101116; background: #172338; overflow: hidden; transform: rotate(2.2deg); opacity: 0; }
+    #inset-panel canvas { width: 100%; height: 100%; display: block; }
+    #hud { position: absolute; left: 56px; top: 152px; z-index: 32; color: #D8E0D9; }
+    .hud-night { display: inline-flex; align-items: center; gap: 10px; background: #101116; border: 4px solid #B8B2A4; padding: 5px 15px; font-family: 'Arial Black', sans-serif; font-size: 21px; letter-spacing: 2px; box-shadow: 5px 5px 0 #101116; }
+    .hud-dot { width: 11px; height: 11px; border-radius: 50%; background: #C83B35; }
+    .hud-clock { font-size: 76px; line-height: 0.96; letter-spacing: 1px; margin-top: 7px; color: #D8E0D9; -webkit-text-stroke: 6.5px #101116; paint-order: stroke fill; text-shadow: 6px 6px 0 #101116; }
+    .hud-clock.danger { color: #E2524C; }
+    .hud-loc { display: inline-block; margin-top: 5px; font-family: 'Arial Black', sans-serif; font-size: 18px; letter-spacing: 2px; color: #D99A42; background: rgba(16,17,22,0.90); padding: 4px 12px; border: 3px solid #101116; box-shadow: 4px 4px 0 #101116; }
+    .hud-badges { display: flex; gap: 8px; margin-top: 8px; }
+    .hud-badge { font-family: 'Arial Black', sans-serif; font-size: 20px; letter-spacing: 1px; padding: 6px 14px; border: 4px solid #101116; box-shadow: 4px 4px 0 #101116; background: #172338; color: #D8E0D9; }
+    .hud-badge.alert { background: #C83B35; color: #FFFFFF; }
+    #vote-modal { position: absolute; left: 60px; right: 60px; top: 485px; z-index: 33; background: #D8E0D9; border: 11px solid #101116; border-radius: 22px; box-shadow: 0 0 0 7px #B8B2A4, 22px 22px 0 #101116; padding: 44px 34px 34px; text-align: center; transform: rotate(-1.2deg); opacity: 0; }
+    .vm-eye { font-family: 'Arial Black', sans-serif; font-size: 26px; letter-spacing: 2px; color: #C83B35; margin-bottom: 10px; }
+    .vm-q { font-size: 80px; line-height: 0.98; color: #101116; margin-bottom: 30px; }
+    .vm-btns { display: flex; flex-direction: column; gap: 18px; margin-bottom: 24px; }
+    .vm-btn { padding: 24px 18px; border: 8px solid #101116; border-radius: 16px; font-size: 36px; letter-spacing: 1px; color: #FFFFFF; box-shadow: 8px 8px 0 #101116; }
+    .vm-btn.a { background: #2A7B6F; }
+    .vm-btn.b { background: #C83B35; }
+    .vm-foot { font-family: 'Arial Black', sans-serif; font-size: 23px; letter-spacing: 1.4px; color: #2B323A; }
+    #follow-pill { position: absolute; left: 0; right: 0; top: 1090px; z-index: 34; text-align: center; opacity: 0; }
+    #follow-pill > span { display: inline-block; background: #D99A42; color: #101116; border: 7px solid #101116; border-radius: 999px; padding: 13px 34px; font-size: 34px; letter-spacing: 2px; box-shadow: 9px 9px 0 #101116; transform: rotate(1.5deg); }
+    #speaker-tag { position: absolute; left: 0; right: 0; top: 1160px; z-index: 35; text-align: center; opacity: 0; }
+    #speaker-tag > span { display: inline-block; font-family: 'Arial Black', sans-serif; font-size: 22px; letter-spacing: 2px; padding: 5px 16px; border: 4px solid #101116; background: #D99A42; color: #101116; box-shadow: 4px 4px 0 #101116; }
+    #speaker-tag.red > span { background: #C83B35; color: #FFFFFF; }
+    #caption-bar { position: absolute; left: 48px; right: 48px; top: 1212px; z-index: 35; text-align: center; opacity: 0; }
+    #caption-bar > span { display: inline-block; font-family: 'Arial Black', 'Impact', sans-serif; font-weight: 900; font-size: 42px; line-height: 1.14; color: #D8E0D9; background: rgba(16,17,22,0.92); padding: 11px 24px; border: 5px solid #101116; border-radius: 10px; box-shadow: 7px 7px 0 #101116; text-transform: uppercase; }
+    #caption-bar .amber { color: #D99A42; }
+    #caption-bar .red { color: #E2524C; }
+  </style>
+</head>
+<body>
+  <canvas id="gl-canvas" width="1080" height="1920"></canvas>
+  <canvas id="panel-canvas" width="1080" height="1920"></canvas>
+  <div id="inset-panel"><canvas id="c-inset" width="410" height="410"></canvas></div>
+  <div id="scene-dim"></div>
+  <div id="gutter-wipe"></div>
+  <div id="halftone-vignette"></div>
+
+  <div id="hud">
+    <div class="hud-night"><span class="hud-dot"></span> NIGHT 3 / 7</div>
+    <div class="hud-clock" id="hud-clock">12:04 AM</div>
+    <div class="hud-loc">MERIDIAN STATION · CONTROL ROOM</div>
+    <div class="hud-badges"><div class="hud-badge" id="hud-b1"></div><div class="hud-badge" id="hud-b2"></div></div>
+  </div>
+
+  <div id="vote-modal">
+    <div class="vm-eye">NIGHT 3 · YOUR CALL</div>
+    <div class="vm-q">WHAT DO YOU DO?</div>
+    <div class="vm-btns">
+      <div class="vm-btn a">A — TAKE THE MANIFEST</div>
+      <div class="vm-btn b">B — PHOTOGRAPH IT &amp; LEAVE IT</div>
+    </div>
+    <div class="vm-foot">COMMENT A OR B · MAJORITY DECIDES NIGHT 4</div>
+  </div>
+  <div id="follow-pill"><span>FOLLOW FOR NIGHT 4</span></div>
+  <div id="speaker-tag"><span id="speaker-text"></span></div>
+  <div id="caption-bar"><span id="caption-text"></span></div>
+
+  <script src="vendor/three.min.js"></script>
+  <script src="../../shared/qa-probe.js"></script>
+  <script src="src/halftone-shader.js"></script>
+  <script src="src/character-rigs.js"></script>
+  <script src="src/env-comic.js"></script>
+  <script src="src/night1-panels.js"></script>
+  <script src="src/v3-story-panels.js"></script>
+  <script src="src/night2-panels.js"></script>
+  <script src="src/night3-panels.js"></script>
+  <script src="src/story-config.js"></script>
+  <script>
+    const W = 1080, H = 1920;
+    const STORY = window.PZ_NIGHT3;
+    const RIGS = window.PZ_RIGS;
+    const P1 = window.PZ_NIGHT1_PANELS;
+    const N2 = window.PZ_N2_PANELS;
+    const N3 = window.PZ_N3_PANELS;
+
+    const canvas = document.getElementById('gl-canvas');
+    const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, preserveDrawingBuffer: true });
+    renderer.setSize(W, H, false); renderer.setPixelRatio(1); renderer.setClearColor('#101116', 1);
+    const scene = new THREE.Scene(); scene.fog = new THREE.Fog('#101116', 10, 32);
+    const camera = new THREE.PerspectiveCamera(42, W / H, 0.1, 70);
+    const ctrl = P1.createControlRoomSet();
+    scene.add(ctrl.group);
+
+    const pCanvas = document.getElementById('panel-canvas'), pCtx = pCanvas.getContext('2d');
+    const insetEl = document.getElementById('inset-panel'), insetCtx = document.getElementById('c-inset').getContext('2d');
+    const voteModal = document.getElementById('vote-modal'), followPill = document.getElementById('follow-pill');
+    const hud = document.getElementById('hud'), hudClock = document.getElementById('hud-clock'), hudB1 = document.getElementById('hud-b1'), hudB2 = document.getElementById('hud-b2');
+    const sceneDim = document.getElementById('scene-dim'), gutterWipe = document.getElementById('gutter-wipe');
+    const speakerTag = document.getElementById('speaker-tag'), speakerText = document.getElementById('speaker-text');
+    const capBar = document.getElementById('caption-bar'), capText = document.getElementById('caption-text');
+
+    const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+    const lerp = (a, b, k) => a + (b - a) * k;
+    const smooth = (k) => k * k * (3 - 2 * k);
+    const easeOutBack = (x) => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+
+    function drawNoahInset(opts) {
+      insetCtx.fillStyle = opts.bg || '#172338'; insetCtx.fillRect(0, 0, 410, 410);
+      insetCtx.strokeStyle = opts.redReflect > 0.2 ? 'rgba(200,59,53,0.34)' : 'rgba(82,109,131,0.30)'; insetCtx.lineWidth = 6;
+      for (let i = -410; i < 820; i += 34) { insetCtx.beginPath(); insetCtx.moveTo(i, 0); insetCtx.lineTo(i - 120, 410); insetCtx.stroke(); }
+      insetCtx.save(); insetCtx.translate(205, 258); insetCtx.scale(2.5, 2.5);
+      RIGS.drawNoahHead(insetCtx, opts); insetCtx.restore();
+    }
+
+    function animateGutters(t) {
+      for (const c of (STORY.wipes || [])) {
+        if (Math.abs(t - c) < 0.16) {
+          const p = (t - (c - 0.16)) / 0.32;
+          gutterWipe.style.opacity = 1; gutterWipe.style.transform = `skewX(-12deg) translateX(${lerp(1450, -1450, smooth(p))}px)`;
+          return;
+        }
+      }
+      gutterWipe.style.opacity = 0;
+    }
+
+    function renderAt(t) {
+      ctrl.group.visible = false; pCanvas.style.display = 'none';
+      insetEl.style.opacity = 0; voteModal.style.opacity = 0; followPill.style.opacity = 0;
+      sceneDim.style.opacity = 0; camera.rotation.z = 0;
+      animateGutters(t);
+
+      const shot = STORY.shots.find(s => t >= s.start && t < s.end) || STORY.shots[STORY.shots.length - 1];
+      const lt = t - shot.start, k = clamp(lt / Math.max(0.01, shot.end - shot.start), 0, 1);
+
+      switch (shot.kind) {
+        case 'branch_a_intercom':
+          pCanvas.style.display = 'block';
+          N2.drawIntercomSpeakerCall(pCtx, W, H, lt, t, t >= STORY.juneLineAt ? '“Look for the names...”' : '');
+          break;
+        case 'drawer_unlock_pop':
+          pCanvas.style.display = 'block'; N3.drawDrawerUnlockPop(pCtx, W, H, lt, t); break;
+        case 'control_room_search':
+          pCanvas.style.display = 'block'; N3.drawControlRoomSearch(pCtx, W, H, lt); break;
+        case 'pull_ledger':
+          pCanvas.style.display = 'block'; N3.drawPullLedgerFromDrawer(pCtx, W, H, k); break;
+        case 'manifest_desk_open':
+          pCanvas.style.display = 'block'; N3.drawManifestDeskOpen(pCtx, W, H, k); break;
+        case 'manifest_seven_names':
+          pCanvas.style.display = 'block'; N3.drawManifestSevenNames(pCtx, W, H, lt, t); break;
+        case 'page_turn_last':
+          pCanvas.style.display = 'block'; N3.drawPageTurnToLast(pCtx, W, H, k); break;
+        case 'margin_note_macro':
+          pCanvas.style.display = 'block'; N3.drawMarginNoteMacro(pCtx, W, H, lt); break;
+        case 'june_vale_reveal':
+          pCanvas.style.display = 'block'; N3.drawJuneValeReveal(pCtx, W, H, lt, t); break;
+        case 'noah_memory_sister': {
+          const isFlash = lt > 0.7 && lt < 1.55;
+          if (isFlash) {
+            pCanvas.style.display = 'block'; N2.drawMemoryFlash(pCtx, W, H, lt);
+          } else {
+            ctrl.group.visible = true; ctrl.updateCRT(t, false);
+            camera.position.set(0.0, 2.5, 4.9); camera.lookAt(0, 2.1, -0.5);
+            sceneDim.style.opacity = 0.68;
+            insetEl.style.opacity = 1; insetEl.style.right = '350px'; insetEl.style.top = '480px';
+            insetEl.style.transform = 'rotate(-1deg) scale(1.22)';
+            drawNoahInset({ bg: '#221518', yaw: -0.04, brow: 0.72, widen: 0.84, mouth: 'gasp', redReflect: 0.55, sweat: clamp(lt / 2.2, 0.25, 1) });
+          }
+          break;
+        }
+        case 'noah_ots_ledger':
+          pCanvas.style.display = 'block'; N3.drawNoahOtsLedger(pCtx, W, H, lt); break;
+        case 'clock_stop_macro':
+          pCanvas.style.display = 'block'; N3.drawClockStopMacro(pCtx, W, H, lt); break;
+        case 'crt_power_on':
+          pCanvas.style.display = 'block'; N3.drawCrtPowerOn(pCtx, W, H, lt, t); break;
+        case 'june_window_seat':
+          pCanvas.style.display = 'block'; N3.drawJuneWindowSeat(pCtx, W, H, lt, t); break;
+        case 'empty_seat_pan':
+          pCanvas.style.display = 'block'; N3.drawEmptySeatPan(pCtx, W, H, lt, t); break;
+        case 'photo_taped_glass':
+          pCanvas.style.display = 'block'; N3.drawPhotoTapedGlass(pCtx, W, H, lt, t); break;
+        case 'photo_zoom_noah':
+          pCanvas.style.display = 'block'; N3.drawPhotoZoomNoah(pCtx, W, H, lt, t); break;
+        case 'rail_clank_cut':
+          pCanvas.style.display = 'block'; N3.drawRailClankCut(pCtx, W, H, lt); break;
+        case 'vote_modal': {
+          ctrl.group.visible = true; ctrl.updateCRT(t, true);
+          camera.position.set(0, 2.5, 4.8); camera.lookAt(0, 2.1, -0.5);
+          sceneDim.style.opacity = 0.86;
+          const mp = clamp(lt / 0.28, 0, 1);
+          voteModal.style.opacity = mp; voteModal.style.transform = `rotate(-1.2deg) scale(${easeOutBack(mp)})`;
+          if (lt >= 1.5) { const fp = clamp((lt - 1.5) / 0.25, 0, 1); followPill.style.opacity = fp; followPill.style.transform = `scale(${easeOutBack(fp)})`; }
+          break;
+        }
+      }
+
+      if (shot.kind !== 'noah_memory_sister') { insetEl.style.right = '54px'; insetEl.style.top = '418px'; }
+      if (shot.kind !== 'vote_modal' && shot.kind !== 'rail_clank_cut') {
+        hud.style.opacity = 1; hudClock.textContent = shot.clock; hudClock.className = 'hud-clock' + (shot.danger ? ' danger' : '');
+        hudB1.textContent = shot.b1; hudB1.className = 'hud-badge' + (shot.danger ? ' alert' : '');
+        hudB2.textContent = shot.b2; hudB2.className = 'hud-badge' + (shot.danger ? ' alert' : '');
+      } else hud.style.opacity = 0;
+
+      const cap = STORY.captions.find(c => t >= c.s && t < c.e);
+      if (cap) {
+        capBar.style.opacity = 1; capText.innerHTML = cap.html;
+        if (cap.sp) { speakerTag.style.opacity = 1; speakerTag.className = 'red'; speakerText.textContent = cap.sp; }
+        else speakerTag.style.opacity = 0;
+      } else { capBar.style.opacity = 0; speakerTag.style.opacity = 0; }
+
+      renderer.render(scene, camera);
+      if (window.ComicQA) {
+        window.ComicQA.setFrameState({
+          t,
+          shotId: shot.id,
+          label: shot.kind,
+          mode: pCanvas.style.display === 'block' ? 'canvas2d_panel' : 'threejs_3d',
+          camera,
+          scene,
+          captionText: cap ? cap.html.replace(/<[^>]+>/g, '') : '',
+          motionDigest: `${shot.kind}:${(t * 24).toFixed(1)}`,
+          allowStatic: shot.kind === 'vote_modal',
+        });
+      }
+    }
+
+    window.renderAt = renderAt;
+    window.__ready = true;
+    renderAt(0.8);
+  </script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+{
+  "episode": "night-01-v4",
+  "title": "The New Operator (v4 High-Stakes 97.2s Cut)",
+  "duration_seconds": 97.2,
+  "narrator_atempo": 1.32,
+  "video_input": "Trial/Platform Zero/night1-animatic-v4/platform-zero-night1-v4-sfx.mp4",
+  "video_output": "Trial/Platform Zero/night1-animatic-v4/platform-zero-night1-v4-voiced.mp4",
+  "choice_upgrade": {
+    "rule_reminder": "Rule 5 (CAM 4) vs Rule 6 (00:00 ALERT) @ 90.05-92.30s",
+    "option_a": "REPLAY THE FEED (COST: CAMERA: WATCHING)",
+    "option_b": "CUT POWER & RUN (COST: SIGNALS: OFF)"
+  },
+  "dialogue": [
+    { "id": "nar-001",  "character": "narrator", "start": 0.20,  "raw_s": 6.24,  "fx": "none",      "file": "night-01/narrator/nar-001.wav",           "text": "Meridian Station closed in 1998. Tonight, a train arrives." },
+    { "id": "nar-002",  "character": "narrator", "start": 5.25,  "raw_s": 3.76,  "fx": "none",      "file": "night-01/narrator/nar-002.wav",           "text": "Eleven forty-seven PM. First shift." },
+    { "id": "rook-001", "character": "mr-rook",  "start": 8.42,  "raw_s": 4.24,  "fx": "rook_room", "file": "night-01/mr-rook/rook-001.wav",           "text": "Whatever happens tonight, do not let the seventh train stop." },
+    { "id": "nar-003",  "character": "narrator", "start": 12.98, "raw_s": 2.16,  "fx": "none",      "file": "night-01/narrator/nar-003.wav",           "text": "Stamped with a zero." },
+    { "id": "nar-004",  "character": "narrator", "start": 14.93, "raw_s": 10.48, "fx": "none",      "file": "night-01/narrator/nar-004.wav",           "text": "Seven passengers vanished here twenty-eight years ago. No bodies. No explanation. Last month, the city quietly reopened it for overnight test runs." },
+    { "id": "nar-005",  "character": "narrator", "start": 23.19, "raw_s": 4.56,  "fx": "none",      "file": "night-01/narrator/nar-005.wav",           "text": "Beside the monitors, you find a yellowed sheet. Seven rules." },
+    { "id": "nar-006",  "character": "narrator", "start": 26.97, "raw_s": 4.00,  "fx": "none",      "file": "night-01/narrator/nar-006.wav",           "text": "One. Never open the platform gates after midnight." },
+    { "id": "nar-007",  "character": "narrator", "start": 30.32, "raw_s": 4.80,  "fx": "none",      "file": "night-01/narrator/nar-007.wav",           "text": "Two. If you hear footsteps behind you, keep walking." },
+    { "id": "nar-008",  "character": "narrator", "start": 34.27, "raw_s": 4.32,  "fx": "none",      "file": "night-01/narrator/nar-008.wav",           "text": "Three. Never answer an announcement that uses your name." },
+    { "id": "nar-009",  "character": "narrator", "start": 37.87, "raw_s": 5.76,  "fx": "none",      "file": "night-01/narrator/nar-009.wav",           "text": "Four. If a train arrives with its lights off, do not look into its windows." },
+    { "id": "nar-010",  "character": "narrator", "start": 42.55, "raw_s": 4.56,  "fx": "none",      "file": "night-01/narrator/nar-010.wav",           "text": "Five. Never check Platform Four's camera after one AM." },
+    { "id": "nar-011",  "character": "narrator", "start": 46.32, "raw_s": 5.76,  "fx": "none",      "file": "night-01/narrator/nar-011.wav",           "text": "Six. If the board shows zero-zero-zero-zero, shut down the control room." },
+    { "id": "nar-012",  "character": "narrator", "start": 51.01, "raw_s": 5.84,  "fx": "none",      "file": "night-01/narrator/nar-012.wav",           "text": "The seventh rule was scratched out. Hard. Just faint red ink underneath." },
+    { "id": "nar-013",  "character": "narrator", "start": 55.75, "raw_s": 3.60,  "fx": "none",      "file": "night-01/narrator/nar-013.wav",           "text": "Midnight. Six test runs passed." },
+    { "id": "nar-014",  "character": "narrator", "start": 58.80, "raw_s": 1.76,  "fx": "none",      "file": "night-01/narrator/nar-014.wav",           "text": "Lock Gate Four." },
+    { "id": "nar-015",  "character": "narrator", "start": 60.45, "raw_s": 1.52,  "fx": "none",      "file": "night-01/narrator/nar-015.wav",           "text": "Check the empty feeds." },
+    { "id": "nar-016",  "character": "narrator", "start": 61.92, "raw_s": 3.52,  "fx": "none",      "file": "night-01/narrator/nar-016.wav",           "text": "Write it down. Night one. Quiet." },
+    { "id": "nar-017",  "character": "narrator", "start": 64.91, "raw_s": 5.76,  "fx": "none",      "file": "night-01/narrator/nar-017.wav",           "text": "At twelve-sixteen AM, the board flickers. Platform Zero. There is no Platform Zero." },
+    { "id": "nar-018",  "character": "narrator", "start": 69.59, "raw_s": 4.08,  "fx": "none",      "file": "night-01/narrator/nar-018.wav",           "text": "You slam the pass lever forward. The signal stays red." },
+    { "id": "nar-019",  "character": "narrator", "start": 73.00, "raw_s": 7.36,  "fx": "none",      "file": "night-01/narrator/nar-019.wav",           "text": "The seventh train glides out of the dark. Windows pitch black. No driver. It stops." },
+    { "id": "nar-020",  "character": "narrator", "start": 79.13, "raw_s": 6.40,  "fx": "none",      "file": "night-01-v3.1/narrator/nar-020_v31.wav",  "text": "The doors don't open. Behind the dark glass, a little girl lifts her hand. Three times." },
+    { "id": "pa-001",   "character": "narrator", "start": 88.38, "raw_s": 1.28,  "fx": "pa_radio",  "file": "night-01/narrator/pa-001.wav",            "text": "Welcome back, Noah." }
+  ]
+}

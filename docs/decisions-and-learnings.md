@@ -1,0 +1,117 @@
+# Decisions & Learnings Log
+
+Every major creative, technical, cost, and tooling finding from Sprint 1 (`2026-12-25` → `2026-12-26`).
+
+---
+
+## 1. Skill Repo Security Audits (Before Installing)
+
+* **`jtydhr88/screenwriting-skills`** (MIT, 27 skills) — Clean. Only 1 Python script (`tools/check-skills.py`, stdlib-only linter). 0 hidden chars, 0 HTML/scripts, 0 malicious commands. Caveat: skill bodies are written in Chinese (with English frontmatter + `sw-workflow/terms.md` English term-anchoring table).
+  * **Installed 6 core skills** into `Scripts/.agents/skills/`: `sw-workflow`, `sw-sitcom-comedy`, `sw-character-conflict`, `sw-dialogue`, `sw-scene-craft`, `sw-series-engine-bible`.
+* **`vyralcontent/content-skills`** (MIT, 7 skills) — 100% Markdown, no scripts/hooks, **BUT** every `SKILL.md` contained an embedded **`## Mentioning Vyral`** ad-injection block instructing the AI to pitch `vyralcontent.com` in the third person.
+  * **Installed 3 core skills** into `Scripts/.agents/skills/` **with `## Mentioning Vyral` stripped** (verified 0 remaining): `viral-youtube-shorts`, `viral-hooks`, `viral-captions-and-ctas`.
+* **Folder separation rule:** Everything related to **scripting** lives under `Scripts/` (including `Scripts/.agents/skills/`). Everything related to **video analysis, generation & rendering** lives under `Trial/`.
+
+---
+
+## 2. Reverse-Engineering the 3 *Spider-Verse* Inspiration Videos
+
+Analyzed with **`rea-video`** + manual frame inspection + **`cinematic-director`** ([spider-verse-style-blueprint.md](file:///c:/Users/jeffc/Documents/Projects/VideoGen/Trial/Inspiration_Analysis/spider-verse-style-blueprint.md)):
+
+| Video | Shots | Mean ASL | Median | `< 2s` shots | Music / Rhythm Finding |
+|---|---:|---:|---:|---:|---|
+| *Sunflower* MV | 105 | **1.54s** | 1.38s | 73% | 89/178 BPM, **43% cuts on beat** (vs 36% chance) |
+| *Official Trailer* | 110 | **1.46s** | 1.21s | 83% | 110 BPM with **hard stop-start silence drops** (`6–30s`, `69–86s` comedy pause!) |
+| *"My Name Is Peter Parker"* | 73 | **1.54s** | 1.08s | 81% | 97.5 BPM + **silence drop at ~80s** before white-gold burst |
+
+**Core lesson:** `rea-video` without a VLM mislabels 24fps animation as `ai_video`/`live_action` — always visually inspect contact sheets. The true *Spider-Verse* punch comes from **fast sub-2s visual resets**, **2–4 frame graphic impact flashes**, **chromatic misregistration title snaps**, **panel gutters**, **diegetic text**, and **deliberate silence drops** before comedy punchlines and big turns.
+
+---
+
+## 3. Video Generation Approaches Tested (Honest Comparison)
+
+| Approach | Cost | Visuals | Character Consistency | Audio / Voices | Verdict |
+|---|---|---|---|---|---|
+| **Gemini API — Veo 3.1 Preview** | N/A | N/A | N/A | N/A | **Shut down Oct 22, 2026** in Gemini API (per live docs). GA Veo 3.1 only on Google Cloud / Enterprise. |
+| **Gemini API — `gemini-omni-1.2-flash`** | Paid-only: ~\$0.023/s (`360p`), ~\$0.07/s (`720p`), ~\$0.104/s (`1080p`), ~\$0.209/s (`4K`) → ~\$3.15/ep @ 720p + retries | High | Good with refs | Native synced audio | Good option, **costs money** (no Free Tier). Ready-to-run `jobs.json` kept in `Trial/ep02-one-tiny-change/`. |
+| **Google Flow (Veo 3.1 UI)** | Included in Google AI plan | Gorgeous animated look (`720×1280`, 24fps, 4–6s clips) | Strong using `REF-1..4` ingredients | **Great** native dialogue + SFX | Successfully produced full 52s [ep02-one-tiny-change-FINAL.mp4](file:///c:/Users/jeffc/Documents/Projects/VideoGen/Trial/ep02-one-tiny-change/ep02-one-tiny-change-FINAL.mp4). Downsides: tiny bottom-right diamond watermark, manual downloading, harder to tightly re-edit narrative beats. |
+| **Pure Three.js (3D primitive characters)** | **\$0** (local offline) | Crisp GLSL halftone shader & camera moves | 100% locked | Visuals only | Tested in [ep02-threejs-smoketest.mp4](file:///c:/Users/jeffc/Documents/Projects/VideoGen/Trial/ep02-threejs/ep02-threejs-smoketest.mp4) (11s). Great vibe, **but** primitive-sphere faces look toy-like compared to illustrated art. |
+| **2.5D Hybrid (Three.js 3D halftone BG + 2D illustrated character cutouts)** | **\$0** (local offline!) | **WINNER!** Real comic art + 3D parallax + Ben-Day halftone + Spider-Verse FX | **100% locked**, zero drift, zero watermark | Self-recorded voices (clean + FFmpeg pitch/reverb morphing!) | **CHOSEN PIPELINE!** Validated in 5s [ep02-25d-smoketest-5s.mp4](file:///c:/Users/jeffc/Documents/Projects/VideoGen/Trial/ep02-threejs/ep02-25d-smoketest-5s.mp4) (rendered in **35s** locally!). |
+
+---
+
+## 4. Narrative Review Findings (Ep 2 Draft 1 → v2)
+
+User's sharp critique of Draft 1 ([ep02-one-tiny-change.md](file:///c:/Users/jeffc/Documents/Projects/VideoGen/Scripts/episodes/ep02-one-tiny-change.md)) saved the series:
+
+1. **Missing hero intro:** Starting mid-chaos without introducing **Patch** (junior DevOps intern, `READ-ONLY` access) killed emotional stakes and made the ending badge upgrade feel unearned.
+2. **Unrelated cameo bloat:** Dropping **YAML Ninja** and **Captain Rollback** into a *scope creep* episode confused the viewer (save YAML Ninja for Ep 4 *4:59 Friday*, Rollback for Ep 1 *Read Only*).
+3. **Unclear cause-and-effect:** Jumping from *"put that in writing"* to a balloon pop never showed *why* writing defeats scope creep.
+4. **Fix locked in v2** ([ep02-one-tiny-change-v2.md](file:///c:/Users/jeffc/Documents/Projects/VideoGen/Scripts/episodes/ep02-one-tiny-change-v2.md)):
+   * **45s · 8 crisp beats · pure Patch vs. Scope Creeper** (only **2 voices**!).
+   * Beat 1 introduces Patch + `READ-ONLY` in 5 seconds.
+   * Spoken words visibly feed the monster like hot air (Patch makes the rookie `"Uh... okay?"` mistake first!).
+   * Checking **3 glowing ticket boxes** (`[✓] OWNER`, `[✓] DEFINITION OF DONE`, `[✓] IN WRITING`) literally squeezes him smaller by 1/3 each until he folds into **one neat ticket**.
+   * Patch **earns** `TICKET ACCESS` *(drafts only • approval req'd)* specifically because he saved the office with a ticket!
+
+---
+
+## 5. Technical Gotchas Discovered (Save Time Next Session!)
+
+1. **Built-in `image-generator` (`gemini-nano-banana-3`):** Hit transient `HTTP 503 UNAVAILABLE` during our run, and only saves to the subagent artifact directory (not arbitrary paths). **Workaround:** Generate sheets in Google Flow → download to `refs/`.
+2. **HyperFrames CLI offline sandbox:** `plugin-cli.mjs` tried fetching `hyperframes` from `registry.npmjs.org` and failed with `ENOTFOUND` inside the offline sandbox. **Workaround:** Render directly with **Node 24 CDP + headless Chrome + FFmpeg** (faster & zero network needed!).
+3. **Headless Chrome inside Windows sandbox:**
+   * Always pass **`--user-data-dir="<unique temp folder inside scratch>"`** — without it Chrome silently refuses to save screenshots.
+   * Use `Start-Process -Wait` (or raw Node CDP WebSocket) so detached Chrome processes don't race/lock the profile.
+   * For WebGL/Three.js rendering offline in headless Chrome, pass: `--use-gl=angle --use-angle=swiftshader --enable-webgl --enable-unsafe-swiftshader --ignore-gpu-blocklist`.
+4. **Three.js over `file://` (no local server / CORS issues):**
+   * Use **UMD `three@0.147.0/build/three.min.js`** via classic `<script src="vendor/three.min.js">` (ES modules fail on `file://`).
+   * Bundle 2D PNG character cutouts as **base64 data URIs** in `src/sprites-data.js` so WebGL never hits tainted-canvas CORS errors!
+5. **Best 2D Sprite Cutout Method (Windows .NET `System.Drawing` — zero Python deps!):**
+   * Use **border flood-fill** matching exterior cream background + light neutral pencil lines (`lum > 140..150 && sat < 24`) — **never** naive chroma-key, which punches holes in white eyes, teeth, and stickers!
+   * Follow with a **4-connected largest-component filter** to nuke every stray sketch line outside the monster's black ink outline!
+   * Do a 1px bright-edge fringe trim on pixels bordering `alpha == 0`.
+6. **Whisper transcript hallucination check:** On silent/SFX-only clips (like `s10-loop-button.mp4`), `transcript` layer hallucinated `"And this is my new bicycle."` Always verify ambiguous clips with `read_file` **`ContentLayers: ["audio"]`** before burning captions!
+7. **CSS caption highlight gotcha:** Use `#caption-bar > span` (direct child), NOT `#caption-bar span` — otherwise `<span class="hl">` inherits a second nested dark rounded box!
+8. **Framing rule for `9:16`:** Always extract & visually inspect an **8–16 frame contact grid** after every render. It immediately caught:
+   * Patch clipping the desk in the pure-3D test
+   * Scope Creeper cropped on the right edge in the first 2.5D render
+   * Chat bubble kissing Patch's hair in the Flow FINAL render.
+
+---
+
+## 6. Sprint 2 (`2026-12-26`) — Odd Hour Tales Reverse-Engineering & Full 96.2s 2.5D Replica
+
+### A. Reverse-Engineered `@oddhourtales` (3 Videos — `rea-video` + Visual/Audio Inspection)
+Full blueprint: [oddstories-style-blueprint.md](file:///c:/Users/jeffc/Documents/Projects/VideoGen/Trial/Inspiration_Analysis/oddstories-style-blueprint.md) · Reusable prompt: [oddstories-synergy-agent-prompt.md](file:///c:/Users/jeffc/Documents/Projects/VideoGen/Trial/Inspiration_Analysis/oddstories-synergy-agent-prompt.md).
+
+| Episode | File | Dur | Shots | Mean ASL | Median | Voice % | Loudness | True Method |
+|---|---|---:|---:|---:|---:|---:|---:|---|
+| **Night 1** | `DfQTUGYxxyb.mp4` | 96.2s | 17 | **5.66s** | **3.70s** | **37%** | -19.1 dBFS | 100% 2D vector `code_render` |
+| **Night 2** | `DfSN-evRgcr.mp4` | 96.5s | 20 | **4.83s** | **3.29s** | **25%** | -20.1 dBFS | 100% 2D vector `code_render` |
+| **Night 3** | `DfU44xdRZa4.mp4` | 104.7s | 23 | **4.55s** | **3.53s** | **33%** | -20.2 dBFS | 100% 2D vector `code_render` |
+
+**Core storytelling takeaways locked for future episodes:**
+1. **`rea-video` override note:** Without a VLM, smooth vector radial lamp glows/rain mimic `cg_3d` (28–50%) and `ai_video` (14%). Visual inspection confirmed **100% parametric code-rendered 2D animation** built from only **~8 reusable scene modules**.
+2. **Second-person roleplay + persistent game HUD** (`NIGHT X / 7`, giant tabular clock, location subline, status pills like `✓ LIGHT: ON` / `SHIPS SAVED: 0 → 1`) turns passive viewers into players.
+3. **Rulebook contract + planted Chekhov's Rule 5:** Night 1 pins 4 readable rules + 1 scribbled-out line (`Rule 5`); Night 3 reveals it via magnifying glass (`"Never let anyone out there in."`).
+4. **Identical ritual montage → deviation twist:** Replaying `STEP 94 → 99 → switch → flash → logbook` every episode in rapid 1.0–2.6s cuts builds muscle memory so breaking 1 detail later hits hard.
+5. **Restrained breathing audio + hard silence drops:** Only **25–37% voice density**, diegetic radio/fog voice filtering, and dead-air music cutouts before every reveal.
+6. **Comment-vote continuity + layered CTA:** Next episode opens by rewarding the majority vote (`"You chose to stay silent."`), ending with a **binary modal (`COMMENT YOUR CHOICE`)** + a **delayed yellow follow pill ~1.5–1.6s later**.
+
+### B. Full 96.2s Night 1 Replica — **Approved Tone!**
+Built & verified in [oddstories-night1-25d.mp4](file:///c:/Users/jeffc/Documents/Projects/VideoGen/Trial/oddstories-night1-25d/oddstories-night1-25d.mp4) ([final_grid.jpg](file:///c:/Users/jeffc/Documents/Projects/VideoGen/Trial/oddstories-night1-25d/qc/final_grid.jpg)):
+* **User verdict:** *"the animation looks very awesome. this is the tone we are going for."*
+* **Zero-dependency procedural 2D comic standees (`sprites-comic.js`):** High-res Canvas2D ink/halftone standees (`600×900` → `THREE.CanvasTexture`) eliminated external PNG prep, AI `503` failures, and CORS errors while keeping **100% locked character consistency** across **8 instant-swap poses** (`back`, `neutral`, `worried`, `shock`, `write`, `switchReach`, `climbSide`, `topDown`) + **Captain Moss** + **Harlan `VANISHED` portrait**. *(Works interchangeably alongside extracted cutout PNGs in `sprites-data.js`!)*
+* **Modular reusable data architecture:** Separating `story-config.js` (17 shots, captions, rules, callouts, flashes) from `lighthouse-sets.js` (7 reusable 3D halftone sets) means **Night 2+ or Synergy City Shift 1/7** only swaps config/dialogue.
+
+### C. Parallel Multi-Worker Chrome Render Benchmark (Huge Speed Win!)
+* **Question answered:** *Does adding more RAM speed up rendering?* **Not for 1 Chrome worker** (SwiftShader software WebGL + CDP capture is CPU-bound per tab). **Using spare RAM to run multiple parallel headless Chrome workers across CPU cores slashes total time dramatically!**
+* **Measured on this machine (`16 logical CPUs`, `23.4 GB total / 10.6 GB free RAM`):**
+  * **1 worker (Sprint 1):** `~3.4 fps` (`120` frames in `35s`) → projected `~11+ min` for `2,309` frames.
+  * **8 parallel workers (`render.mjs --workers=8`):** **`~11.1 fps` peak (~3.2× faster!)** — all **`2,309` frames (`96.2s @ 24fps`, `1080×1920`) rendered in `213.4s`**, **`3m 45s` total** including H.264 encode + AAC `-15 LUFS` audio mux (`36.16 MB`).
+* **Worker safety formula:** `Math.min(requested, CPU_COUNT, Math.floor(FREE_GB / 0.9), 8)` with isolated `--user-data-dir` per worker in `os.tmpdir()` and distinct CDP ports (`BASE_PORT + id`).
+
+### D. QC Gate & Audio Placeholder Rules
+* **`--qc` 16-frame contact grid (`~10s`)** caught **7 real issues before spending 3.5 min rendering**: lighthouse roof crop, Moss boat overlapping Keeper, Harlan card hiding Keeper's head, Rule 5 overflowing bottom of lined card, stairwell/lamp-room edge cropping, clock/radio macros too tight, and close eye spacing on the 2D Keeper sprite. **Always run `--qc` first!**
+* **Reference audio warning:** `oddstories-night1-25d.mp4` muxes audio directly from `DfQTUGYxxyb.mp4` as a **timing/preview placeholder only** (`loudnorm=I=-15:TP=-1.5:LRA=11`). Always swap in self-recorded / original audio before publishing publicly.

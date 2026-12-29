@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Spider-Verse Comic FX v2 — 6.0s Showcase</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1080px; height: 1920px; overflow: hidden;
+      background: #0E0F14; font-family: 'Impact', 'Arial Black', sans-serif;
+    }
+    #gl-canvas { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; }
+    #fx-canvas { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; z-index: 20; pointer-events: none; }
+    #border-frame {
+      position: absolute; inset: 0; pointer-events: none; z-index: 42;
+      border: 18px solid #0E0F14;
+    }
+    /* MINIMAL 2-LINE HUD ONLY — NO .hud-loc, NO .hud-badges! */
+    #hud { position: absolute; left: 56px; top: 152px; z-index: 32; color: #F0EAD8; }
+    .hud-night {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: #0E0F14; border: 4px solid #D8A84E; padding: 6px 16px;
+      font-family: 'Arial Black', sans-serif; font-size: 21px; letter-spacing: 2px;
+      box-shadow: 5px 5px 0 #0E0F14;
+    }
+    .hud-dot { width: 11px; height: 11px; border-radius: 50%; background: #D83A34; }
+    .hud-scar { color: #FF5B52; margin-left: 4px; }
+    .hud-clock {
+      font-size: 80px; line-height: 0.96; letter-spacing: 1px; margin-top: 8px;
+      color: #F0EAD8; -webkit-text-stroke: 6.5px #0E0F14; paint-order: stroke fill;
+      text-shadow: 6px 6px 0 #0E0F14;
+    }
+    .hud-clock.danger { color: #FF5B52; }
+
+    #caption-bar { position: absolute; left: 48px; right: 48px; top: 1212px; z-index: 35; text-align: center; }
+    #caption-bar > span {
+      display: inline-block; font-family: 'Arial Black', 'Impact', sans-serif; font-weight: 900;
+      font-size: 40px; line-height: 1.14; color: #F0EAD8; background: rgba(14,15,20,0.92);
+      padding: 11px 24px; border: 5px solid #0E0F14; border-radius: 10px;
+      box-shadow: 7px 7px 0 #0E0F14; text-transform: uppercase;
+    }
+    #caption-bar .amber { color: #FFD166; }
+    #caption-bar .red   { color: #FF5B52; }
+    #caption-bar .mint  { color: #2BD98A; }
+  </style>
+</head>
+<body>
+  <canvas id="gl-canvas" width="1080" height="1920"></canvas>
+  <canvas id="fx-canvas" width="1080" height="1920"></canvas>
+  <div id="border-frame"></div>
+
+  <div id="hud">
+    <div class="hud-night" id="hud-night"><span class="hud-dot"></span> NIGHT 2 / 7 <span class="hud-scar" id="hud-scar">· RULE 2 BROKEN</span></div>
+    <div class="hud-clock danger" id="hud-clock">2:31 AM</div>
+  </div>
+
+  <div id="caption-bar"><span id="caption-text">HALFTONE v2 + <span class="amber">MINIMAL HUD</span></span></div>
+
+  <script src="vendor/three.min.js"></script>
+  <script src="../qa-probe.js"></script>
+  <script src="../halftone-shader-v2.js"></script>
+  <script src="../comic-fx.js"></script>
+  <script>
+    const W = 1080, H = 1920;
+    window.STORY = {
+      duration: 6.0,
+      fps: 24,
+      shots: [
+        { id: 1, kind: 'shader_v2_hud',      start: 0.00, end: 1.50 },
+        { id: 2, kind: 'split_cadence_boil', start: 1.50, end: 2.80 },
+        { id: 3, kind: 'impact_coral_5f',    start: 2.80, end: 3.05 },
+        { id: 4, kind: 'triptych_cmy_thump', start: 3.05, end: 4.55 },
+        { id: 5, kind: 'color_script_title', start: 4.55, end: 6.00 },
+      ],
+    };
+
+    const { createComicMaterial, makeOutlinedMesh, setMood } = window.ComicShader;
+    const FX = window.ComicFX;
+
+    const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('gl-canvas'), antialias: false, preserveDrawingBuffer: true });
+    renderer.setSize(W, H, false); renderer.setPixelRatio(1);
+    renderer.setClearColor('#1A2234', 1);
+
+    const scene = new THREE.Scene();
+    scene.fog = new THREE.Fog('#1A2234', 7, 22);
+    const camera = new THREE.PerspectiveCamera(44, W / H, 0.1, 50);
+    camera.position.set(0, 1.85, 5.4);
+    camera.lookAt(0, 1.25, 0);
+
+    // Simple 3D diorama pedestal + chunky Bellview-inspired brass key totem + wall backing
+    const wallMat = createComicMaterial('#2F3A52', { shadowColor: '#121826', rimColor: '#3CE6F0', dotScale: 13, dotStrength: 0.62, midDotStrength: 0.28, hatchStrength: 0.48, misregStrength: 0.36 });
+    const pedMat = createComicMaterial('#4A2B20', { shadowColor: '#1C0E0A', rimColor: '#FFD166', dotScale: 11, dotStrength: 0.56, midDotStrength: 0.24, hatchStrength: 0.50, misregStrength: 0.32 });
+    const keyMat = createComicMaterial('#D8A84E', { shadowColor: '#5C3D0E', rimColor: '#FFF2B8', dotScale: 10, dotStrength: 0.44, midDotStrength: 0.20, hatchStrength: 0.35, misregStrength: 0.42 });
+
+    const backWall = new THREE.Mesh(new THREE.BoxGeometry(10, 14, 0.4), wallMat);
+    backWall.position.set(0, 2, -2.5); scene.add(backWall);
+
+    const floorMat = createComicMaterial('#262E3E', { shadowColor: '#0E121A', rimColor: '#3CE6F0', dotScale: 14, dotStrength: 0.55, hatchStrength: 0.42 });
+    const ped = makeOutlinedMesh(new THREE.BoxGeometry(2.2, 1.2, 1.6), pedMat, 0.032);
+    ped.position.set(0, 0.6, 0); scene.add(ped);
+    const floor = new THREE.Mesh(new THREE.BoxGeometry(10, 0.2, 8), floorMat);
+    floor.position.set(0, -0.1, 0); scene.add(floor);
+
+    // Sculpted spinning comic key/totem + floating tilted cube accents
+    const heroGroup = new THREE.Group();
+    heroGroup.position.set(0, 1.2, 0);
+    const bow = makeOutlinedMesh(new THREE.TorusGeometry(0.68, 0.16, 12, 22), keyMat, 0.042);
+    bow.position.set(0, 1.28, 0); heroGroup.add(bow);
+    const shaft = makeOutlinedMesh(new THREE.BoxGeometry(0.24, 1.38, 0.14), keyMat, 0.045);
+    shaft.position.set(0, 0.15, 0); heroGroup.add(shaft);
+    const tooth1 = makeOutlinedMesh(new THREE.BoxGeometry(0.38, 0.18, 0.14), keyMat, 0.05);
+    tooth1.position.set(0.28, -0.22, 0); heroGroup.add(tooth1);
+    const tooth2 = makeOutlinedMesh(new THREE.BoxGeometry(0.46, 0.20, 0.14), keyMat, 0.05);
+    tooth2.position.set(0.32, 0.08, 0); heroGroup.add(tooth2);
+    scene.add(heroGroup);
+
+    const orb1 = makeOutlinedMesh(new THREE.DodecahedronGeometry(0.36, 0), createComicMaterial('#D83A34', { shadowColor: '#4A0F14', rimColor: '#FFD166', dotScale: 10, dotStrength: 0.55, hatchStrength: 0.45 }), 0.05);
+    orb1.position.set(-1.35, 2.15, 0.3); scene.add(orb1);
+    const orb2 = makeOutlinedMesh(new THREE.DodecahedronGeometry(0.28, 0), createComicMaterial('#2BD98A', { shadowColor: '#0E3828', rimColor: '#F0EAD8', dotScale: 10, dotStrength: 0.52, hatchStrength: 0.42 }), 0.05);
+    orb2.position.set(1.38, 1.55, 0.45); scene.add(orb2);
+
+    if (window.ComicQA) {
+      window.ComicQA.registerSurface('pedTop', 1.2);
+      window.ComicQA.registerActor('key_totem', heroGroup, { surface: 'pedTop', role: 'prop', allowFloating: true, checkShadow: false, checkCrop: false });
+    }
+
+    const fxCanvas = document.getElementById('fx-canvas');
+    const ctx = fxCanvas.getContext('2d');
+    const capText = document.getElementById('caption-text');
+    const hudClock = document.getElementById('hud-clock');
+    const hudScar = document.getElementById('hud-scar');
+    const hud = document.getElementById('hud');
+
+    function drawSplitCadencePanel(lt, t) {
+      ctx.fillStyle = '#0E0F14'; ctx.fillRect(0, 0, W, H);
+      // LEFT PANEL: Amber workshop wall + hand pulling lamp chain ON TWOS (12 fps) + SMEAR ARC!
+      ctx.save(); ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(W * 0.5 + 48, 0); ctx.lineTo(W * 0.5 - 48, H); ctx.lineTo(0, H); ctx.closePath(); ctx.clip();
+      ctx.fillStyle = '#2E2218'; ctx.fillRect(0, 0, W, H);
+      FX.drawBenDayRect(ctx, 0, 260, 620, 1080, { spacing: 20, maxR: 6.4, minR: 1.4, color: '#0E0F14', alpha: 0.40, dir: 'bottom' });
+      const t2 = FX.stepTime(lt, 2); // ON TWOS (12 fps)
+      const yank = Math.min(1, Math.max(0, (t2 - 0.12) / 0.35));
+      const yHand = 680 + Math.sin(yank * Math.PI * 0.5) * 195 + Math.sin(t2 * 9) * 12;
+      if (yank > 0.12 && yank < 0.85) {
+        FX.drawSmearArc(ctx, 315, 650, 315, yHand, { width: 54, curveX: -38, color: '#FFD166', speedLines: 5 });
+      }
+      // Pull chain + tassel + inked hand
+      for (let cy = 480; cy < yHand; cy += 26) {
+        ctx.fillStyle = '#D8A84E'; ctx.beginPath(); ctx.arc(315, cy, 9, 0, Math.PI * 2); ctx.fill();
+        ctx.lineWidth = 5; ctx.strokeStyle = '#0E0F14'; ctx.stroke();
+      }
+      ctx.fillStyle = '#C89B7B'; ctx.beginPath(); ctx.roundRect(220, yHand - 34, 150, 84, 24); ctx.fill();
+      ctx.lineWidth = 10; ctx.strokeStyle = '#0E0F14'; ctx.stroke();
+      ctx.fillStyle = '#374854'; ctx.beginPath(); ctx.roundRect(-20, yHand - 40, 260, 96, 18); ctx.fill(); ctx.stroke();
+      FX.boilPolyline(ctx, [[75, 480], [490, 480], [440, 360], [125, 360]], t, { closed: true, fill: '#2F8A6B', lineWidth: 12, amp: 2.0, seed: 3 });
+      FX.drawCmyText(ctx, '12 FPS', 270, 1085, { size: 58, rot: -0.06, split: 5, fill: '#FFD166' });
+      ctx.restore();
+
+      // RIGHT PANEL: Midnight rain door + uncanny silhouette ON THREES (8 fps) + LINE BOIL + INK CRACKS!
+      ctx.save(); ctx.beginPath(); ctx.moveTo(W * 0.5 + 48, 0); ctx.lineTo(W, 0); ctx.lineTo(W, H); ctx.lineTo(W * 0.5 - 48, H); ctx.closePath(); ctx.clip();
+      ctx.fillStyle = '#122638'; ctx.fillRect(0, 0, W, H);
+      FX.drawBenDayRect(ctx, 480, 260, 620, 1080, { spacing: 18, maxR: 6.8, minR: 1.4, color: '#0E0F14', alpha: 0.45, dir: 'top' });
+      const t3 = FX.stepTime(lt, 3); // ON THREES (8 fps)!
+      const sway = Math.sin(t3 * 5.2) * 18;
+      FX.drawInkCracks(ctx, 795 + sway, 680, 240, Math.floor(t3 * 8) + 2, 10, '#3CE6F0');
+      // Boiled uncanny silhouette
+      FX.boilPolyline(ctx, [
+        [640 + sway, 1220], [670 + sway, 760], [740 + sway, 725], [845 + sway, 725], [920 + sway, 760], [950 + sway, 1220],
+      ], t, { closed: true, fill: '#0A0D14', color: '#3CE6F0', lineWidth: 8, amp: 3.6, cadence: 3, seed: 9 });
+      FX.boilPolyline(ctx, [
+        [720 + sway, 640], [750 + sway, 540], [835 + sway, 540], [865 + sway, 640], [820 + sway, 715], [765 + sway, 715],
+      ], t, { closed: true, fill: '#0A0D14', color: '#FF1E8E', lineWidth: 7, amp: 3.2, cadence: 3, seed: 11 });
+      // Rain streaks onOnes (smooth 24 fps contrast!)
+      ctx.strokeStyle = 'rgba(130,210,235,0.52)'; ctx.lineWidth = 4;
+      for (let i = 0; i < 24; i++) {
+        const rx = 500 + ((i * 63 + t * 220) % 580);
+        const ry = 200 + ((i * 113 + t * 980) % 1080);
+        ctx.beginPath(); ctx.moveTo(rx, ry); ctx.lineTo(rx - 18, ry + 58); ctx.stroke();
+      }
+      FX.drawCmyText(ctx, '8 FPS', 810, 1085, { size: 58, rot: 0.05, split: 7, fill: '#3CE6F0' });
+      ctx.restore();
+
+      FX.drawSplitGutter(ctx, W, H, { x: W * 0.5, tilt: 48, gutterW: 24, color: '#F0EAD8' });
+    }
+
+    function drawTriptychCmyThump(lt, t) {
+      ctx.fillStyle = '#0E0F14'; ctx.fillRect(0, 0, W, H);
+      const t2 = FX.stepTime(lt, 2);
+      const shakeX = lt < 0.35 ? Math.sin(t * 72) * 16 * (1 - lt / 0.35) : 0;
+      const shakeY = lt < 0.35 ? Math.cos(t * 64) * 10 * (1 - lt / 0.35) : 0;
+      ctx.save(); ctx.translate(shakeX, shakeY);
+
+      // 3 crisp vertical comic panels with white-bordered gutters!
+      const panels = [
+        { x: 40,  w: 315, bg: '#2A1D18', label: 'DOOR' },
+        { x: 382, w: 315, bg: '#16283B', label: 'PIN' },
+        { x: 724, w: 315, bg: '#26141A', label: 'DIAL' },
+      ];
+      panels.forEach((p, idx) => {
+        ctx.save();
+        ctx.fillStyle = p.bg; ctx.fillRect(p.x, 340, p.w, 820);
+        FX.drawBenDayRect(ctx, p.x, 340, p.w, 820, { spacing: 18, maxR: 6.2, minR: 1.2, color: '#0E0F14', alpha: 0.48, dir: idx === 1 ? 'radial' : 'bottom' });
+        ctx.strokeStyle = '#F0EAD8'; ctx.lineWidth = 10; ctx.strokeRect(p.x, 340, p.w, 820);
+        ctx.restore();
+      });
+
+      // Panel 1: Shut elevator door + radial crack shockwaves
+      FX.drawInkCracks(ctx, 198, 720, 190, 4, 10, '#FFD166');
+      ctx.fillStyle = '#0E0F14'; ctx.fillRect(190, 340, 16, 820);
+      // Panel 2: Wet MAREN brass pin
+      ctx.save(); ctx.translate(540, 745); ctx.rotate(-0.14 + Math.sin(t2 * 8) * 0.03);
+      ctx.fillStyle = '#D8A84E'; ctx.beginPath(); ctx.roundRect(-115, -42, 230, 84, 14); ctx.fill();
+      ctx.lineWidth = 10; ctx.strokeStyle = '#0E0F14'; ctx.stroke();
+      ctx.fillStyle = '#0E0F14'; ctx.font = '900 42px Georgia, serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.fillText('MAREN', 0, 2);
+      ctx.restore();
+      // Panel 3: Red glowing blank dial indicator
+      ctx.fillStyle = '#D8A84E'; ctx.beginPath(); ctx.arc(882, 760, 118, Math.PI, 0); ctx.closePath(); ctx.fill();
+      ctx.lineWidth = 10; ctx.strokeStyle = '#0E0F14'; ctx.stroke();
+      ctx.fillStyle = '#FF5B52'; ctx.beginPath(); ctx.arc(882, 690, 26, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+
+      // GIANT GUTTER-CROSSING CMY SFX WORD ("THUMP!") spanning Panels 1, 2 & 3!
+      const split = 10 + Math.sin(t2 * 24) * 5;
+      FX.drawCmyText(ctx, 'THUMP!', W * 0.5, 585, { size: 178, rot: -0.10, split, fill: '#FFD166' });
+      ctx.restore();
+    }
+
+    function renderAt(t) {
+      ctx.clearRect(0, 0, W, H);
+      hud.style.opacity = 1;
+      const shot = window.STORY.shots.find((s) => t >= s.start && t < s.end) || window.STORY.shots[window.STORY.shots.length - 1];
+      const lt = t - shot.start;
+      const sd = Math.max(0.01, shot.end - shot.start);
+      const k = Math.max(0, Math.min(1, lt / sd));
+
+      // Rotate 3D key totem smoothly onOnes (24 fps) while ambient orbs bob onTwos (12 fps)!
+      heroGroup.rotation.y = t * 1.15;
+      const t2 = FX.stepTime(t, 2);
+      orb1.position.y = 2.15 + Math.sin(t2 * 3.4) * 0.16;
+      orb2.position.y = 1.55 + Math.cos(t2 * 4.2) * 0.14;
+      setMood(scene, { shadowColor: '#121826', rimColor: '#3CE6F0', dotScale: 12, dotStrength: 0.58, hatchStrength: 0.48, misregStrength: 0.36, posterize: 0 });
+      renderer.setClearColor('#1A2234', 1); scene.fog.color.set('#1A2234');
+
+      if (shot.kind === 'shader_v2_hud') {
+        hudClock.textContent = '2:31 AM'; hudClock.className = 'hud-clock danger';
+        hudScar.style.display = 'inline';
+        capText.innerHTML = `HALFTONE v2 + <span class="amber">HATCHING</span> + 2-LINE HUD`;
+        camera.position.set(Math.sin(k * 1.4) * 0.65, 1.88, 5.25 - k * 0.45);
+        camera.lookAt(0, 1.38, 0);
+        renderer.render(scene, camera);
+        // Subtle paper grain + corner Ben-Day frame accent
+        FX.drawPaperGrain(ctx, W, H, t, 0.11);
+        // Physical prop wipe closing last 0.22s!
+        if (lt > sd - 0.24) {
+          FX.drawPropWipe(ctx, W, H, (lt - (sd - 0.24)) / 0.24, { color: '#D8A84E', label: '407', rot: -0.15 });
+        }
+      } else if (shot.kind === 'split_cadence_boil') {
+        hudClock.textContent = '2:31 AM';
+        capText.innerHTML = `<span class="amber">SMEAR + 12 FPS</span> vs <span class="mint">BOIL + 8 FPS</span>`;
+        drawSplitCadencePanel(lt, t);
+        FX.drawPaperGrain(ctx, W, H, t, 0.12);
+      } else if (shot.kind === 'impact_coral_5f') {
+        const frameIdx = Math.min(5, Math.floor(lt * 24));
+        capText.innerHTML = `5-FRAME <span class="red">CORAL IMPACT</span> FLASH`;
+        FX.drawImpactFrame3(ctx, W, H, frameIdx, (c, { ink, mint, yellow }) => {
+          // Dramatic inked silhouette leaping off-center w/ mint rim & yellow specular dots!
+          c.save(); c.translate(W * 0.5 + (frameIdx - 2) * 14, 830 - frameIdx * 10); c.rotate(-0.18);
+          c.fillStyle = ink;
+          c.beginPath(); c.arc(0, -195, 76, 0, Math.PI * 2); c.fill();
+          c.beginPath(); c.roundRect(-115, -110, 230, 320, 48); c.fill();
+          c.strokeStyle = mint; c.lineWidth = 14;
+          c.beginPath(); c.arc(0, -195, 80, 2.3, 4.7); c.stroke();
+          c.fillStyle = yellow; c.beginPath(); c.arc(28, -198, 12, 0, Math.PI * 2); c.fill();
+          c.restore();
+          FX.drawCmyText(c, 'SNAP!', W * 0.5, 480, { size: 146, rot: 0.08, split: 13, fill: '#FFD166' });
+        });
+      } else if (shot.kind === 'triptych_cmy_thump') {
+        capText.innerHTML = `TRIPTYCH + <span class="amber">GUTTER-CROSSING</span> SFX`;
+        drawTriptychCmyThump(lt, t);
+        FX.drawPaperGrain(ctx, W, H, t, 0.10);
+      } else {
+        // Earth-65 Live Color-Script Mood Ramp! (Amber -> Cyan -> Crimson)
+        const phase = k < 0.33 ? 0 : (k < 0.66 ? 1 : 2);
+        const moods = [
+          { bg: '#2B2018', sh: '#1C110A', rim: '#FFD166', cap: `COLOR SCRIPT: <span class="amber">AMBER NORMALCY</span>` },
+          { bg: '#102438', sh: '#0B1626', rim: '#3CE6F0', cap: `COLOR SCRIPT: <span class="mint">CYAN MOONLIGHT</span>` },
+          { bg: '#2E1019', sh: '#14080E', rim: '#FF5B52', cap: `COLOR SCRIPT: <span class="red">CRIMSON ANOMALY</span>` },
+        ];
+        const m = moods[phase];
+        renderer.setClearColor(m.bg, 1); scene.fog.color.set(m.bg);
+        setMood(scene, { shadowColor: m.sh, rimColor: m.rim, dotScale: 11, dotStrength: 0.62, hatchStrength: 0.52, misregStrength: 0.45 + phase * 0.25 });
+        capText.innerHTML = m.cap;
+        camera.position.set(0, 1.92, 5.1 - k * 0.3);
+        camera.lookAt(0, 1.45, 0);
+        renderer.render(scene, camera);
+        FX.drawCmyText(ctx, 'COMIC FX v2', W * 0.5, 435, { size: 112, rot: -0.05, split: 9 - k * 4, fill: '#F0EAD8' });
+        FX.drawPaperGrain(ctx, W, H, t, 0.12);
+      }
+
+      if (window.ComicQA) {
+        window.ComicQA.setFrameState({
+          t, shotId: `s0${shot.id}`, label: shot.kind,
+          mode: (shot.id === 1 || shot.id === 5) ? 'threejs_3d' : 'canvas2d_panel',
+          camera, scene, captionText: capText.innerText, motionDigest: Number((t * 2.13).toFixed(4)),
+        });
+      }
+    }
+
+    window.renderAt = renderAt;
+    window.__ready = true;
+    renderAt(0.2);
+  </script>
+</body>
+</html>

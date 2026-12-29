@@ -1,0 +1,11 @@
+{
+  "b17": {
+    "character": "narrator",
+    "duration_s": 7.92,
+    "sample_rate": 24000,
+    "text": "Rule three. Don't answer. Rule two. Never call the elevator. Which one do you break?",
+    "output": "c:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Bellview\\audio\\generated\\night-01-v2\\narrator\\b17.wav",
+    "ref_sha256": "f0558d5b5b11",
+    "timestamp": "2026-12-29T07:01:20.299887+00:00"
+  }
+}

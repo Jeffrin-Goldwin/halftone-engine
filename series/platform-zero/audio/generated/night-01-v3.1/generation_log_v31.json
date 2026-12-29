@@ -1,0 +1,12 @@
+{
+  "nar-020": {
+    "character": "narrator",
+    "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+    "ref_sha256": "f0558d5b5b11",
+    "duration_s": 6.4,
+    "sample_rate": 24000,
+    "text": "The doors don't open. Behind the dark glass, a little girl lifts her hand. Three times.",
+    "output": "c:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\Platform Zero\\audio\\generated\\night-01-v3.1\\narrator\\nar-020_v31.wav",
+    "timestamp": "2026-12-27T15:16:35.714064+00:00"
+  }
+}

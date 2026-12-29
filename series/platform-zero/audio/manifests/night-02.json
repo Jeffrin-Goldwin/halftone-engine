@@ -1,0 +1,25 @@
+{
+  "episode": "night-02",
+  "title": "The Empty Train",
+  "branch": "A",
+  "branch_note": "Night 1 Branch A canon opening (Check the camera). Branch B is a modular swap.",
+  "model_base": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+  "dialogue": [
+    { "id": "n2-nar-001",  "character": "narrator",    "emotion": "calm",        "delivery": "crisp_hook",         "fx": "none",     "text": "Night two. You chose to check the camera.", "output": "narrator/n2-nar-001.wav" },
+    { "id": "n2-nar-002",  "character": "narrator",    "emotion": "tense",       "delivery": "controlled",         "fx": "none",     "text": "On the monitor, a figure stands directly behind you. You turn around. Nobody is there.", "output": "narrator/n2-nar-002.wav" },
+    { "id": "n2-nar-003",  "character": "narrator",    "emotion": "calm",        "delivery": "steady_brisk",       "fx": "none",     "text": "The next night starts just like the last. Lock Gate Four. Check the feeds.", "output": "narrator/n2-nar-003.wav" },
+    { "id": "n2-nar-004",  "character": "narrator",    "emotion": "tense",       "delivery": "sharp_reveal",       "fx": "none",     "text": "Then, at twelve-sixteen AM, the same red signal ignites.", "output": "narrator/n2-nar-004.wav" },
+    { "id": "n2-nar-005",  "character": "narrator",    "emotion": "dread",       "delivery": "measured",           "fx": "none",     "text": "The same steel-grey train glides out of the tunnel. This time, every carriage is completely empty.", "output": "narrator/n2-nar-005.wav" },
+    { "id": "n2-nar-006",  "character": "narrator",    "emotion": "uneasy",      "delivery": "tight",              "fx": "none",     "text": "You check the tracking system. Nothing. You check the platform cameras. Nothing.", "output": "narrator/n2-nar-006.wav" },
+    { "id": "n2-nar-007",  "character": "narrator",    "emotion": "tense",       "delivery": "measured",           "fx": "none",     "text": "Then the old intercom clicks on. Its cord hangs unplugged beside the desk.", "output": "narrator/n2-nar-007.wav" },
+    { "id": "n2-nar-008",  "character": "narrator",    "emotion": "quiet_dread", "delivery": "hushed",             "fx": "none",     "text": "A little girl's voice whispers through the static.", "output": "narrator/n2-nar-008.wav" },
+    { "id": "n2-june-001", "character": "little-girl", "emotion": "innocent",    "delivery": "soft_whisper",       "fx": "intercom", "text": "Noah?", "output": "little-girl/n2-june-001.wav" },
+    { "id": "n2-nar-009",  "character": "narrator",    "emotion": "uneasy",      "delivery": "still",              "fx": "none",     "text": "Your hand freezes above the switch.", "output": "narrator/n2-nar-009.wav" },
+    { "id": "n2-nar-010",  "character": "narrator",    "emotion": "somber",      "delivery": "intimate_controlled","fx": "none",     "text": "The voice says something you haven't heard since you were three years old. A name your family stopped using after your sister disappeared.", "output": "narrator/n2-nar-010.wav" },
+    { "id": "n2-june-002", "character": "little-girl", "emotion": "innocent",    "delivery": "soft_hesitant",      "fx": "intercom", "text": "Little Noey... are you still there?", "output": "little-girl/n2-june-002.wav" },
+    { "id": "n2-nar-011",  "character": "narrator",    "emotion": "quiet_dread", "delivery": "measured",           "fx": "none",     "text": "The intercom goes dead. On the desk, beside your brass key, something is waiting.", "output": "narrator/n2-nar-011.wav" },
+    { "id": "n2-nar-012",  "character": "narrator",    "emotion": "uneasy",      "delivery": "quiet",              "fx": "none",     "text": "A folded paper star. You didn't bring it in.", "output": "narrator/n2-nar-012.wav" },
+    { "id": "n2-nar-013",  "character": "narrator",    "emotion": "tense",       "delivery": "slow_reveal",        "fx": "none",     "text": "You slowly turn it over. In a child's handwriting, five words.", "output": "narrator/n2-nar-013.wav" },
+    { "id": "n2-nar-014",  "character": "narrator",    "emotion": "dread",       "delivery": "cold_whisper_drop",  "fx": "none",     "text": "You promised to find me.", "output": "narrator/n2-nar-014.wav" }
+  ]
+}

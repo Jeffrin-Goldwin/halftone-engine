@@ -1,0 +1,2022 @@
+{
+  "validationMethod": "Deterministic Three.js Spatial & Overlay QA Probe",
+  "episodeDir": "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\Trial\\oddstories-night1-25d",
+  "htmlFile": "index.html",
+  "generatedAt": "2026-12-28T17:19:16.710Z",
+  "faultTest": true,
+  "durationSec": 96.2,
+  "shotCount": 17,
+  "sampleCount": 49,
+  "counts": {
+    "critical": 24,
+    "major": 11,
+    "minor": 0
+  },
+  "readyForMultiAgentReview": false,
+  "grids": [],
+  "issues": [
+    {
+      "shotId": 1,
+      "phase": "mid",
+      "t": 1.6,
+      "type": "hud_or_caption_overlap",
+      "severity": "critical",
+      "target": "hud x caption-bar",
+      "metric": {
+        "a": [
+          48,
+          175,
+          467.09,
+          403.55
+        ],
+        "b": [
+          209.13,
+          175,
+          870.86,
+          261.44
+        ]
+      },
+      "message": "Overlay \"hud\" overlaps \"caption-bar\" at t=1.60s.",
+      "whatToChange": "Adjust vertical offset of #hud or #caption-bar inside 9:16 safe zones."
+    },
+    {
+      "shotId": 1,
+      "phase": "mid",
+      "t": 1.6,
+      "type": "floating_character",
+      "severity": "critical",
+      "target": "extKeeper",
+      "metric": {
+        "minY": 1.15,
+        "surfaceY": 0.79,
+        "deltaY": 0.36,
+        "surface": "pierDeck"
+      },
+      "message": "\"extKeeper\" floats +0.360 above \"pierDeck\" (y=0.79) at t=1.60s.",
+      "whatToChange": "Anchor extKeeper.position.y to SURFACES.pierDeck (0.79) with feet-pivoted geometry (translate(0, h/2, 0))."
+    },
+    {
+      "shotId": 1,
+      "phase": "mid",
+      "t": 1.6,
+      "type": "floating_character",
+      "severity": "major",
+      "target": "extKeeper.shadow",
+      "metric": {
+        "sVisible": true,
+        "shadowY": 1.17,
+        "surfaceY": 0.79,
+        "sDy": 0.38,
+        "sDistXZ": 0
+      },
+      "message": "Contact shadow for \"extKeeper\" is hidden or detached from \"pierDeck\".",
+      "whatToChange": "Parent contact shadow to extKeeper feet group at local y=0.015 (depthWrite: false)."
+    },
+    {
+      "shotId": 1,
+      "phase": "end",
+      "t": 2.95,
+      "type": "floating_character",
+      "severity": "critical",
+      "target": "extKeeper",
+      "metric": {
+        "minY": 1.15,
+        "surfaceY": 0.79,
+        "deltaY": 0.36,
+        "surface": "pierDeck"
+      },
+      "message": "\"extKeeper\" floats +0.360 above \"pierDeck\" (y=0.79) at t=2.95s.",
+      "whatToChange": "Anchor extKeeper.position.y to SURFACES.pierDeck (0.79) with feet-pivoted geometry (translate(0, h/2, 0))."
+    },
+    {
+      "shotId": 1,
+      "phase": "end",
+      "t": 2.95,
+      "type": "floating_character",
+      "severity": "major",
+      "target": "extKeeper.shadow",
+      "metric": {
+        "sVisible": true,
+        "shadowY": 1.17,
+        "surfaceY": 0.79,
+        "sDy": 0.38,
+        "sDistXZ": 0
+      },
+      "message": "Contact shadow for \"extKeeper\" is hidden or detached from \"pierDeck\".",
+      "whatToChange": "Parent contact shadow to extKeeper feet group at local y=0.015 (depthWrite: false)."
+    },
+    {
+      "shotId": 2,
+      "phase": "start",
+      "t": 3.45,
+      "type": "floating_character",
+      "severity": "critical",
+      "target": "extKeeper",
+      "metric": {
+        "minY": 1.15,
+        "surfaceY": 0.79,
+        "deltaY": 0.36,
+        "surface": "pierDeck"
+      },
+      "message": "\"extKeeper\" floats +0.360 above \"pierDeck\" (y=0.79) at t=3.45s.",
+      "whatToChange": "Anchor extKeeper.position.y to SURFACES.pierDeck (0.79) with feet-pivoted geometry (translate(0, h/2, 0))."
+    },
+    {
+      "shotId": 2,
+      "phase": "start",
+      "t": 3.45,
+      "type": "floating_character",
+      "severity": "major",
+      "target": "extKeeper.shadow",
+      "metric": {
+        "sVisible": true,
+        "shadowY": 1.17,
+        "surfaceY": 0.79,
+        "sDy": 0.38,
+        "sDistXZ": 0
+      },
+      "message": "Contact shadow for \"extKeeper\" is hidden or detached from \"pierDeck\".",
+      "whatToChange": "Parent contact shadow to extKeeper feet group at local y=0.015 (depthWrite: false)."
+    },
+    {
+      "shotId": 2,
+      "phase": "mid",
+      "t": 6.62,
+      "type": "floating_character",
+      "severity": "critical",
+      "target": "extKeeper",
+      "metric": {
+        "minY": 1.15,
+        "surfaceY": 0.79,
+        "deltaY": 0.36,
+        "surface": "pierDeck"
+      },
+      "message": "\"extKeeper\" floats +0.360 above \"pierDeck\" (y=0.79) at t=6.62s.",
+      "whatToChange": "Anchor extKeeper.position.y to SURFACES.pierDeck (0.79) with feet-pivoted geometry (translate(0, h/2, 0))."
+    },
+    {
+      "shotId": 2,
+      "phase": "mid",
+      "t": 6.62,
+      "type": "floating_character",
+      "severity": "major",
+      "target": "extKeeper.shadow",
+      "metric": {
+        "sVisible": true,
+        "shadowY": 1.17,
+        "surfaceY": 0.79,
+        "sDy": 0.38,
+        "sDistXZ": 0
+      },
+      "message": "Contact shadow for \"extKeeper\" is hidden or detached from \"pierDeck\".",
+      "whatToChange": "Parent contact shadow to extKeeper feet group at local y=0.015 (depthWrite: false)."
+    },
+    {
+      "shotId": 2,
+      "phase": "end",
+      "t": 9.78,
+      "type": "floating_character",
+      "severity": "critical",
+      "target": "extKeeper",
+      "metric": {
+        "minY": 1.15,
+        "surfaceY": 0.79,
+        "deltaY": 0.36,
+        "surface": "pierDeck"
+      },
+      "message": "\"extKeeper\" floats +0.360 above \"pierDeck\" (y=0.79) at t=9.78s.",
+      "whatToChange": "Anchor extKeeper.position.y to SURFACES.pierDeck (0.79) with feet-pivoted geometry (translate(0, h/2, 0))."
+    },
+    {
+      "shotId": 2,
+      "phase": "end",
+      "t": 9.78,
+      "type": "floating_character",
+      "severity": "major",
+      "target": "extKeeper.shadow",
+      "metric": {
+        "sVisible": true,
+        "shadowY": 1.17,
+        "surfaceY": 0.79,
+        "sDy": 0.38,
+        "sDistXZ": 0
+      },
+      "message": "Contact shadow for \"extKeeper\" is hidden or detached from \"pierDeck\".",
+      "whatToChange": "Parent contact shadow to extKeeper feet group at local y=0.015 (depthWrite: false)."
+    },
+    {
+      "shotId": 3,
+      "phase": "start",
+      "t": 10.28,
+      "type": "floating_character",
+      "severity": "critical",
+      "target": "extKeeper",
+      "metric": {
+        "minY": 1.15,
+        "surfaceY": 0.79,
+        "deltaY": 0.36,
+        "surface": "pierDeck"
+      },
+      "message": "\"extKeeper\" floats +0.360 above \"pierDeck\" (y=0.79) at t=10.28s.",
+      "whatToChange": "Anchor extKeeper.position.y to SURFACES.pierDeck (0.79) with feet-pivoted geometry (translate(0, h/2, 0))."
+    },
+    {
+      "shotId": 3,
+      "phase": "start",
+      "t": 10.28,
+      "type": "floating_character",
+      "severity": "major",
+      "target": "extKeeper.shadow",
+      "metric": {
+        "sVisible": true,
+        "shadowY": 1.17,
+        "surfaceY": 0.79,
+        "sDy": 0.38,
+        "sDistXZ": 0
+      },
+      "message": "Contact shadow for \"extKeeper\" is hidden or detached from \"pierDeck\".",
+      "whatToChange": "Parent contact shadow to extKeeper feet group at local y=0.015 (depthWrite: false)."
+    },
+    {
+      "shotId": 3,
+      "phase": "mid",
+      "t": 13.36,
+      "type": "floating_character",
+      "severity": "critical",
+      "target": "extKeeper",
+      "metric": {
+        "minY": 1.15,
+        "surfaceY": 0.79,
+        "deltaY": 0.36,
+        "surface": "pierDeck"
+      },
+      "message": "\"extKeeper\" floats +0.360 above \"pierDeck\" (y=0.79) at t=13.37s.",
+      "whatToChange": "Anchor extKeeper.position.y to SURFACES.pierDeck (0.79) with feet-pivoted geometry (translate(0, h/2, 0))."
+    },
+    {
+      "shotId": 3,
+      "phase": "mid",
+      "t": 13.36,
+      "type": "floating_character",
+      "severity": "major",
+      "target": "extKeeper.shadow",
+      "metric": {
+        "sVisible": true,
+        "shadowY": 1.17,
+        "surfaceY": 0.79,
+        "sDy": 0.38,
+        "sDistXZ": 0
+      },
+      "message": "Contact shadow for \"extKeeper\" is hidden or detached from \"pierDeck\".",
+      "whatToChange": "Parent contact shadow to extKeeper feet group at local y=0.015 (depthWrite: false)."
+    },
+    {
+      "shotId": 3,
+      "phase": "end",
+      "t": 16.45,
+      "type": "floating_character",
+      "severity": "critical",
+      "target": "extKeeper",
+      "metric": {
+        "minY": 1.15,
+        "surfaceY": 0.79,
+        "deltaY": 0.36,
+        "surface": "pierDeck"
+      },
+      "message": "\"extKeeper\" floats +0.360 above \"pierDeck\" (y=0.79) at t=16.45s.",
+      "whatToChange": "Anchor extKeeper.position.y to SURFACES.pierDeck (0.79) with feet-pivoted geometry (translate(0, h/2, 0))."
+    },
+    {
+      "shotId": 3,
+      "phase": "end",
+      "t": 16.45,
+      "type": "floating_character",
+      "severity": "major",
+      "target": "extKeeper.shadow",
+      "metric": {
+        "sVisible": true,
+        "shadowY": 1.17,
+        "surfaceY": 0.79,
+        "sDy": 0.38,
+        "sDistXZ": 0
+      },
+      "message": "Contact shadow for \"extKeeper\" is hidden or detached from \"pierDeck\".",
+      "whatToChange": "Parent contact shadow to extKeeper feet group at local y=0.015 (depthWrite: false)."
+    },
+    {
+      "shotId": 4,
+      "phase": "mid",
+      "t": 18.21,
+      "type": "hud_or_caption_overlap",
+      "severity": "critical",
+      "target": "caption-bar x rules-card",
+      "metric": {
+        "a": [
+          50,
+          175,
+          1030,
+          313.88
+        ],
+        "b": [
+          76.48,
+          235.29,
+          1017.98,
+          945.18
+        ]
+      },
+      "message": "Overlay \"caption-bar\" overlaps \"rules-card\" at t=18.21s.",
+      "whatToChange": "Adjust vertical offset of #caption-bar or #rules-card inside 9:16 safe zones."
+    },
+    {
+      "shotId": 5,
+      "phase": "start",
+      "t": 19.98,
+      "type": "hud_or_caption_overlap",
+      "severity": "critical",
+      "target": "caption-bar x rules-card",
+      "metric": {
+        "a": [
+          370.13,
+          175,
+          709.88,
+          261.44
+        ],
+        "b": [
+          78.48,
+          235.33,
+          1015.92,
+          942.16
+        ]
+      },
+      "message": "Overlay \"caption-bar\" overlaps \"rules-card\" at t=19.98s.",
+      "whatToChange": "Adjust vertical offset of #caption-bar or #rules-card inside 9:16 safe zones."
+    },
+    {
+      "shotId": 5,
+      "phase": "mid",
+      "t": 31.85,
+      "type": "hud_or_caption_overlap",
+      "severity": "critical",
+      "target": "caption-bar x rules-card",
+      "metric": {
+        "a": [
+          163.53,
+          175,
+          916.45,
+          261.44
+        ],
+        "b": [
+          83.2,
+          235.43,
+          1011.06,
+          935.04
+        ]
+      },
+      "message": "Overlay \"caption-bar\" overlaps \"rules-card\" at t=31.85s.",
+      "whatToChange": "Adjust vertical offset of #caption-bar or #rules-card inside 9:16 safe zones."
+    },
+    {
+      "shotId": 11,
+      "phase": "start",
+      "t": 52.75,
+      "type": "hud_or_caption_overlap",
+      "severity": "critical",
+      "target": "hud x caption-bar",
+      "metric": {
+        "a": [
+          48,
+          175,
+          467.09,
+          403.55
+        ],
+        "b": [
+          194.69,
+          175,
+          885.3,
+          261.44
+        ]
+      },
+      "message": "Overlay \"hud\" overlaps \"caption-bar\" at t=52.75s.",
+      "whatToChange": "Adjust vertical offset of #hud or #caption-bar inside 9:16 safe zones."
+    },
+    {
+      "shotId": 11,
+      "phase": "start",
+      "t": 52.75,
+      "type": "floating_character",
+      "severity": "critical",
+      "target": "extKeeper",
+      "metric": {
+        "minY": 1.15,
+        "surfaceY": 0.79,
+        "deltaY": 0.36,
+        "surface": "pierDeck"
+      },
+      "message": "\"extKeeper\" floats +0.360 above \"pierDeck\" (y=0.79) at t=52.75s.",
+      "whatToChange": "Anchor extKeeper.position.y to SURFACES.pierDeck (0.79) with feet-pivoted geometry (translate(0, h/2, 0))."
+    },
+    {
+      "shotId": 11,
+      "phase": "start",
+      "t": 52.75,
+      "type": "floating_character",
+      "severity": "major",
+      "target": "extKeeper.shadow",
+      "metric": {
+        "sVisible": true,
+        "shadowY": 1.17,
+        "surfaceY": 0.79,
+        "sDy": 0.38,
+        "sDistXZ": 0
+      },
+      "message": "Contact shadow for \"extKeeper\" is hidden or detached from \"pierDeck\".",
+      "whatToChange": "Parent contact shadow to extKeeper feet group at local y=0.015 (depthWrite: false)."
+    },
+    {
+      "shotId": 11,
+      "phase": "mid",
+      "t": 54.35,
+      "type": "hud_or_caption_overlap",
+      "severity": "critical",
+      "target": "hud x caption-bar",
+      "metric": {
+        "a": [
+          48,
+          175,
+          467.09,
+          403.55
+        ],
+        "b": [
+          194.69,
+          175,
+          885.3,
+          261.44
+        ]
+      },
+      "message": "Overlay \"hud\" overlaps \"caption-bar\" at t=54.35s.",
+      "whatToChange": "Adjust vertical offset of #hud or #caption-bar inside 9:16 safe zones."
+    },
+    {
+      "shotId": 11,
+      "phase": "mid",
+      "t": 54.35,
+      "type": "floating_character",
+      "severity": "critical",
+      "target": "extKeeper",
+      "metric": {
+        "minY": 1.15,
+        "surfaceY": 0.79,
+        "deltaY": 0.36,
+        "surface": "pierDeck"
+      },
+      "message": "\"extKeeper\" floats +0.360 above \"pierDeck\" (y=0.79) at t=54.35s.",
+      "whatToChange": "Anchor extKeeper.position.y to SURFACES.pierDeck (0.79) with feet-pivoted geometry (translate(0, h/2, 0))."
+    },
+    {
+      "shotId": 11,
+      "phase": "mid",
+      "t": 54.35,
+      "type": "floating_character",
+      "severity": "major",
+      "target": "extKeeper.shadow",
+      "metric": {
+        "sVisible": true,
+        "shadowY": 1.17,
+        "surfaceY": 0.79,
+        "sDy": 0.38,
+        "sDistXZ": 0
+      },
+      "message": "Contact shadow for \"extKeeper\" is hidden or detached from \"pierDeck\".",
+      "whatToChange": "Parent contact shadow to extKeeper feet group at local y=0.015 (depthWrite: false)."
+    },
+    {
+      "shotId": 11,
+      "phase": "end",
+      "t": 55.95,
+      "type": "floating_character",
+      "severity": "critical",
+      "target": "extKeeper",
+      "metric": {
+        "minY": 1.15,
+        "surfaceY": 0.79,
+        "deltaY": 0.36,
+        "surface": "pierDeck"
+      },
+      "message": "\"extKeeper\" floats +0.360 above \"pierDeck\" (y=0.79) at t=55.95s.",
+      "whatToChange": "Anchor extKeeper.position.y to SURFACES.pierDeck (0.79) with feet-pivoted geometry (translate(0, h/2, 0))."
+    },
+    {
+      "shotId": 11,
+      "phase": "end",
+      "t": 55.95,
+      "type": "floating_character",
+      "severity": "major",
+      "target": "extKeeper.shadow",
+      "metric": {
+        "sVisible": true,
+        "shadowY": 1.17,
+        "surfaceY": 0.79,
+        "sDy": 0.38,
+        "sDistXZ": 0
+      },
+      "message": "Contact shadow for \"extKeeper\" is hidden or detached from \"pierDeck\".",
+      "whatToChange": "Parent contact shadow to extKeeper feet group at local y=0.015 (depthWrite: false)."
+    },
+    {
+      "shotId": 12,
+      "phase": "start",
+      "t": 56.45,
+      "type": "hud_or_caption_overlap",
+      "severity": "critical",
+      "target": "hud x caption-bar",
+      "metric": {
+        "a": [
+          48,
+          175,
+          467.09,
+          403.55
+        ],
+        "b": [
+          236.06,
+          175,
+          843.94,
+          261.44
+        ]
+      },
+      "message": "Overlay \"hud\" overlaps \"caption-bar\" at t=56.45s.",
+      "whatToChange": "Adjust vertical offset of #hud or #caption-bar inside 9:16 safe zones."
+    },
+    {
+      "shotId": 12,
+      "phase": "mid",
+      "t": 58.45,
+      "type": "hud_or_caption_overlap",
+      "severity": "critical",
+      "target": "hud x caption-bar",
+      "metric": {
+        "a": [
+          48,
+          175,
+          467.09,
+          403.55
+        ],
+        "b": [
+          85.84,
+          175,
+          994.16,
+          261.44
+        ]
+      },
+      "message": "Overlay \"hud\" overlaps \"caption-bar\" at t=58.45s.",
+      "whatToChange": "Adjust vertical offset of #hud or #caption-bar inside 9:16 safe zones."
+    },
+    {
+      "shotId": 13,
+      "phase": "mid",
+      "t": 62.35,
+      "type": "hud_or_caption_overlap",
+      "severity": "critical",
+      "target": "hud x caption-bar",
+      "metric": {
+        "a": [
+          48,
+          175,
+          467.09,
+          403.55
+        ],
+        "b": [
+          292.19,
+          175,
+          787.8,
+          261.44
+        ]
+      },
+      "message": "Overlay \"hud\" overlaps \"caption-bar\" at t=62.35s.",
+      "whatToChange": "Adjust vertical offset of #hud or #caption-bar inside 9:16 safe zones."
+    },
+    {
+      "shotId": 14,
+      "phase": "mid",
+      "t": 67.5,
+      "type": "hud_or_caption_overlap",
+      "severity": "critical",
+      "target": "hud x caption-bar",
+      "metric": {
+        "a": [
+          48,
+          175,
+          467.09,
+          403.55
+        ],
+        "b": [
+          256.39,
+          175,
+          823.59,
+          261.44
+        ]
+      },
+      "message": "Overlay \"hud\" overlaps \"caption-bar\" at t=67.50s.",
+      "whatToChange": "Adjust vertical offset of #hud or #caption-bar inside 9:16 safe zones."
+    },
+    {
+      "shotId": 14,
+      "phase": "end",
+      "t": 70.75,
+      "type": "hud_or_caption_overlap",
+      "severity": "critical",
+      "target": "hud x caption-bar",
+      "metric": {
+        "a": [
+          48,
+          175,
+          467.09,
+          403.55
+        ],
+        "b": [
+          198.61,
+          175,
+          881.39,
+          261.44
+        ]
+      },
+      "message": "Overlay \"hud\" overlaps \"caption-bar\" at t=70.75s.",
+      "whatToChange": "Adjust vertical offset of #hud or #caption-bar inside 9:16 safe zones."
+    },
+    {
+      "shotId": 15,
+      "phase": "mid",
+      "t": 73.31,
+      "type": "hud_or_caption_overlap",
+      "severity": "critical",
+      "target": "hud x caption-bar",
+      "metric": {
+        "a": [
+          48,
+          175,
+          467.09,
+          403.55
+        ],
+        "b": [
+          50,
+          175,
+          1030,
+          313.88
+        ]
+      },
+      "message": "Overlay \"hud\" overlaps \"caption-bar\" at t=73.31s.",
+      "whatToChange": "Adjust vertical offset of #hud or #caption-bar inside 9:16 safe zones."
+    },
+    {
+      "shotId": 15,
+      "phase": "end",
+      "t": 75.38,
+      "type": "hud_or_caption_overlap",
+      "severity": "critical",
+      "target": "hud x caption-bar",
+      "metric": {
+        "a": [
+          48,
+          175,
+          467.09,
+          403.55
+        ],
+        "b": [
+          50,
+          175,
+          1030,
+          313.88
+        ]
+      },
+      "message": "Overlay \"hud\" overlaps \"caption-bar\" at t=75.38s.",
+      "whatToChange": "Adjust vertical offset of #hud or #caption-bar inside 9:16 safe zones."
+    }
+  ],
+  "samples": [
+    {
+      "shotId": 1,
+      "label": "ext_pier_wide",
+      "phase": "start",
+      "t": 0.25,
+      "mode": "threejs_3d",
+      "hash": "c8f4d9b4cc3a",
+      "motionOk": true,
+      "actorCount": 1,
+      "issueCount": 0,
+      "criticalCount": 0,
+      "captionText": "",
+      "issues": [],
+      "file": "qc\\qa_shots\\s01_start.jpg"
+    },
+    {
+      "shotId": 1,
+      "label": "ext_pier_wide",
+      "phase": "mid",
+      "t": 1.6,
+      "mode": "threejs_3d",
+      "hash": "a9db1eff7499",
+      "motionOk": true,
+      "actorCount": 1,
+      "issueCount": 3,
+      "criticalCount": 2,
+      "captionText": "NO ONE ELSE WANTED.",
+      "issues": [
+        {
+          "type": "hud_or_caption_overlap",
+          "severity": "critical",
+          "target": "hud x caption-bar",
+          "metric": {
+            "a": [
+              48,
+              175,
+              467.09,
+              403.55
+            ],
+            "b": [
+              209.13,
+              175,
+              870.86,
+              261.44
+            ]
+          },
+          "message": "Overlay \"hud\" overlaps \"caption-bar\" at t=1.60s.",
+          "whatToChange": "Adjust vertical offset of #hud or #caption-bar inside 9:16 safe zones."
+        },
+        {
+          "type": "floating_character",
+          "severity": "critical",
+          "target": "extKeeper",
+          "metric": {
+            "minY": 1.15,
+            "surfaceY": 0.79,
+            "deltaY": 0.36,
+            "surface": "pierDeck"
+          },
+          "message": "\"extKeeper\" floats +0.360 above \"pierDeck\" (y=0.79) at t=1.60s.",
+          "whatToChange": "Anchor extKeeper.position.y to SURFACES.pierDeck (0.79) with feet-pivoted geometry (translate(0, h/2, 0))."
+        },
+        {
+          "type": "floating_character",
+          "severity": "major",
+          "target": "extKeeper.shadow",
+          "metric": {
+            "sVisible": true,
+            "shadowY": 1.17,
+            "surfaceY": 0.79,
+            "sDy": 0.38,
+            "sDistXZ": 0
+          },
+          "message": "Contact shadow for \"extKeeper\" is hidden or detached from \"pierDeck\".",
+          "whatToChange": "Parent contact shadow to extKeeper feet group at local y=0.015 (depthWrite: false)."
+        }
+      ],
+      "file": "qc\\qa_shots\\s01_mid.jpg"
+    },
+    {
+      "shotId": 1,
+      "label": "ext_pier_wide",
+      "phase": "end",
+      "t": 2.95,
+      "mode": "threejs_3d",
+      "hash": "bc547b7b63c1",
+      "motionOk": true,
+      "actorCount": 1,
+      "issueCount": 2,
+      "criticalCount": 1,
+      "captionText": "NO ONE ELSE WANTED.",
+      "issues": [
+        {
+          "type": "floating_character",
+          "severity": "critical",
+          "target": "extKeeper",
+          "metric": {
+            "minY": 1.15,
+            "surfaceY": 0.79,
+            "deltaY": 0.36,
+            "surface": "pierDeck"
+          },
+          "message": "\"extKeeper\" floats +0.360 above \"pierDeck\" (y=0.79) at t=2.95s.",
+          "whatToChange": "Anchor extKeeper.position.y to SURFACES.pierDeck (0.79) with feet-pivoted geometry (translate(0, h/2, 0))."
+        },
+        {
+          "type": "floating_character",
+          "severity": "major",
+          "target": "extKeeper.shadow",
+          "metric": {
+            "sVisible": true,
+            "shadowY": 1.17,
+            "surfaceY": 0.79,
+            "sDy": 0.38,
+            "sDistXZ": 0
+          },
+          "message": "Contact shadow for \"extKeeper\" is hidden or detached from \"pierDeck\".",
+          "whatToChange": "Parent contact shadow to extKeeper feet group at local y=0.015 (depthWrite: false)."
+        }
+      ],
+      "file": "qc\\qa_shots\\s01_end.jpg"
+    },
+    {
+      "shotId": 2,
+      "label": "ext_moss_boat",
+      "phase": "start",
+      "t": 3.45,
+      "mode": "threejs_3d",
+      "hash": "23f675212414",
+      "motionOk": true,
+      "actorCount": 2,
+      "issueCount": 2,
+      "criticalCount": 1,
+      "captionText": "",
+      "issues": [
+        {
+          "type": "floating_character",
+          "severity": "critical",
+          "target": "extKeeper",
+          "metric": {
+            "minY": 1.15,
+            "surfaceY": 0.79,
+            "deltaY": 0.36,
+            "surface": "pierDeck"
+          },
+          "message": "\"extKeeper\" floats +0.360 above \"pierDeck\" (y=0.79) at t=3.45s.",
+          "whatToChange": "Anchor extKeeper.position.y to SURFACES.pierDeck (0.79) with feet-pivoted geometry (translate(0, h/2, 0))."
+        },
+        {
+          "type": "floating_character",
+          "severity": "major",
+          "target": "extKeeper.shadow",
+          "metric": {
+            "sVisible": true,
+            "shadowY": 1.17,
+            "surfaceY": 0.79,
+            "sDy": 0.38,
+            "sDistXZ": 0
+          },
+          "message": "Contact shadow for \"extKeeper\" is hidden or detached from \"pierDeck\".",
+          "whatToChange": "Parent contact shadow to extKeeper feet group at local y=0.015 (depthWrite: false)."
+        }
+      ],
+      "file": "qc\\qa_shots\\s02_start.jpg"
+    },
+    {
+      "shotId": 2,
+      "label": "ext_moss_boat",
+      "phase": "mid",
+      "t": 6.62,
+      "mode": "threejs_3d",
+      "hash": "de9782e87959",
+      "motionOk": true,
+      "actorCount": 2,
+      "issueCount": 2,
+      "criticalCount": 1,
+      "captionText": "MORNING, KID!",
+      "issues": [
+        {
+          "type": "floating_character",
+          "severity": "critical",
+          "target": "extKeeper",
+          "metric": {
+            "minY": 1.15,
+            "surfaceY": 0.79,
+            "deltaY": 0.36,
+            "surface": "pierDeck"
+          },
+          "message": "\"extKeeper\" floats +0.360 above \"pierDeck\" (y=0.79) at t=6.62s.",
+          "whatToChange": "Anchor extKeeper.position.y to SURFACES.pierDeck (0.79) with feet-pivoted geometry (translate(0, h/2, 0))."
+        },
+        {
+          "type": "floating_character",
+          "severity": "major",
+          "target": "extKeeper.shadow",
+          "metric": {
+            "sVisible": true,
+            "shadowY": 1.17,
+            "surfaceY": 0.79,
+            "sDy": 0.38,
+            "sDistXZ": 0
+          },
+          "message": "Contact shadow for \"extKeeper\" is hidden or detached from \"pierDeck\".",
+          "whatToChange": "Parent contact shadow to extKeeper feet group at local y=0.015 (depthWrite: false)."
+        }
+      ],
+      "file": "qc\\qa_shots\\s02_mid.jpg"
+    },
+    {
+      "shotId": 2,
+      "label": "ext_moss_boat",
+      "phase": "end",
+      "t": 9.78,
+      "mode": "threejs_3d",
+      "hash": "f38cd3d8164c",
+      "motionOk": true,
+      "actorCount": 2,
+      "issueCount": 2,
+      "criticalCount": 1,
+      "captionText": "",
+      "issues": [
+        {
+          "type": "floating_character",
+          "severity": "critical",
+          "target": "extKeeper",
+          "metric": {
+            "minY": 1.15,
+            "surfaceY": 0.79,
+            "deltaY": 0.36,
+            "surface": "pierDeck"
+          },
+          "message": "\"extKeeper\" floats +0.360 above \"pierDeck\" (y=0.79) at t=9.78s.",
+          "whatToChange": "Anchor extKeeper.position.y to SURFACES.pierDeck (0.79) with feet-pivoted geometry (translate(0, h/2, 0))."
+        },
+        {
+          "type": "floating_character",
+          "severity": "major",
+          "target": "extKeeper.shadow",
+          "metric": {
+            "sVisible": true,
+            "shadowY": 1.17,
+            "surfaceY": 0.79,
+            "sDy": 0.38,
+            "sDistXZ": 0
+          },
+          "message": "Contact shadow for \"extKeeper\" is hidden or detached from \"pierDeck\".",
+          "whatToChange": "Parent contact shadow to extKeeper feet group at local y=0.015 (depthWrite: false)."
+        }
+      ],
+      "file": "qc\\qa_shots\\s02_end.jpg"
+    },
+    {
+      "shotId": 3,
+      "label": "ext_harlan_intro",
+      "phase": "start",
+      "t": 10.28,
+      "mode": "threejs_3d",
+      "hash": "e809db401196",
+      "motionOk": true,
+      "actorCount": 1,
+      "issueCount": 2,
+      "criticalCount": 1,
+      "captionText": "THE LAST KEEPER, HARLAN,",
+      "issues": [
+        {
+          "type": "floating_character",
+          "severity": "critical",
+          "target": "extKeeper",
+          "metric": {
+            "minY": 1.15,
+            "surfaceY": 0.79,
+            "deltaY": 0.36,
+            "surface": "pierDeck"
+          },
+          "message": "\"extKeeper\" floats +0.360 above \"pierDeck\" (y=0.79) at t=10.28s.",
+          "whatToChange": "Anchor extKeeper.position.y to SURFACES.pierDeck (0.79) with feet-pivoted geometry (translate(0, h/2, 0))."
+        },
+        {
+          "type": "floating_character",
+          "severity": "major",
+          "target": "extKeeper.shadow",
+          "metric": {
+            "sVisible": true,
+            "shadowY": 1.17,
+            "surfaceY": 0.79,
+            "sDy": 0.38,
+            "sDistXZ": 0
+          },
+          "message": "Contact shadow for \"extKeeper\" is hidden or detached from \"pierDeck\".",
+          "whatToChange": "Parent contact shadow to extKeeper feet group at local y=0.015 (depthWrite: false)."
+        }
+      ],
+      "file": "qc\\qa_shots\\s03_start.jpg"
+    },
+    {
+      "shotId": 3,
+      "label": "ext_harlan_intro",
+      "phase": "mid",
+      "t": 13.36,
+      "mode": "threejs_3d",
+      "hash": "e6a81d475138",
+      "motionOk": true,
+      "actorCount": 1,
+      "issueCount": 2,
+      "criticalCount": 1,
+      "captionText": "KEPT THIS LIGHT 30 YEARS.",
+      "issues": [
+        {
+          "type": "floating_character",
+          "severity": "critical",
+          "target": "extKeeper",
+          "metric": {
+            "minY": 1.15,
+            "surfaceY": 0.79,
+            "deltaY": 0.36,
+            "surface": "pierDeck"
+          },
+          "message": "\"extKeeper\" floats +0.360 above \"pierDeck\" (y=0.79) at t=13.37s.",
+          "whatToChange": "Anchor extKeeper.position.y to SURFACES.pierDeck (0.79) with feet-pivoted geometry (translate(0, h/2, 0))."
+        },
+        {
+          "type": "floating_character",
+          "severity": "major",
+          "target": "extKeeper.shadow",
+          "metric": {
+            "sVisible": true,
+            "shadowY": 1.17,
+            "surfaceY": 0.79,
+            "sDy": 0.38,
+            "sDistXZ": 0
+          },
+          "message": "Contact shadow for \"extKeeper\" is hidden or detached from \"pierDeck\".",
+          "whatToChange": "Parent contact shadow to extKeeper feet group at local y=0.015 (depthWrite: false)."
+        }
+      ],
+      "file": "qc\\qa_shots\\s03_mid.jpg"
+    },
+    {
+      "shotId": 3,
+      "label": "ext_harlan_intro",
+      "phase": "end",
+      "t": 16.45,
+      "mode": "threejs_3d",
+      "hash": "ff4db8549ab6",
+      "motionOk": true,
+      "actorCount": 1,
+      "issueCount": 2,
+      "criticalCount": 1,
+      "captionText": "",
+      "issues": [
+        {
+          "type": "floating_character",
+          "severity": "critical",
+          "target": "extKeeper",
+          "metric": {
+            "minY": 1.15,
+            "surfaceY": 0.79,
+            "deltaY": 0.36,
+            "surface": "pierDeck"
+          },
+          "message": "\"extKeeper\" floats +0.360 above \"pierDeck\" (y=0.79) at t=16.45s.",
+          "whatToChange": "Anchor extKeeper.position.y to SURFACES.pierDeck (0.79) with feet-pivoted geometry (translate(0, h/2, 0))."
+        },
+        {
+          "type": "floating_character",
+          "severity": "major",
+          "target": "extKeeper.shadow",
+          "metric": {
+            "sVisible": true,
+            "shadowY": 1.17,
+            "surfaceY": 0.79,
+            "sDy": 0.38,
+            "sDistXZ": 0
+          },
+          "message": "Contact shadow for \"extKeeper\" is hidden or detached from \"pierDeck\".",
+          "whatToChange": "Parent contact shadow to extKeeper feet group at local y=0.015 (depthWrite: false)."
+        }
+      ],
+      "file": "qc\\qa_shots\\s03_end.jpg"
+    },
+    {
+      "shotId": 4,
+      "label": "rules_wall_open",
+      "phase": "start",
+      "t": 16.95,
+      "mode": "threejs_3d",
+      "hash": "7164b036c656",
+      "motionOk": true,
+      "actorCount": 0,
+      "issueCount": 0,
+      "criticalCount": 0,
+      "captionText": "HIS RULES WERE PINNED TO THE WALL.",
+      "issues": [],
+      "file": "qc\\qa_shots\\s04_start.jpg"
+    },
+    {
+      "shotId": 4,
+      "label": "rules_wall_open",
+      "phase": "mid",
+      "t": 18.21,
+      "mode": "threejs_3d",
+      "hash": "9a5b4b5fb0fc",
+      "motionOk": true,
+      "actorCount": 0,
+      "issueCount": 1,
+      "criticalCount": 1,
+      "captionText": "HIS RULES WERE PINNED TO THE WALL.",
+      "issues": [
+        {
+          "type": "hud_or_caption_overlap",
+          "severity": "critical",
+          "target": "caption-bar x rules-card",
+          "metric": {
+            "a": [
+              50,
+              175,
+              1030,
+              313.88
+            ],
+            "b": [
+              76.48,
+              235.29,
+              1017.98,
+              945.18
+            ]
+          },
+          "message": "Overlay \"caption-bar\" overlaps \"rules-card\" at t=18.21s.",
+          "whatToChange": "Adjust vertical offset of #caption-bar or #rules-card inside 9:16 safe zones."
+        }
+      ],
+      "file": "qc\\qa_shots\\s04_mid.jpg"
+    },
+    {
+      "shotId": 4,
+      "label": "rules_wall_open",
+      "phase": "end",
+      "t": 19.48,
+      "mode": "threejs_3d",
+      "hash": "2a742d72c04f",
+      "motionOk": true,
+      "actorCount": 0,
+      "issueCount": 0,
+      "criticalCount": 0,
+      "captionText": "",
+      "issues": [],
+      "file": "qc\\qa_shots\\s04_end.jpg"
+    },
+    {
+      "shotId": 5,
+      "label": "rules_sheet",
+      "phase": "start",
+      "t": 19.98,
+      "mode": "threejs_3d",
+      "hash": "f098bcb39b51",
+      "motionOk": true,
+      "actorCount": 0,
+      "issueCount": 1,
+      "criticalCount": 1,
+      "captionText": "RULE ONE.",
+      "issues": [
+        {
+          "type": "hud_or_caption_overlap",
+          "severity": "critical",
+          "target": "caption-bar x rules-card",
+          "metric": {
+            "a": [
+              370.13,
+              175,
+              709.88,
+              261.44
+            ],
+            "b": [
+              78.48,
+              235.33,
+              1015.92,
+              942.16
+            ]
+          },
+          "message": "Overlay \"caption-bar\" overlaps \"rules-card\" at t=19.98s.",
+          "whatToChange": "Adjust vertical offset of #caption-bar or #rules-card inside 9:16 safe zones."
+        }
+      ],
+      "file": "qc\\qa_shots\\s05_start.jpg"
+    },
+    {
+      "shotId": 5,
+      "label": "rules_sheet",
+      "phase": "mid",
+      "t": 31.85,
+      "mode": "threejs_3d",
+      "hash": "ed0d86c1adaa",
+      "motionOk": true,
+      "actorCount": 0,
+      "issueCount": 1,
+      "criticalCount": 1,
+      "captionText": "NOBODY COMES AT NIGHT.",
+      "issues": [
+        {
+          "type": "hud_or_caption_overlap",
+          "severity": "critical",
+          "target": "caption-bar x rules-card",
+          "metric": {
+            "a": [
+              163.53,
+              175,
+              916.45,
+              261.44
+            ],
+            "b": [
+              83.2,
+              235.43,
+              1011.06,
+              935.04
+            ]
+          },
+          "message": "Overlay \"caption-bar\" overlaps \"rules-card\" at t=31.85s.",
+          "whatToChange": "Adjust vertical offset of #caption-bar or #rules-card inside 9:16 safe zones."
+        }
+      ],
+      "file": "qc\\qa_shots\\s05_mid.jpg"
+    },
+    {
+      "shotId": 5,
+      "label": "rules_sheet",
+      "phase": "end",
+      "t": 43.72,
+      "mode": "threejs_3d",
+      "hash": "81ca5dd223e7",
+      "motionOk": true,
+      "actorCount": 0,
+      "issueCount": 0,
+      "criticalCount": 0,
+      "captionText": "",
+      "issues": [],
+      "file": "qc\\qa_shots\\s05_end.jpg"
+    },
+    {
+      "shotId": 6,
+      "label": "stairs_94",
+      "phase": "start",
+      "t": 44.22,
+      "mode": "threejs_3d",
+      "hash": "49f50d96f606",
+      "motionOk": true,
+      "actorCount": 1,
+      "issueCount": 0,
+      "criticalCount": 0,
+      "captionText": "99 STEPS. COUNT THEM.",
+      "issues": [],
+      "file": "qc\\qa_shots\\s06_start.jpg"
+    },
+    {
+      "shotId": 6,
+      "label": "stairs_94",
+      "phase": "mid",
+      "t": 44.94,
+      "mode": "threejs_3d",
+      "hash": "45b598139e96",
+      "motionOk": true,
+      "actorCount": 1,
+      "issueCount": 0,
+      "criticalCount": 0,
+      "captionText": "99 STEPS. COUNT THEM.",
+      "issues": [],
+      "file": "qc\\qa_shots\\s06_mid.jpg"
+    },
+    {
+      "shotId": 6,
+      "label": "stairs_94",
+      "phase": "end",
+      "t": 45.65,
+      "mode": "threejs_3d",
+      "hash": "4797de6b9407",
+      "motionOk": true,
+      "actorCount": 1,
+      "issueCount": 0,
+      "criticalCount": 0,
+      "captionText": "99 STEPS. COUNT THEM.",
+      "issues": [],
+      "file": "qc\\qa_shots\\s06_end.jpg"
+    },
+    {
+      "shotId": 7,
+      "label": "stairs_96",
+      "phase": "start",
+      "t": 46.15,
+      "mode": "threejs_3d",
+      "hash": "22004c571036",
+      "motionOk": true,
+      "actorCount": 1,
+      "issueCount": 0,
+      "criticalCount": 0,
+      "captionText": "99 STEPS. COUNT THEM.",
+      "issues": [],
+      "file": "qc\\qa_shots\\s07_start.jpg"
+    },
+    {
+      "shotId": 7,
+      "label": "stairs_96",
+      "phase": "mid",
+      "t": 47.1,
+      "mode": "threejs_3d",
+      "hash": "714a0972883b",
+      "motionOk": true,
+      "actorCount": 1,
+      "issueCount": 0,
+      "criticalCount": 0,
+      "captionText": "HARLAN ALWAYS DID.",
+      "issues": [],
+      "file": "qc\\qa_shots\\s07_mid.jpg"
+    },
+    {
+      "shotId": 7,
+      "label": "stairs_96",
+      "phase": "end",
+      "t": 48.05,
+      "mode": "threejs_3d",
+      "hash": "d805cbe712c5",
+      "motionOk": true,
+      "actorCount": 1,
+      "issueCount": 0,
+      "criticalCount": 0,
+      "captionText": "HARLAN ALWAYS DID.",
+      "issues": [],
+      "file": "qc\\qa_shots\\s07_end.jpg"
+    },
+    {
+      "shotId": 8,
+      "label": "stairs_pov_99",
+      "phase": "mid",
+      "t": 48.8,
+      "mode": "threejs_3d",
+      "hash": "f1c3b0917baf",
+      "motionOk": true,
+      "actorCount": 0,
+      "issueCount": 0,
+      "criticalCount": 0,
+      "captionText": "HARLAN ALWAYS DID.",
+      "issues": [],
+      "file": "qc\\qa_shots\\s08_mid.jpg"
+    },
+    {
+      "shotId": 9,
+      "label": "lamp_enter",
+      "phase": "start",
+      "t": 49.51,
+      "mode": "threejs_3d",
+      "hash": "f353227d41b2",
+      "motionOk": true,
+      "actorCount": 1,
+      "issueCount": 0,
+      "criticalCount": 0,
+      "captionText": "",
+      "issues": [],
+      "file": "qc\\qa_shots\\s09_start.jpg"
+    },
+    {
+      "shotId": 9,
+      "label": "lamp_enter",
+      "phase": "mid",
+      "t": 50,
+      "mode": "threejs_3d",
+      "hash": "6cabd987a66e",
+      "motionOk": true,
+      "actorCount": 1,
+      "issueCount": 0,
+      "criticalCount": 0,
+      "captionText": "",
+      "issues": [],
+      "file": "qc\\qa_shots\\s09_mid.jpg"
+    },
+    {
+      "shotId": 9,
+      "label": "lamp_enter",
+      "phase": "end",
+      "t": 50.49,
+      "mode": "threejs_3d",
+      "hash": "70ef33c37e53",
+      "motionOk": true,
+      "actorCount": 1,
+      "issueCount": 0,
+      "criticalCount": 0,
+      "captionText": "",
+      "issues": [],
+      "file": "qc\\qa_shots\\s09_end.jpg"
+    },
+    {
+      "shotId": 10,
+      "label": "lamp_switch",
+      "phase": "start",
+      "t": 50.95,
+      "mode": "threejs_3d",
+      "hash": "4f560d96280f",
+      "motionOk": true,
+      "actorCount": 1,
+      "issueCount": 0,
+      "criticalCount": 0,
+      "captionText": "",
+      "issues": [],
+      "file": "qc\\qa_shots\\s10_start.jpg"
+    },
+    {
+      "shotId": 10,
+      "label": "lamp_switch",
+      "phase": "mid",
+      "t": 51.6,
+      "mode": "threejs_3d",
+      "hash": "cae51459a90e",
+      "motionOk": true,
+      "actorCount": 1,
+      "issueCount": 0,
+      "criticalCount": 0,
+      "captionText": "",
+      "issues": [],
+      "file": "qc\\qa_shots\\s10_mid.jpg"
+    },
+    {
+      "shotId": 10,
+      "label": "lamp_switch",
+      "phase": "end",
+      "t": 52.25,
+      "mode": "threejs_3d",
+      "hash": "a77627a22c1b",
+      "motionOk": true,
+      "actorCount": 1,
+      "issueCount": 0,
+      "criticalCount": 0,
+      "captionText": "",
+      "issues": [],
+      "file": "qc\\qa_shots\\s10_end.jpg"
+    },
+    {
+      "shotId": 11,
+      "label": "lamp_flash_ext",
+      "phase": "start",
+      "t": 52.75,
+      "mode": "threejs_3d",
+      "hash": "b5186244d327",
+      "motionOk": true,
+      "actorCount": 1,
+      "issueCount": 3,
+      "criticalCount": 2,
+      "captionText": "DUSK. THE LIGHT IS ON.",
+      "issues": [
+        {
+          "type": "hud_or_caption_overlap",
+          "severity": "critical",
+          "target": "hud x caption-bar",
+          "metric": {
+            "a": [
+              48,
+              175,
+              467.09,
+              403.55
+            ],
+            "b": [
+              194.69,
+              175,
+              885.3,
+              261.44
+            ]
+          },
+          "message": "Overlay \"hud\" overlaps \"caption-bar\" at t=52.75s.",
+          "whatToChange": "Adjust vertical offset of #hud or #caption-bar inside 9:16 safe zones."
+        },
+        {
+          "type": "floating_character",
+          "severity": "critical",
+          "target": "extKeeper",
+          "metric": {
+            "minY": 1.15,
+            "surfaceY": 0.79,
+            "deltaY": 0.36,
+            "surface": "pierDeck"
+          },
+          "message": "\"extKeeper\" floats +0.360 above \"pierDeck\" (y=0.79) at t=52.75s.",
+          "whatToChange": "Anchor extKeeper.position.y to SURFACES.pierDeck (0.79) with feet-pivoted geometry (translate(0, h/2, 0))."
+        },
+        {
+          "type": "floating_character",
+          "severity": "major",
+          "target": "extKeeper.shadow",
+          "metric": {
+            "sVisible": true,
+            "shadowY": 1.17,
+            "surfaceY": 0.79,
+            "sDy": 0.38,
+            "sDistXZ": 0
+          },
+          "message": "Contact shadow for \"extKeeper\" is hidden or detached from \"pierDeck\".",
+          "whatToChange": "Parent contact shadow to extKeeper feet group at local y=0.015 (depthWrite: false)."
+        }
+      ],
+      "file": "qc\\qa_shots\\s11_start.jpg"
+    },
+    {
+      "shotId": 11,
+      "label": "lamp_flash_ext",
+      "phase": "mid",
+      "t": 54.35,
+      "mode": "threejs_3d",
+      "hash": "1a9191f8e187",
+      "motionOk": true,
+      "actorCount": 1,
+      "issueCount": 3,
+      "criticalCount": 2,
+      "captionText": "DUSK. THE LIGHT IS ON.",
+      "issues": [
+        {
+          "type": "hud_or_caption_overlap",
+          "severity": "critical",
+          "target": "hud x caption-bar",
+          "metric": {
+            "a": [
+              48,
+              175,
+              467.09,
+              403.55
+            ],
+            "b": [
+              194.69,
+              175,
+              885.3,
+              261.44
+            ]
+          },
+          "message": "Overlay \"hud\" overlaps \"caption-bar\" at t=54.35s.",
+          "whatToChange": "Adjust vertical offset of #hud or #caption-bar inside 9:16 safe zones."
+        },
+        {
+          "type": "floating_character",
+          "severity": "critical",
+          "target": "extKeeper",
+          "metric": {
+            "minY": 1.15,
+            "surfaceY": 0.79,
+            "deltaY": 0.36,
+            "surface": "pierDeck"
+          },
+          "message": "\"extKeeper\" floats +0.360 above \"pierDeck\" (y=0.79) at t=54.35s.",
+          "whatToChange": "Anchor extKeeper.position.y to SURFACES.pierDeck (0.79) with feet-pivoted geometry (translate(0, h/2, 0))."
+        },
+        {
+          "type": "floating_character",
+          "severity": "major",
+          "target": "extKeeper.shadow",
+          "metric": {
+            "sVisible": true,
+            "shadowY": 1.17,
+            "surfaceY": 0.79,
+            "sDy": 0.38,
+            "sDistXZ": 0
+          },
+          "message": "Contact shadow for \"extKeeper\" is hidden or detached from \"pierDeck\".",
+          "whatToChange": "Parent contact shadow to extKeeper feet group at local y=0.015 (depthWrite: false)."
+        }
+      ],
+      "file": "qc\\qa_shots\\s11_mid.jpg"
+    },
+    {
+      "shotId": 11,
+      "label": "lamp_flash_ext",
+      "phase": "end",
+      "t": 55.95,
+      "mode": "threejs_3d",
+      "hash": "d99cacddd880",
+      "motionOk": true,
+      "actorCount": 1,
+      "issueCount": 2,
+      "criticalCount": 1,
+      "captionText": "",
+      "issues": [
+        {
+          "type": "floating_character",
+          "severity": "critical",
+          "target": "extKeeper",
+          "metric": {
+            "minY": 1.15,
+            "surfaceY": 0.79,
+            "deltaY": 0.36,
+            "surface": "pierDeck"
+          },
+          "message": "\"extKeeper\" floats +0.360 above \"pierDeck\" (y=0.79) at t=55.95s.",
+          "whatToChange": "Anchor extKeeper.position.y to SURFACES.pierDeck (0.79) with feet-pivoted geometry (translate(0, h/2, 0))."
+        },
+        {
+          "type": "floating_character",
+          "severity": "major",
+          "target": "extKeeper.shadow",
+          "metric": {
+            "sVisible": true,
+            "shadowY": 1.17,
+            "surfaceY": 0.79,
+            "sDy": 0.38,
+            "sDistXZ": 0
+          },
+          "message": "Contact shadow for \"extKeeper\" is hidden or detached from \"pierDeck\".",
+          "whatToChange": "Parent contact shadow to extKeeper feet group at local y=0.015 (depthWrite: false)."
+        }
+      ],
+      "file": "qc\\qa_shots\\s11_end.jpg"
+    },
+    {
+      "shotId": 12,
+      "label": "desk_logbook",
+      "phase": "start",
+      "t": 56.45,
+      "mode": "threejs_3d",
+      "hash": "966d404d86e6",
+      "motionOk": true,
+      "actorCount": 2,
+      "issueCount": 1,
+      "criticalCount": 1,
+      "captionText": "YOU WRITE IT DOWN.",
+      "issues": [
+        {
+          "type": "hud_or_caption_overlap",
+          "severity": "critical",
+          "target": "hud x caption-bar",
+          "metric": {
+            "a": [
+              48,
+              175,
+              467.09,
+              403.55
+            ],
+            "b": [
+              236.06,
+              175,
+              843.94,
+              261.44
+            ]
+          },
+          "message": "Overlay \"hud\" overlaps \"caption-bar\" at t=56.45s.",
+          "whatToChange": "Adjust vertical offset of #hud or #caption-bar inside 9:16 safe zones."
+        }
+      ],
+      "file": "qc\\qa_shots\\s12_start.jpg"
+    },
+    {
+      "shotId": 12,
+      "label": "desk_logbook",
+      "phase": "mid",
+      "t": 58.45,
+      "mode": "threejs_3d",
+      "hash": "0ce4f1ee79f0",
+      "motionOk": true,
+      "actorCount": 2,
+      "issueCount": 1,
+      "criticalCount": 1,
+      "captionText": "LIKE HARLAN DID. EVERY NIGHT.",
+      "issues": [
+        {
+          "type": "hud_or_caption_overlap",
+          "severity": "critical",
+          "target": "hud x caption-bar",
+          "metric": {
+            "a": [
+              48,
+              175,
+              467.09,
+              403.55
+            ],
+            "b": [
+              85.84,
+              175,
+              994.16,
+              261.44
+            ]
+          },
+          "message": "Overlay \"hud\" overlaps \"caption-bar\" at t=58.45s.",
+          "whatToChange": "Adjust vertical offset of #hud or #caption-bar inside 9:16 safe zones."
+        }
+      ],
+      "file": "qc\\qa_shots\\s12_mid.jpg"
+    },
+    {
+      "shotId": 12,
+      "label": "desk_logbook",
+      "phase": "end",
+      "t": 60.45,
+      "mode": "threejs_3d",
+      "hash": "34d90818e003",
+      "motionOk": true,
+      "actorCount": 2,
+      "issueCount": 0,
+      "criticalCount": 0,
+      "captionText": "",
+      "issues": [],
+      "file": "qc\\qa_shots\\s12_end.jpg"
+    },
+    {
+      "shotId": 13,
+      "label": "clock_3am",
+      "phase": "start",
+      "t": 60.95,
+      "mode": "threejs_3d",
+      "hash": "553f2504472e",
+      "motionOk": true,
+      "actorCount": 0,
+      "issueCount": 0,
+      "criticalCount": 0,
+      "captionText": "",
+      "issues": [],
+      "file": "qc\\qa_shots\\s13_start.jpg"
+    },
+    {
+      "shotId": 13,
+      "label": "clock_3am",
+      "phase": "mid",
+      "t": 62.35,
+      "mode": "threejs_3d",
+      "hash": "d739a12580b1",
+      "motionOk": true,
+      "actorCount": 0,
+      "issueCount": 1,
+      "criticalCount": 1,
+      "captionText": "THREE O'CLOCK.",
+      "issues": [
+        {
+          "type": "hud_or_caption_overlap",
+          "severity": "critical",
+          "target": "hud x caption-bar",
+          "metric": {
+            "a": [
+              48,
+              175,
+              467.09,
+              403.55
+            ],
+            "b": [
+              292.19,
+              175,
+              787.8,
+              261.44
+            ]
+          },
+          "message": "Overlay \"hud\" overlaps \"caption-bar\" at t=62.35s.",
+          "whatToChange": "Adjust vertical offset of #hud or #caption-bar inside 9:16 safe zones."
+        }
+      ],
+      "file": "qc\\qa_shots\\s13_mid.jpg"
+    },
+    {
+      "shotId": 13,
+      "label": "clock_3am",
+      "phase": "end",
+      "t": 63.75,
+      "mode": "threejs_3d",
+      "hash": "505cb4f2209e",
+      "motionOk": true,
+      "actorCount": 0,
+      "issueCount": 0,
+      "criticalCount": 0,
+      "captionText": "",
+      "issues": [],
+      "file": "qc\\qa_shots\\s13_end.jpg"
+    },
+    {
+      "shotId": 14,
+      "label": "radio_mayday",
+      "phase": "start",
+      "t": 64.25,
+      "mode": "threejs_3d",
+      "hash": "2e06c5ca833b",
+      "motionOk": true,
+      "actorCount": 1,
+      "issueCount": 0,
+      "criticalCount": 0,
+      "captionText": "",
+      "issues": [],
+      "file": "qc\\qa_shots\\s14_start.jpg"
+    },
+    {
+      "shotId": 14,
+      "label": "radio_mayday",
+      "phase": "mid",
+      "t": 67.5,
+      "mode": "threejs_3d",
+      "hash": "6c1b37ef80f5",
+      "motionOk": true,
+      "actorCount": 1,
+      "issueCount": 1,
+      "criticalCount": 1,
+      "captionText": "VESSEL MARIGOLD.",
+      "issues": [
+        {
+          "type": "hud_or_caption_overlap",
+          "severity": "critical",
+          "target": "hud x caption-bar",
+          "metric": {
+            "a": [
+              48,
+              175,
+              467.09,
+              403.55
+            ],
+            "b": [
+              256.39,
+              175,
+              823.59,
+              261.44
+            ]
+          },
+          "message": "Overlay \"hud\" overlaps \"caption-bar\" at t=67.50s.",
+          "whatToChange": "Adjust vertical offset of #hud or #caption-bar inside 9:16 safe zones."
+        }
+      ],
+      "file": "qc\\qa_shots\\s14_mid.jpg"
+    },
+    {
+      "shotId": 14,
+      "label": "radio_mayday",
+      "phase": "end",
+      "t": 70.75,
+      "mode": "threejs_3d",
+      "hash": "7f38d9e48058",
+      "motionOk": true,
+      "actorCount": 1,
+      "issueCount": 1,
+      "criticalCount": 1,
+      "captionText": "CAN'T SEE YOUR LIGHT!",
+      "issues": [
+        {
+          "type": "hud_or_caption_overlap",
+          "severity": "critical",
+          "target": "hud x caption-bar",
+          "metric": {
+            "a": [
+              48,
+              175,
+              467.09,
+              403.55
+            ],
+            "b": [
+              198.61,
+              175,
+              881.39,
+              261.44
+            ]
+          },
+          "message": "Overlay \"hud\" overlaps \"caption-bar\" at t=70.75s.",
+          "whatToChange": "Adjust vertical offset of #hud or #caption-bar inside 9:16 safe zones."
+        }
+      ],
+      "file": "qc\\qa_shots\\s14_end.jpg"
+    },
+    {
+      "shotId": 15,
+      "label": "ext_no_boat",
+      "phase": "start",
+      "t": 71.25,
+      "mode": "threejs_3d",
+      "hash": "ac5d43bc2098",
+      "motionOk": true,
+      "actorCount": 0,
+      "issueCount": 0,
+      "criticalCount": 0,
+      "captionText": "",
+      "issues": [],
+      "file": "qc\\qa_shots\\s15_start.jpg"
+    },
+    {
+      "shotId": 15,
+      "label": "ext_no_boat",
+      "phase": "mid",
+      "t": 73.31,
+      "mode": "threejs_3d",
+      "hash": "50ed7a22c998",
+      "motionOk": true,
+      "actorCount": 0,
+      "issueCount": 1,
+      "criticalCount": 1,
+      "captionText": "AND THERE IS NO BOAT OUT THERE.",
+      "issues": [
+        {
+          "type": "hud_or_caption_overlap",
+          "severity": "critical",
+          "target": "hud x caption-bar",
+          "metric": {
+            "a": [
+              48,
+              175,
+              467.09,
+              403.55
+            ],
+            "b": [
+              50,
+              175,
+              1030,
+              313.88
+            ]
+          },
+          "message": "Overlay \"hud\" overlaps \"caption-bar\" at t=73.31s.",
+          "whatToChange": "Adjust vertical offset of #hud or #caption-bar inside 9:16 safe zones."
+        }
+      ],
+      "file": "qc\\qa_shots\\s15_mid.jpg"
+    },
+    {
+      "shotId": 15,
+      "label": "ext_no_boat",
+      "phase": "end",
+      "t": 75.38,
+      "mode": "threejs_3d",
+      "hash": "29047269d087",
+      "motionOk": true,
+      "actorCount": 0,
+      "issueCount": 1,
+      "criticalCount": 1,
+      "captionText": "AND THERE IS NO BOAT OUT THERE.",
+      "issues": [
+        {
+          "type": "hud_or_caption_overlap",
+          "severity": "critical",
+          "target": "hud x caption-bar",
+          "metric": {
+            "a": [
+              48,
+              175,
+              467.09,
+              403.55
+            ],
+            "b": [
+              50,
+              175,
+              1030,
+              313.88
+            ]
+          },
+          "message": "Overlay \"hud\" overlaps \"caption-bar\" at t=75.38s.",
+          "whatToChange": "Adjust vertical offset of #hud or #caption-bar inside 9:16 safe zones."
+        }
+      ],
+      "file": "qc\\qa_shots\\s15_end.jpg"
+    },
+    {
+      "shotId": 16,
+      "label": "desk_radio_plea",
+      "phase": "start",
+      "t": 75.88,
+      "mode": "threejs_3d",
+      "hash": "3efe8071c318",
+      "motionOk": true,
+      "actorCount": 2,
+      "issueCount": 0,
+      "criticalCount": 0,
+      "captionText": "",
+      "issues": [],
+      "file": "qc\\qa_shots\\s16_start.jpg"
+    },
+    {
+      "shotId": 16,
+      "label": "desk_radio_plea",
+      "phase": "mid",
+      "t": 82.22,
+      "mode": "threejs_3d",
+      "hash": "6c4ea9499e93",
+      "motionOk": true,
+      "actorCount": 2,
+      "issueCount": 0,
+      "criticalCount": 0,
+      "captionText": "",
+      "issues": [],
+      "file": "qc\\qa_shots\\s16_mid.jpg"
+    },
+    {
+      "shotId": 16,
+      "label": "desk_radio_plea",
+      "phase": "end",
+      "t": 88.55,
+      "mode": "threejs_3d",
+      "hash": "7f045978772f",
+      "motionOk": true,
+      "actorCount": 2,
+      "issueCount": 0,
+      "criticalCount": 0,
+      "captionText": "",
+      "issues": [],
+      "file": "qc\\qa_shots\\s16_end.jpg"
+    },
+    {
+      "shotId": 17,
+      "label": "choice_modal",
+      "phase": "start",
+      "t": 89.05,
+      "mode": "threejs_3d",
+      "hash": "ded144f263cb",
+      "motionOk": true,
+      "actorCount": 2,
+      "issueCount": 0,
+      "criticalCount": 0,
+      "captionText": "THE CALL STARTED AT 3:00 AM.",
+      "issues": [],
+      "file": "qc\\qa_shots\\s17_start.jpg"
+    },
+    {
+      "shotId": 17,
+      "label": "choice_modal",
+      "phase": "mid",
+      "t": 92.5,
+      "mode": "threejs_3d",
+      "hash": "13ee042b210d",
+      "motionOk": true,
+      "actorCount": 2,
+      "issueCount": 0,
+      "criticalCount": 0,
+      "captionText": "DO YOU ANSWER?",
+      "issues": [],
+      "file": "qc\\qa_shots\\s17_mid.jpg"
+    },
+    {
+      "shotId": 17,
+      "label": "choice_modal",
+      "phase": "end",
+      "t": 95.95,
+      "mode": "threejs_3d",
+      "hash": "2e5166939323",
+      "motionOk": true,
+      "actorCount": 2,
+      "issueCount": 0,
+      "criticalCount": 0,
+      "captionText": "",
+      "issues": [],
+      "file": "qc\\qa_shots\\s17_end.jpg"
+    }
+  ]
+}

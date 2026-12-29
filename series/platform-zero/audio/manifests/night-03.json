@@ -1,0 +1,26 @@
+{
+  "episode": "night-03",
+  "title": "The Passenger List",
+  "branch": "A",
+  "branch_note": "Night 2 Branch A canon opening (Answer the intercom). Branch B (wet footprints & brass filing key) stays modular for swap.",
+  "model_base": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+  "narrator_atempo": 1.32,
+  "dialogue": [
+    { "id": "n3-nar-001",  "character": "narrator",    "emotion": "calm",        "delivery": "crisp_hook",          "fx": "none",     "text": "Night three. You chose to answer the intercom.", "output": "narrator/n3-nar-001.wav" },
+    { "id": "n3-june-001", "character": "little-girl", "emotion": "innocent",    "delivery": "soft_whisper",        "fx": "intercom", "text": "Look for the names they erased.", "output": "little-girl/n3-june-001.wav" },
+    { "id": "n3-nar-002",  "character": "narrator",    "emotion": "tense",       "delivery": "controlled",          "fx": "none",     "text": "Before you can respond, a locked filing drawer clicks open by itself.", "output": "narrator/n3-nar-002.wav" },
+    { "id": "n3-nar-003",  "character": "narrator",    "emotion": "dread",       "delivery": "measured",            "fx": "none",     "text": "By the third night, you stop believing this is a railway station.", "output": "narrator/n3-nar-003.wav" },
+    { "id": "n3-nar-004",  "character": "narrator",    "emotion": "curious",     "delivery": "steady_brisk",        "fx": "none",     "text": "Inside the open drawer sits a passenger manifest from nineteen ninety-eight.", "output": "narrator/n3-nar-004.wav" },
+    { "id": "n3-nar-005",  "character": "narrator",    "emotion": "uneasy",      "delivery": "tight",               "fx": "none",     "text": "Seven names. Every one of them marked missing.", "output": "narrator/n3-nar-005.wav" },
+    { "id": "n3-nar-006",  "character": "narrator",    "emotion": "tense",       "delivery": "measured",            "fx": "none",     "text": "You recognise none of them. Until the last page.", "output": "narrator/n3-nar-006.wav" },
+    { "id": "n3-nar-007",  "character": "narrator",    "emotion": "quiet_dread", "delivery": "controlled",          "fx": "none",     "text": "A small note sits written in the margin. Passenger seven was travelling with her brother.", "output": "narrator/n3-nar-007.wav" },
+    { "id": "n3-nar-008",  "character": "narrator",    "emotion": "somber",      "delivery": "sharp_reveal",        "fx": "none",     "text": "The name beside it is June Vale. Your sister.", "output": "narrator/n3-nar-008.wav" },
+    { "id": "n3-nar-009",  "character": "narrator",    "emotion": "somber",      "delivery": "intimate_controlled", "fx": "none",     "text": "The girl who disappeared when you were three.", "output": "narrator/n3-nar-009.wav" },
+    { "id": "n3-nar-010",  "character": "narrator",    "emotion": "tense",       "delivery": "crisp_beat",          "fx": "none",     "text": "You stare at the page. Then the station clock stops. Twelve-sixteen.", "output": "narrator/n3-nar-010.wav" },
+    { "id": "n3-nar-011",  "character": "narrator",    "emotion": "uneasy",      "delivery": "measured",            "fx": "none",     "text": "A monitor switches on by itself. It shows the train interior.", "output": "narrator/n3-nar-011.wav" },
+    { "id": "n3-nar-012",  "character": "narrator",    "emotion": "haunting",    "delivery": "still",               "fx": "none",     "text": "The little girl is sitting by the window. Still eight years old.", "output": "narrator/n3-nar-012.wav" },
+    { "id": "n3-nar-013",  "character": "narrator",    "emotion": "dread",       "delivery": "quiet",               "fx": "none",     "text": "Beside her is an empty seat.", "output": "narrator/n3-nar-013.wav" },
+    { "id": "n3-nar-014",  "character": "narrator",    "emotion": "tense",       "delivery": "slow_reveal",         "fx": "none",     "text": "And taped to the glass is a photograph.", "output": "narrator/n3-nar-014.wav" },
+    { "id": "n3-nar-015",  "character": "narrator",    "emotion": "shock",       "delivery": "cold_whisper_drop",   "fx": "none",     "text": "A photograph of you. Taken yesterday.", "output": "narrator/n3-nar-015.wav" }
+  ]
+}
