@@ -1,0 +1,50 @@
+{
+  "b01": {
+    "ref_sha256": "f0558d5b5b11",
+    "seed": 2100,
+    "temp": 0.78,
+    "dur_s": 5.04,
+    "sr": 24000,
+    "text": "You kept the trapdoor bolted. You fired your last flare into the night."
+  },
+  "b02": {
+    "ref_sha256": "f0558d5b5b11",
+    "seed": 2117,
+    "temp": 0.88,
+    "dur_s": 5.68,
+    "sr": 24000,
+    "text": "The knocking stopped. Two seconds later\u2014a second red flare shot up from the trees."
+  },
+  "b04": {
+    "ref_sha256": "f0558d5b5b11",
+    "seed": 2151,
+    "temp": 0.78,
+    "dur_s": 5.44,
+    "sr": 24000,
+    "text": "Dawn comes thick with red ash. Flare slot's empty. Zero left."
+  },
+  "b05": {
+    "ref_sha256": "f0558d5b5b11",
+    "seed": 2168,
+    "temp": 0.78,
+    "dur_s": 7.12,
+    "sr": 24000,
+    "text": "You check the trapdoor. Fresh scratches line the seam\u2014and the bolt screws are half turned out."
+  },
+  "b06": {
+    "ref_sha256": "f0558d5b5b11",
+    "seed": 2185,
+    "temp": 0.78,
+    "dur_s": 7.6,
+    "sr": 24000,
+    "text": "Down at the base of your stairs sits a spent flare shell. Scrawled in chalk: Day Two."
+  },
+  "b09": {
+    "ref_sha256": "f0558d5b5b11",
+    "seed": 2236,
+    "temp": 0.78,
+    "dur_s": 5.84,
+    "sr": 24000,
+    "text": "On your catwalk rail sits a brand-new flare. One of one. Still smoking."
+  }
+}

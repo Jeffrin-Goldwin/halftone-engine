@@ -1,0 +1,259 @@
+{
+  "providerId": "recorded-blind-review-ashline-d1-v4",
+  "reviewedSource": "Recorded post-fix independent Critic 1 (Spatial & Art: 92.86/100 PASS) and Blind Critic 2 (Zero-Hint Alignment: 93.00/100 PASS) inspection of series/ashline/episodes/day1/qc/qa_grid_mid_1.jpg and refreshed qc/qa_shots/s01..s14_{start,mid,end}.jpg (NOT live Gemini Vision VLM)",
+  "reviewedAt": "2026-12-29T20:21:00+05:30",
+  "scenes": {
+    "ASHLINE_DAY_01_V4_S01_VALLEY_SUNSET_OPEN": {
+      "sceneId": "ASHLINE_DAY_01_V4_S01_VALLEY_SUNSET_OPEN",
+      "framePaths": [],
+      "providerId": "recorded-blind-review-ashline-d1-v4",
+      "modelConfidence": 0.94,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 94, "notes": "Sunset vista establishes Tower 1, distant lit Tower 2, sagging copper wire, and ASHLINE title clearly." },
+        "storyboardVsVisual": { "aligned": true, "score": 93, "notes": "3D halftone ridges, grounded footing mound, wheeling birds clear of title, continuous copper wire." },
+        "narrationVsVisual": { "aligned": true, "score": 94, "notes": "Clean opening hook for 'Nobody mentioned Tower Two.' Zero forbidden reveals." }
+      },
+      "defects": [],
+      "observedCharacters": [],
+      "observedActions": ["valley_sunset_open"],
+      "observedProps": ["tower_one", "tower_two", "copper_wire"],
+      "observedEnvironment": "ashline_lookout",
+      "observedEmotion": "ominous",
+      "cached": false
+    },
+    "ASHLINE_DAY_01_V4_S02_RADIO_INTRO_MARGO": {
+      "sceneId": "ASHLINE_DAY_01_V4_S02_RADIO_INTRO_MARGO",
+      "framePaths": [],
+      "providerId": "recorded-blind-review-ashline-d1-v4",
+      "modelConfidence": 0.95,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 94, "notes": "Warm 4-pane window bay plants CH 2 radio, steaming mug, intact wire, and FLARE 1/1." },
+        "storyboardVsVisual": { "aligned": true, "score": 95, "notes": "Connected coiled cord, docked handset on side clip, upright flare flush on sill, contact shadows." },
+        "narrationVsVisual": { "aligned": true, "score": 93, "notes": "Direct match for Margo's tired warm welcome and old coffee pot." }
+      },
+      "defects": [],
+      "observedCharacters": [],
+      "observedActions": ["radio_intro_margo"],
+      "observedProps": ["radio", "mug", "flare_tube", "tower_two"],
+      "observedEnvironment": "ashline_lookout",
+      "observedEmotion": "calm",
+      "cached": false
+    },
+    "ASHLINE_DAY_01_V4_S03_FIREFINDER_RULE1": {
+      "sceneId": "ASHLINE_DAY_01_V4_S03_FIREFINDER_RULE1",
+      "framePaths": [],
+      "providerId": "recorded-blind-review-ashline-d1-v4",
+      "modelConfidence": 0.92,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 91, "notes": "Top-down Osborne Fire Finder tracks pulsing Tower 2 dot at true 247 deg WSW." },
+        "storyboardVsVisual": { "aligned": true, "score": 90, "notes": "All cardinals N/E/S/W, full unclipped 240 deg, brass vernier knob, separated BRG 247 pill and SHOSHONE QUAD plaque." },
+        "narrationVsVisual": { "aligned": true, "score": 91, "notes": "Clearly demonstrates Rule 1: log every light on the ridge." }
+      },
+      "defects": [],
+      "observedCharacters": ["ranger_hand"],
+      "observedActions": ["firefinder_rule1"],
+      "observedProps": ["firefinder"],
+      "observedEnvironment": "ashline_lookout",
+      "observedEmotion": "serious",
+      "cached": false
+    },
+    "ASHLINE_DAY_01_V4_S04_TRAPDOOR_RULE2": {
+      "sceneId": "ASHLINE_DAY_01_V4_S04_TRAPDOOR_RULE2",
+      "framePaths": [],
+      "providerId": "recorded-blind-review-ashline-d1-v4",
+      "modelConfidence": 0.95,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 95, "notes": "Unambiguous high-angle wooden cabin floor with baseboard, sunset shaft, boots, and bolted hatch." },
+        "storyboardVsVisual": { "aligned": true, "score": 94, "notes": "Seamless curved sleeve above caption safe zone, clear bolt slide across seam, lifted LOCKED stamp." },
+        "narrationVsVisual": { "aligned": true, "score": 95, "notes": "Instant literal match for Rule 2: never open the trapdoor." }
+      },
+      "defects": [],
+      "observedCharacters": ["ranger_hand"],
+      "observedActions": ["trapdoor_rule2"],
+      "observedProps": ["trapdoor", "iron_bolt"],
+      "observedEnvironment": "ashline_lookout",
+      "observedEmotion": "ominous",
+      "cached": false
+    },
+    "ASHLINE_DAY_01_V4_S05_DUSK_WIRE_SHOT": {
+      "sceneId": "ASHLINE_DAY_01_V4_S05_DUSK_WIRE_SHOT",
+      "framePaths": [],
+      "providerId": "recorded-blind-review-ashline-d1-v4",
+      "modelConfidence": 0.93,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 93, "notes": "Exterior dusk catwalk visually connects lit Tower 2 to dual cyan pin insulators and right wire span." },
+        "storyboardVsVisual": { "aligned": true, "score": 91, "notes": "Firewatch crimson dusk palette, rim-lit foreground rail, knee-braced utility pole." },
+        "narrationVsVisual": { "aligned": true, "score": 93, "notes": "Literal setup for single copper backup wire before s08 snap." }
+      },
+      "defects": [],
+      "observedCharacters": [],
+      "observedActions": ["dusk_wire_shot"],
+      "observedProps": ["copper_wire", "tower_two", "utility_pole"],
+      "observedEnvironment": "ashline_lookout",
+      "observedEmotion": "calm",
+      "cached": false
+    },
+    "ASHLINE_DAY_01_V4_S06_RITUAL_MONTAGE": {
+      "sceneId": "ASHLINE_DAY_01_V4_S06_RITUAL_MONTAGE",
+      "framePaths": [],
+      "providerId": "recorded-blind-review-ashline-d1-v4",
+      "modelConfidence": 0.91,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 90, "notes": "3-cut dusk ritual shows shutters down + CLUNK!, spiral log 247 deg pencil write, brass storm lantern CLICK!." },
+        "storyboardVsVisual": { "aligned": true, "score": 92, "notes": "4-pane window continuity, s02 sill silhouettes restored, teal mug on coaster, natural mirrored switch finger, no rain streaks." },
+        "narrationVsVisual": { "aligned": true, "score": 90, "notes": "All three narrated ritual beats visually proved with crisp hand agency." }
+      },
+      "defects": [],
+      "observedCharacters": ["ranger_hand"],
+      "observedActions": ["ritual_montage"],
+      "observedProps": ["shutters", "watch_log", "brass_lantern"],
+      "observedEnvironment": "ashline_lookout",
+      "observedEmotion": "calm",
+      "cached": false
+    },
+    "ASHLINE_DAY_01_V4_S07_RITUAL_LAMP_SIGNAL": {
+      "sceneId": "ASHLINE_DAY_01_V4_S07_RITUAL_LAMP_SIGNAL",
+      "framePaths": [],
+      "providerId": "recorded-blind-review-ashline-d1-v4",
+      "modelConfidence": 0.91,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 90, "notes": "Starry 11:48 PM goodnight beat with glowing Tower 2 double-blink and live dual-cone flashlight." },
+        "storyboardVsVisual": { "aligned": true, "score": 91, "notes": "Tower 2 firmly grounded on rim-lit night ridge with wire, opaque s02 sill silhouettes with rim bounce." },
+        "narrationVsVisual": { "aligned": true, "score": 90, "notes": "Matches Margo's quiet bedtime sign-off cleanly; zero forbidden reveals." }
+      },
+      "defects": [],
+      "observedCharacters": ["ranger_hand"],
+      "observedActions": ["ritual_lamp_signal"],
+      "observedProps": ["flashlight", "tower_two", "copper_wire"],
+      "observedEnvironment": "ashline_lookout",
+      "observedEmotion": "calm",
+      "cached": false
+    },
+    "ASHLINE_DAY_01_V4_S08_ANOMALY_WIRE_SNAP": {
+      "sceneId": "ASHLINE_DAY_01_V4_S08_ANOMALY_WIRE_SNAP",
+      "framePaths": [],
+      "providerId": "recorded-blind-review-ashline-d1-v4",
+      "modelConfidence": 0.92,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 91, "notes": "Sparking left insulator -> 5f coral SNAP! flash -> thin curving whipping copper wire matching s05 pole." },
+        "storyboardVsVisual": { "aligned": true, "score": 91, "notes": "Both cyan insulators clearly visible, right wire intact, laser line and spider-spark eliminated." },
+        "narrationVsVisual": { "aligned": true, "score": 91, "notes": "Instant inciting-incident match for 'Something sparks. The copper wire whips loose.'" }
+      },
+      "defects": [],
+      "observedCharacters": [],
+      "observedActions": ["anomaly_wire_snap"],
+      "observedProps": ["copper_wire", "utility_pole"],
+      "observedEnvironment": "ashline_lookout",
+      "observedEmotion": "tense",
+      "cached": false
+    },
+    "ASHLINE_DAY_01_V4_S09_ANOMALY_CUT_CLOSEUP": {
+      "sceneId": "ASHLINE_DAY_01_V4_S09_ANOMALY_CUT_CLOSEUP",
+      "framePaths": [],
+      "providerId": "recorded-blind-review-ashline-d1-v4",
+      "modelConfidence": 0.96,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 96, "notes": "Macro forensic proof of clean diagonal cut matching upper-right wire orientation." },
+        "storyboardVsVisual": { "aligned": true, "score": 95, "notes": "Thin dangling copper wire, gloved hand behind tip, crisp 45 deg SHEAR CUT circular magnifier inset." },
+        "narrationVsVisual": { "aligned": true, "score": 96, "notes": "Unmistakable literal proof for 'Not burned. Cut clean through.'" }
+      },
+      "defects": [],
+      "observedCharacters": ["ranger_hand"],
+      "observedActions": ["anomaly_cut_closeup"],
+      "observedProps": ["copper_wire"],
+      "observedEnvironment": "ashline_lookout",
+      "observedEmotion": "dread",
+      "cached": false
+    },
+    "ASHLINE_DAY_01_V4_S10_ANOMALY_TOWER2_SPLIT": {
+      "sceneId": "ASHLINE_DAY_01_V4_S10_ANOMALY_TOWER2_SPLIT",
+      "framePaths": [],
+      "providerId": "recorded-blind-review-ashline-d1-v4",
+      "modelConfidence": 0.93,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 93, "notes": "Rubber figure-8 binocular POV snaps to stacked LIT vs DEAD split with CONDEMNED 1998 loupe." },
+        "storyboardVsVisual": { "aligned": true, "score": 92, "notes": "Offscreen destination-out mask removes overlap artifacts; grounded dark ridge under bottom Tower 2; HUD clock hidden." },
+        "narrationVsVisual": { "aligned": true, "score": 93, "notes": "Elite twist payoff legible completely on mute." }
+      },
+      "defects": [],
+      "observedCharacters": ["ranger_hand"],
+      "observedActions": ["anomaly_tower2_split"],
+      "observedProps": ["binoculars", "tower_two"],
+      "observedEnvironment": "ashline_lookout",
+      "observedEmotion": "quiet_dread",
+      "cached": false
+    },
+    "ASHLINE_DAY_01_V4_S11_DEAD_AIR_CLANG": {
+      "sceneId": "ASHLINE_DAY_01_V4_S11_DEAD_AIR_CLANG",
+      "framePaths": [],
+      "providerId": "recorded-blind-review-ashline-d1-v4",
+      "modelConfidence": 0.95,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 95, "notes": "Deliberate pure-silence beat shattered by metallic CLANG. impact lines." },
+        "storyboardVsVisual": { "aligned": true, "score": 93, "notes": "Moonlit cabin floor, wispy smoke & orange seam underglow, CLANG. routed clear of pull ring and bolt." },
+        "narrationVsVisual": { "aligned": true, "score": 96, "notes": "Powerful tension escalation from stillness into immediate threat." }
+      },
+      "defects": [],
+      "observedCharacters": [],
+      "observedActions": ["dead_air_clang"],
+      "observedProps": ["trapdoor", "iron_bolt"],
+      "observedEnvironment": "ashline_lookout",
+      "observedEmotion": "quiet_dread",
+      "cached": false
+    },
+    "ASHLINE_DAY_01_V4_S12_MARGO_CLOSE_TWIST": {
+      "sceneId": "ASHLINE_DAY_01_V4_S12_MARGO_CLOSE_TWIST",
+      "framePaths": [],
+      "providerId": "recorded-blind-review-ashline-d1-v4",
+      "modelConfidence": 0.95,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 95, "notes": "Urgent Dutch-tilted push-in with NO STATIC · CLOSE radio badge flipping live wave to flatline." },
+        "storyboardVsVisual": { "aligned": true, "score": 95, "notes": "Crisp badge padding (zero overflow), rising ember flecks, wispy seam smoke, clear caption spacing." },
+        "narrationVsVisual": { "aligned": true, "score": 95, "notes": "Instant close-proximity twist match with dry urgent ElevenLabs Margo take." }
+      },
+      "defects": [],
+      "observedCharacters": [],
+      "observedActions": ["margo_close_twist"],
+      "observedProps": ["trapdoor", "comms_badge"],
+      "observedEnvironment": "ashline_lookout",
+      "observedEmotion": "urgent",
+      "cached": false
+    },
+    "ASHLINE_DAY_01_V4_S13_NARRATED_DILEMMA": {
+      "sceneId": "ASHLINE_DAY_01_V4_S13_NARRATED_DILEMMA",
+      "framePaths": [],
+      "providerId": "recorded-blind-review-ashline-d1-v4",
+      "modelConfidence": 0.94,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 94, "notes": "Stepped-back boots, smoking locked hatch, and glowing red FLARE 1/1 held clearly beside bolt." },
+        "storyboardVsVisual": { "aligned": true, "score": 93, "notes": "Every digit of FLARE 1/1 fully unobstructed, forearm clears caption bar, wispy smoke escalation." },
+        "narrationVsVisual": { "aligned": true, "score": 94, "notes": "Tightly seals the Day 1 dilemma right before the choice modal." }
+      },
+      "defects": [],
+      "observedCharacters": ["ranger_hand"],
+      "observedActions": ["narrated_dilemma"],
+      "observedProps": ["trapdoor", "flare_tube"],
+      "observedEnvironment": "ashline_lookout",
+      "observedEmotion": "dread",
+      "cached": false
+    },
+    "ASHLINE_DAY_01_V4_S14_CHOICE_MODAL": {
+      "sceneId": "ASHLINE_DAY_01_V4_S14_CHOICE_MODAL",
+      "framePaths": [],
+      "providerId": "recorded-blind-review-ashline-d1-v4",
+      "modelConfidence": 0.96,
+      "threeWay": {
+        "narrationVsStoryboard": { "aligned": true, "score": 96, "notes": "High-stakes binary A/B comic modal passing Mutual Motive Test with explicit cost badges." },
+        "storyboardVsVisual": { "aligned": true, "score": 95, "notes": "Ember-lit grounded 3D tower silhouette, crisp card legibility, delayed FOLLOW FOR DAY 2 pill." },
+        "narrationVsVisual": { "aligned": true, "score": 96, "notes": "Zero clutter, zero clipping, strong Day 2 hook." }
+      },
+      "defects": [],
+      "observedCharacters": [],
+      "observedActions": ["choice_modal"],
+      "observedProps": ["choice_card", "tower_one"],
+      "observedEnvironment": "ashline_lookout",
+      "observedEmotion": "dread",
+      "cached": false
+    }
+  }
+}

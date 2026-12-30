@@ -115,3 +115,35 @@ Built & verified in [oddstories-night1-25d.mp4](file:///c:/Users/jeffc/Documents
 ### D. QC Gate & Audio Placeholder Rules
 * **`--qc` 16-frame contact grid (`~10s`)** caught **7 real issues before spending 3.5 min rendering**: lighthouse roof crop, Moss boat overlapping Keeper, Harlan card hiding Keeper's head, Rule 5 overflowing bottom of lined card, stairwell/lamp-room edge cropping, clock/radio macros too tight, and close eye spacing on the 2D Keeper sprite. **Always run `--qc` first!**
 * **Reference audio warning:** `oddstories-night1-25d.mp4` muxes audio directly from `DfQTUGYxxyb.mp4` as a **timing/preview placeholder only** (`loudnorm=I=-15:TP=-1.5:LRA=11`). Always swap in self-recorded / original audio before publishing publicly.
+
+---
+
+## 7. Sprint 4 (`2026-12-29`) — *ASHLINE* Day 1 (`v1 → v5`), Hybrid ElevenLabs + 4-Critic Gate Learnings
+
+Key cross-project engineering & creative lessons captured so future episodes pass on **Round 1**:
+
+1. **Verbatim Silence-Synced Subtitles (`captionChunks`):** Abbreviated punchline captions feel broken when listeners hear full spoken sentences. Measuring natural pauses with `silencedetect=noise=-32dB:d=0.14` and chunking verbatim sentences scaled by `atempo` gives exact frame-accurate readability.
+2. **Full-Frame `9:16` Reveals Beat Cramped Split Panels:** Stacking two wide shots vertically inside `1080×1920` squeezes subjects and creates dead bottom black bands. One grounded full-frame reveal with a circular zoomed magnifier inset (for small signage/clues) reads dramatically stronger on mobile.
+3. **Hybrid Voice Strategy & Stability for Panic:** Keeping a locked local Qwen3-TTS narrator (`$0`) paired with metered ElevenLabs `eleven_v3` for high-emotion lead dialogue (only `~300 / 10,000` free monthly credits!) gives huge dramatic contrast. For panicked/trapped scenes, **low stability (`~0.15` / `0.0` + `[acting tags]`)** sounds vastly more human than calm `0.5+` defaults.
+4. **FFmpeg `aecho` Hidden Gain Drop & EQ Order:** `aecho=0.7:0.38:42|88:0.12|0.06` silently drops RMS by **`~11.4 dB`**, and placing warmth boosts *below* `highpass=360` wastes the EQ. Always boost *inside* the passband, disable `alimiter` auto-makeup (`level=disabled`), and verify **every individual line's post-FX `volumedetect`** before mixing.
+5. **Canvas2D Pre-Render Bugs `qa-probe.js` Cannot See:** Because `canvas2d_panel` shots report `actorCount: 0`, the deterministic probe only catches DOM overlaps and `3D` grounding. Bake these straight into first-pass code (see `docs/comic-animation-guide.md` Section 8):
+   - `pCtx.clearRect(0, 0, W, H)` every frame (prevents ghost pixels across cuts)
+   - Single continuous quadratic-bezier sleeve (eliminates puppet elbow ball-joint circles) + mirror `Y` on left-reaching arms so thumbs stay on top
+   - Offscreen `destination-out` mask for union figure-8 cutouts (never `evenodd` + stroked intersecting rings)
+   - Keep arms out of the caption safe zone (`y = 1150..1360`) and keep hero labels (`FLARE 1/1`, bezel `240°`) unobstructed
+   - Preserve identical window mullions & opaque sill props across revisits to the same room
+6. **Stale-MP4 Guard + JSON Regex Fix:** `render.mjs` must strip `//` comments and match `/"?duration"?\s*:\s*([0-9.]+)/` (never silently falling back to a hardcoded duration), and `--mix` must abort if `ffprobe` video duration drifts `> 0.20s` from `story-config.js`.
+7. **4-Critic Gate Works:** Adding **Critic 4 (`dialogue-voice-auditor`)** alongside blind zero-hint alignment (`Critic 2`), spatial/art (`Critic 1`), and audio/continuity (`Critic 3`) raised visual quality from `58 → 93/100` (`0` critical, `0` major) and caught `b08`'s sluggish narrator pace (`atempo=1.28` → `89/100`, `$0` credits).
+
+---
+
+## 8. Sprint 5 (`2026-12-30`) — *ASHLINE* Launch Audit & Reels Defaults
+
+Measured timings from the first shipped Instagram launch batch (*ASHLINE* Day 1 v6, Day 2A, Day 2B):
+
+1. **Opening Hook Inside `0.0–2.5s`:** On Day 1 v6 (`80.92s`), the setup line (*"You took a seven-day fire watch to disappear."*) ran until `3.38s` before *"Nobody mentioned Tower Two."* landed; by contrast, Day 2A (`"Rule two is broken."` at `2.76s`) and Day 2B (`"Fired your last flare"` at `2.63s`) struck immediately. **Rule for Day 3+:** speak and show danger or the core mystery question inside `0.0–2.5s`; put backstory in beat 2.
+2. **Pacing & Runtime Sweet Spot (`55–68s`):** `81s` is watchable if retention holds, but Day 1 spent `42.0s` before the wire snap. Day 2A (`64.5s`) and Day 2B (`60.5s`) hit tighter momentum. Default to `55–68s` (first anomaly `< 15s` when supported) unless Reels retention data justifies longer slow-burn setups.
+3. **A/B Choice Modal Hold (`6.5–7.5s`):** Day 1/2A/2B held the ending modal for `4.90s` — readable on auto-loop, slightly brisk on first pass when comparing two permanent cost badges. Bump default hold to **`6.5–7.5s`** (zero extra TTS cost).
+4. **Preserve Brand Identity:** Keep the locked **2.5D Ben-Day halftone comic-book aesthetic** across all Reels, covers, and carousels — do not flatten or restyle to chase short-lived feed trends.
+5. **ElevenLabs License Note:** Free-tier ElevenLabs output (used for Margo) carries attribution / non-commercial restrictions; track before monetizing or switching to a paid plan.
+6. **Branded Instagram Asset Pattern:** Render `1080×1920` Reel covers (key title/art inside center `1080×1080` grid square `y=420..1500`) and `1080×1350` (`4:5`) carousels directly via headless Chrome HTML/CSS combining real HUD-free episode crops + locked studio fonts/palette.

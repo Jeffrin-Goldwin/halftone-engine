@@ -19,6 +19,7 @@
     "check:night2": "node src/cli.ts --episode night-02 --phase 2 --provider recorded --snapshot-versions",
     "check:night2:gemini": "node src/cli.ts --episode night-02 --phase 2 --provider gemini",
     "check:night3": "node src/cli.ts --episode night-03 --phase 2 --provider recorded --snapshot-versions",
-    "check:night3:gemini": "node src/cli.ts --episode night-03 --phase 2 --provider gemini"
+    "check:night3:gemini": "node src/cli.ts --episode night-03 --phase 2 --provider gemini",
+    "check:ashline:d1": "node src/cli.ts --series ashline --episode ashline-day-01-v4 --lock ../../series/ashline/scripts/day-01/script.v4.lock.json --phase 2 --provider recorded --snapshot-versions"
   }
 }

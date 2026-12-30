@@ -1,41 +1,41 @@
 # Reusable Living Comic-Book Video Production Playbook
 
-> **Cross-Project Playbook** distilled from building **OddStories Night 1 (2.5D Comic)** and **Platform Zero — Night 1 (`v1 → v2 → v3 → v3.1` + Qwen3-TTS + Alignment Checker)**.
-> Use this checklist and set of hard-won rules for **any** future serialized vertical (`9:16`, `1080×1920`, `24 fps`) comic-book animated story — horror, sci-fi, comedy, or explainers.
+> **Cross-Project Playbook** for **Halftone Engine** (`9:16`, `1080×1920`, `24 fps` serialized animated Shorts — horror, mystery, sci-fi, comedy, or explainers across **any** series).
+> Every rule below exists because breaking it caused real multi-round rework on earlier productions.
 
 ---
 
 ## 1. The 7-Stage Production Pipeline (Order Matters!)
 
-Never skip straight from raw script to rendering. Every rework cycle we hit came from doing steps out of order.
+Never skip straight from raw script to rendering. Every rework cycle comes from doing steps out of order.
 
-1. **Script & Oral Narration QC**
-   - Read every line *aloud* (or evaluate as spoken storytelling, not screenplay notes).
-   - Check for awkward fragments, missing setups (e.g., referencing *"stamped with a zero"* before mentioning a brass key), and **physical logic contradictions** (e.g., *"the doors slide open"* while a character knocks on closed glass).
-   - Preserve the story and mystery; tighten exposition so visuals carry half the meaning.
+1. **Script, Dialogue Audit & Verbatim Subtitle Plan**
+   - Read every line *aloud* as spoken storytelling (never screenplay shorthand or slogan/brochure lines).
+   - Run **Critic 4 Stage A** (`skills/production/dialogue-voice-auditor/SKILL.md`) *before* spending TTS credits: anti-slogan check, cover-the-names test, playable verbs/subtext, physical-state match.
+   - Check physical logic contradictions (e.g., an action matching the opposite physical state described in dialogue) and lock approved scripts with `node engine/script-pipeline/lock-script.mjs` (`script.lock.json` with SHA-256 hash).
+   - **Verbatim Subtitle Rule (Mandatory):** Subtitles must **match what the voice actually says word-for-word** — never abbreviated paraphrases. For multi-sentence lines, author `captionChunks` (`rawStart`, `rawEnd`, `html`) aligned to real `silencedetect` pauses inside each WAV and scaled by `atempo`.
 2. **Voice Bible & Per-Line TTS Generation (JSON Manifest First)**
-   - Design **one permanent voice profile per character** (`VoiceDesign` → audition 2–3 takes → lock 1 `reference.wav` + `reference.txt`).
-   - Generate **one WAV file per dialogue line** using a JSON manifest (`audio/manifests/<episode>.json`) so retakes replace a single file instead of regenerating the whole episode.
-   - **Never overwrite approved takes.** Write retakes into a separate versioned folder (e.g. `audio/generated/<ep>-v3.1/`).
-3. **Measure Real Audio Durations *Before* Locking Shot Timelines**
-   - **Lesson learned the hard way:** Guessed `max_duration` slots caused **17/22 lines to overlap** in our first `82s` cut (`100.8s` raw WAVs vs `82s` video!).
-   - Run `ffprobe` / `generation_log.json` to sum exact durations first, add intentional breathing gaps (`0.33–1.0s`) and dead-air horror pauses (`4–5s`), then write shot start/end times to match reality.
-   - Use **`atempo=1.12–1.25`** (pitch-preserved!) if a slow cloned voice needs tighter short-form pacing — zero regeneration needed!
-4. **Storyboard + 5-Mode Narration-Visual Alignment Gate**
-   - Build a full scene-by-scene storyboard **before** drawing or rendering a single frame.
+   - Lock **one permanent voice reference per character** (local Qwen3-TTS `VoiceDesign → Base` for zero-cost narration, or metered ElevenLabs `eleven_v3` / user-provided takes for high-emotion lead acting — **track free monthly credit caps strictly**).
+   - **Stability guidance for high-panic acting:** For breathless/trapped/screaming lines in ElevenLabs, lower stability (`~0.15` or `eleven_v3` `stability: 0.0` + `[acting tags]`); never leave panic beats on calm `0.5+` defaults.
+   - Generate **one file per dialogue line** from `audio/manifests/<episode>.json`. **Never overwrite approved takes** — version every cut (`day-01-v4/`, `day-01-v5/`).
+3. **Measure Real Audio Durations & Speech Pauses *Before* Locking Shot Timelines**
+   - Run `ffprobe` for exact `raw_s` and `silencedetect=noise=-32dB:d=0.14` for exact sentence-pause timestamps before generating `story-config.js` and `captionChunks`.
+   - Use pitch-preserved **`atempo=1.14–1.32`** to tighten sluggish reads (zero regeneration credits needed!).
+4. **Storyboard + Generalized 5-Mode Alignment Gate**
    - Answer 6 questions per scene: *What happens? Who? Where? What must the viewer physically see? What emotion? What moves?*
-   - Validate with the deterministic **Narration-Visual Alignment Checker** (`Trial/Platform Zero/alignment-checker/`) using all **5 evidence modes**: `literal`, `dramatic`, `symbolic`, `atmospheric`, `informational`.
-   - Fix structural flaws on paper first (no static document walls, no floating UI badges, no disembodied self-moving props).
-5. **Build Modular Visuals (Comic Craft First)**
-   - Keep story data (`story-config.js`), 3D sets (`env-comic.js`), articulated rigs (`character-rigs.js`), and episode panels (`v3-story-panels.js`) cleanly separated.
-   - Reuse sets across episodes (`Night 1 → 7`), swapping data and targeted new panels.
-6. **Mandatory `--qc` Contact Grids *Before* Every Full Render**
-   - Render a fast `10–15s` contact sheet covering **every shot** (`qc_grid_1.jpg`, `qc_grid_2.jpg`).
-   - Visually inspect every tile for HUD/caption overlaps, character framing/proportions, occluded signs, missing props, and premature reveals. Fix *before* spending 4–12 min rendering thousands of frames.
-7. **Parallel Render → Audio Mix → Objective Verification**
-   - Clean old temporary `frames*` folders to free RAM/disk so `render.mjs --workers=N` scales up cleanly.
+   - Validate via **`engine/alignment-checker/`** using all **5 evidence modes**: `literal`, `dramatic`, `symbolic`, `atmospheric`, `informational`.
+   - Prefer **one crisp full-frame `9:16` visual reveal** over cramped top/bottom split panels with wasted black bands.
+5. **Build Modular Visuals (Follow `comic-animation-guide.md` Anti-Bug Checklist)**
+   - Keep story data (`story-config.js`), 3D sets (`*-sets.js`), articulated rigs (`character-rigs.js`), and Canvas2D panels (`*-panels.js`) cleanly separated.
+6. **Mandatory Pre-Render QA Gate (`comic-qa-review`, Max 2 Rounds)**
+   - Run `node engine/run-qa-probe.mjs --dir <episodeDir>` (`qc/qa_probe_report.json` + `qc/qa_grid_mid_1.jpg`).
+   - Run `node engine/verify-script-fidelity.mjs --lock <lock.json> --manifest <manifest.json> --story-config <story-config.js> --probe <probe.json>`.
+   - Fix all deterministic `critical`/`major` issues first, then launch **all 4 parallel read-only critics** (`Spatial & Art`, `Blind Zero-Hint Alignment`, `Audio & Continuity`, `Dialogue & Voice Performance`).
+7. **Parallel Render → Stale-Guard Audio Mix → Objective Verification**
+   - Clean temporary `frames*` folders, run `node render.mjs --workers=8`.
+   - **Add a duration guard before `--mix`:** refuse to mux if `ffprobe(sfx.mp4).duration` drifts `> 0.20s` from `story-config.js`.
    - Mix stereo `48 kHz AAC` mastered to **`-15 LUFS / -1.5 TP`**.
-   - Verify final MP4 with **`ffprobe`** + **`volumedetect`** on key silence/SFX peaks + full MP4 contact grid + listening end-to-end.
+   - Verify final MP4 with `ffprobe`, `ebur128`, **`volumedetect`** on *every* voice line + silence/SFX peak, and inspect a fresh **final 4×4 MP4 contact grid** (`qc/final_grid_*.jpg`).
 
 ---
 
@@ -45,7 +45,7 @@ Never skip straight from raw script to rendering. Every rework cycle we hit came
 - **Articulated 2D rigs inside 3D halftone environments:** Separate head, eyes, brows, mouth, torso, forearms, hands, and fingers — animate breathing, head turns, eye darts, blinking, and gestures **on twos (`12 fps`)** inside smooth **`24 fps` camera/light motion**.
 - **Never paste flat character PNGs** as static stickers across scenes. Use reference images (`refs/*.png`) as **design locks** (face, clothes, palette, proportions), not finished shot compositions.
 - **Kill static document walls:** Never trap viewers on a lined paper sheet or UI screen for 20–30s. Show the document briefly (`~4s`), then **cut directly into animated world scenes** for each important rule/clue with a compact diegetic top tag, and return to the paper *only* for the mystery payoff (e.g., scratched-out Rule 7).
-- **Show physical human agency:** If narration says *"You slam the lever"*, *"Lock Gate 4"*, or *"Write it down"*, put **the character's inked hand & sleeve** physically on the prop.
+- **Show physical human agency:** If narration says *"You slam the lever"*, *"Slide the bolt"*, *"Lock the gate"*, or *"Write it down"*, put **the character's inked hand & sleeve** physically on the prop.
 - **Show literal proof of anomalies:** If narration says *"No driver"*, cut to the **empty dark driver's cab**. If *"The signal stays red"*, cut straight to the **blazing crimson signal lamp**.
 - **Keep mystery clues restrained:** Never invent visuals for intentionally obscured clues (e.g., Rule 7 stays strictly a black scratch-out concealing a faint faded red-brown ink glint).
 - **Consistent comic-book palette:** Thick `#101116` ink outlines, Ben-Day halftone dot shading, angular shadows, paper grain, diagonal ink-gutter wipes (`#gutter-wipe` — never raw solid red full-screen flashes!). Reserve accent red (`#C83B35`) **strictly** for danger and turning points.
@@ -76,30 +76,35 @@ Never skip straight from raw script to rendering. Every rework cycle we hit came
 
 ### Critical FFmpeg Audio Bugs & Mastering Rules
 1. **ALWAYS put `afade` *BEFORE* `adelay`!**
-   - **Bug we caught:** `sine=...,adelay=111100|111100,afade=t=out:st=0.004:d=0.106` faded out to `0.000` at `t = 0.11s` — **111 seconds before the knock played** (`-56 dB`, completely silent!).
+   - **Bug:** `sine=...,adelay=111100|111100,afade=t=out:st=0.004:d=0.106` fades out at `t = 0.11s` — **111 seconds before the cue plays** (completely silent!).
    - **Correct order:** `sine=...,afade=t=out:st=0.004:d=0.136,volume=1.25,adelay=111100|111100[k]`
-2. **Use `amix=...:normalize=0` with explicit gains** instead of `normalize=1` (which divides every input by `N`, burying sparse SFX in 30-channel mixes!).
-3. **Always export stereo 48 kHz AAC** (`-ar 48000 -ac 2 -c:a aac -b:a 192k`) after duplicating mono voices cleanly via `pan=stereo|c0=c0|c1=c0`.
-4. **Master to `-15 LUFS / -1.5 TP`** with `loudnorm=I=-15:TP=-1.5:LRA=11`.
-5. **Horror sound design punch > extra VFX:**
-   - Hard **dead-silence drop** (`volume='if(between(t,104.5,114.9),0.015,1.0)':eval=frame` dropping bed to **`-66 dB` max**) before key scares!
-   - Layer low body + crisp high transient for physical SFX (e.g., glass knocks: `190 Hz` + `960 Hz`, peaking `-16 → -9 dB`, `+50 dB` above dead air!).
-   - Filter diegetic speakers distinctly (`pa_radio`: `highpass=420,lowpass=2600,aecho=...`; room voice: gentle short `aecho`).
-6. **Never trust audio by eye — measure with `volumedetect` AND listen!**
-   - Check every key SFX/silence gap window (`ffmpeg -ss T -t D -i out.mp4 -af volumedetect -f null -`).
+2. **Use `amix=...:normalize=0` with explicit gains** instead of `normalize=1` (which divides every input by `N`, burying sparse SFX in multi-channel mixes!).
+3. **Always compensate FFmpeg `aecho` gain drop (~11 dB!) and keep EQ boosts INSIDE the passband!**
+   - **Bug we caught:** `highpass=f=360,lowpass=f=2800,equalizer=f=220:...` placed the warmth boost *below* the highpass filter, and `aecho=0.7:0.38:42|88:0.12|0.06` silently dropped RMS by **`~11.4 dB`**!
+   - **Fix:** Place boosts inside the passband (`highpass=320,lowpass=3100,equalizer=f=520:...`) and **measure every single processed line** via `volumedetect` before mixing so mixed TTS providers (e.g., `24 kHz` Qwen3-TTS narrator + `48 kHz` ElevenLabs character) sit within **`±1.5 dB`** of each other!
+4. **Always export stereo 48 kHz AAC** (`-ar 48000 -ac 2 -c:a aac -b:a 192k`) after resampling all mono voices to `48 kHz` and duplicating cleanly via `pan=stereo|c0=c0|c1=c0`.
+5. **Master to `-15 LUFS / -1.5 TP` with `alimiter=limit=0.84:level=disabled`!**
+   - Without `level=disabled`, FFmpeg's default `alimiter` auto-makeup boosts loudness past `-14 LUFS / +0.2 dBFS`! Use: `loudnorm=I=-15:TP=-1.5:LRA=11,volume=-0.2dB,alimiter=limit=0.84:level=disabled`.
+6. **Horror sound design punch > extra VFX:**
+   - Hard **dead-silence drop** (`volume='if(between(t,S,E),0.008,1.0)':eval=frame` dropping bed to **`<= -55 dB`**) before key scares!
+   - Layer low body + crisp high transient for physical SFX (knocks, metallic clangs, wire snaps) peaking `+45–68 dB` above dead air!
+   - Filter diegetic speakers distinctly (`radio_distant`: bandpass + short echo; `radio_close_dry`: open full-bandwidth dry close-mic for twist contrast).
+7. **Never trust audio by eye — measure with `volumedetect` AND listen!**
+   - Check every voice line, silence drop, and SFX window in the **actual final MP4** (`ffmpeg -ss T -to E -i out.mp4 -af volumedetect -f null -`).
 
 ---
 
 ## 4. Narration-Visual Alignment Checker Playbook
 
-Located in `Trial/Platform Zero/alignment-checker/` (zero-dependency Node 24 TypeScript):
+Located in `engine/alignment-checker/` (zero-dependency Node 24 TypeScript; works across **all series** via `generic-series-loader.ts` + per-series canon files):
 - **5 Evidence Modes** (never lower scoring thresholds to force passes!):
   - `literal` — scene physically depicts the exact event/props/action.
-  - `dramatic` — scene dramatizes a rule/concept inside the living world (e.g., Rule 1 rattling Gate 4 instead of reading lined paper).
+  - `dramatic` — scene dramatizes a rule/concept inside the living world (e.g., sliding a trapdoor bolt or locking a gate instead of reading lined paper).
   - `symbolic` — stylized graphic metaphor tied to real story subject.
-  - `atmospheric` — establishes mood/absence/time shift (e.g., 1998 empty bench & caution tape).
-  - `informational` — direct legible document/sheet read (e.g., scratched Rule 7).
-- **Split-action boundary guard:** Require `> 0.25s` overlap (with fallback `> 0.05s`) so a `0.10s` edit cut never bleeds Shot A's action into Shot B (e.g., lever slam vs red signal lock).
+  - `atmospheric` — establishes mood/absence/time shift (e.g., empty ridge/room after years abandoned).
+  - `informational` — direct legible document/plaque read (e.g., scratched rule line or riveted sign).
+- **Split-action boundary guard:** Require `> 0.25s` overlap (with fallback `> 0.05s`) so a `0.10s` edit cut never bleeds Shot A's action into Shot B.
+- **Note on Phase 1 entity lexicon:** `deterministic-narration-provider.ts` still includes legacy *Platform Zero* keyword rules (`noah`, `rule-sheet`) to preserve its `15/15` regression suite; for new series, rely on `3w` visual-alignment scores, continuity canon, and `readyForRender` alongside the 4 read-only critics.
 - **Weighted score (unchanged across all episodes):**
   - Narration relevance `30%` · Action accuracy `20%` · Character consistency `15%` · Environment consistency `15%` · Emotional alignment `10%` · Visual storytelling `10%`.
   - Bands: `90–100` Excellent · `80–89` Good · `65–79` Needs improvement · `<65` Rejected.

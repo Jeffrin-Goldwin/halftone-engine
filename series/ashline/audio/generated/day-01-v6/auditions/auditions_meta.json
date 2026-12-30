@@ -1,0 +1,77 @@
+{
+  "ref_sha256": "f0558d5b5b11",
+  "takes": [
+    {
+      "name": "b10_t1",
+      "seed": 8101,
+      "temp": 0.86,
+      "dur_s": 7.68,
+      "sr": 24000,
+      "text": "You lift the binoculars. Wait... condemned since ninety-eight? Then who the hell called?"
+    },
+    {
+      "name": "b10_t2",
+      "seed": 8204,
+      "temp": 0.92,
+      "dur_s": 6.8,
+      "sr": 24000,
+      "text": "You lift the binoculars. Wait... condemned since ninety-eight? Then who the hell called?"
+    },
+    {
+      "name": "b10_t3",
+      "seed": 8309,
+      "temp": 0.96,
+      "dur_s": 7.76,
+      "sr": 24000,
+      "text": "You lift the binoculars. Wait... condemned since ninety-eight?! Then who the hell called?"
+    },
+    {
+      "name": "b10_t4",
+      "seed": 8417,
+      "temp": 0.9,
+      "dur_s": 6.88,
+      "sr": 24000,
+      "text": "You lift the binoculars. Wait... condemned since ninety-eight? ...Then who the hell called?"
+    },
+    {
+      "name": "b10_t5",
+      "seed": 8523,
+      "temp": 0.98,
+      "dur_s": 7.28,
+      "sr": 24000,
+      "text": "You lift the binoculars. Wait\u2014 condemned since ninety-eight? Then who the hell called?"
+    },
+    {
+      "name": "b10_t6",
+      "seed": 8631,
+      "temp": 0.94,
+      "dur_s": 6.56,
+      "sr": 24000,
+      "text": "You lift the binoculars. Wait\u2014 condemned since ninety-eight?! Then who the hell called?"
+    },
+    {
+      "name": "b13_t1",
+      "seed": 9101,
+      "temp": 0.78,
+      "dur_s": 7.44,
+      "sr": 24000,
+      "text": "Nothing's lived in that cab for decades. You have one flare left. And someone's coughing under your floor."
+    },
+    {
+      "name": "b13_t2",
+      "seed": 9207,
+      "temp": 0.82,
+      "dur_s": 7.2,
+      "sr": 24000,
+      "text": "Nothing's lived in that cab for decades. You have one flare left. And someone's coughing under your floor."
+    },
+    {
+      "name": "b13_t3",
+      "seed": 9315,
+      "temp": 0.85,
+      "dur_s": 7.04,
+      "sr": 24000,
+      "text": "Nothing's lived in that cab for decades. You have one flare left. ...And someone's coughing under your floor."
+    }
+  ]
+}

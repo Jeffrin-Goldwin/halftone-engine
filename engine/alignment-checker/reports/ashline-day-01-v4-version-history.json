@@ -1,0 +1,240 @@
+{
+  "ASHLINE_DAY_01_V4_S01_VALLEY_SUNSET_OPEN": [
+    {
+      "sceneId": "ASHLINE_DAY_01_V4_S01_VALLEY_SUNSET_OPEN",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s01_start.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s01_mid.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s01_end.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "72a0ec2d748d56942cc79d0b1ec2145af4bd27133349f3b0215257660ea252f5",
+      "score": 66,
+      "band": "Needs improvement",
+      "reason": "Phase 2 QA snapshot (recorded-blind-review-ashline-d1-v4)",
+      "version": 1,
+      "createdAt": "2026-12-29T14:52:49.214Z"
+    }
+  ],
+  "ASHLINE_DAY_01_V4_S02_RADIO_INTRO_MARGO": [
+    {
+      "sceneId": "ASHLINE_DAY_01_V4_S02_RADIO_INTRO_MARGO",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s02_start.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s02_mid.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s02_end.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "72a0ec2d748d56942cc79d0b1ec2145af4bd27133349f3b0215257660ea252f5",
+      "score": 66,
+      "band": "Needs improvement",
+      "reason": "Phase 2 QA snapshot (recorded-blind-review-ashline-d1-v4)",
+      "version": 1,
+      "createdAt": "2026-12-29T14:52:49.217Z"
+    }
+  ],
+  "ASHLINE_DAY_01_V4_S03_FIREFINDER_RULE1": [
+    {
+      "sceneId": "ASHLINE_DAY_01_V4_S03_FIREFINDER_RULE1",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s03_start.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s03_mid.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s03_end.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "72a0ec2d748d56942cc79d0b1ec2145af4bd27133349f3b0215257660ea252f5",
+      "score": 79,
+      "band": "Needs improvement",
+      "reason": "Phase 2 QA snapshot (recorded-blind-review-ashline-d1-v4)",
+      "version": 1,
+      "createdAt": "2026-12-29T14:52:49.218Z"
+    }
+  ],
+  "ASHLINE_DAY_01_V4_S04_TRAPDOOR_RULE2": [
+    {
+      "sceneId": "ASHLINE_DAY_01_V4_S04_TRAPDOOR_RULE2",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s04_start.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s04_mid.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s04_end.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "72a0ec2d748d56942cc79d0b1ec2145af4bd27133349f3b0215257660ea252f5",
+      "score": 74,
+      "band": "Needs improvement",
+      "reason": "Phase 2 QA snapshot (recorded-blind-review-ashline-d1-v4)",
+      "version": 1,
+      "createdAt": "2026-12-29T14:52:49.219Z"
+    }
+  ],
+  "ASHLINE_DAY_01_V4_S05_DUSK_WIRE_SHOT": [
+    {
+      "sceneId": "ASHLINE_DAY_01_V4_S05_DUSK_WIRE_SHOT",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s05_start.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s05_mid.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s05_end.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "72a0ec2d748d56942cc79d0b1ec2145af4bd27133349f3b0215257660ea252f5",
+      "score": 60,
+      "band": "Rejected",
+      "reason": "Phase 2 QA snapshot (recorded-blind-review-ashline-d1-v4)",
+      "version": 1,
+      "createdAt": "2026-12-29T14:52:49.219Z"
+    }
+  ],
+  "ASHLINE_DAY_01_V4_S06_RITUAL_MONTAGE": [
+    {
+      "sceneId": "ASHLINE_DAY_01_V4_S06_RITUAL_MONTAGE",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s06_start.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s06_mid.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s06_end.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "72a0ec2d748d56942cc79d0b1ec2145af4bd27133349f3b0215257660ea252f5",
+      "score": 86,
+      "band": "Good",
+      "reason": "Phase 2 QA snapshot (recorded-blind-review-ashline-d1-v4)",
+      "version": 1,
+      "createdAt": "2026-12-29T14:52:49.220Z"
+    }
+  ],
+  "ASHLINE_DAY_01_V4_S07_RITUAL_LAMP_SIGNAL": [
+    {
+      "sceneId": "ASHLINE_DAY_01_V4_S07_RITUAL_LAMP_SIGNAL",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s07_start.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s07_mid.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s07_end.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "72a0ec2d748d56942cc79d0b1ec2145af4bd27133349f3b0215257660ea252f5",
+      "score": 65,
+      "band": "Needs improvement",
+      "reason": "Phase 2 QA snapshot (recorded-blind-review-ashline-d1-v4)",
+      "version": 1,
+      "createdAt": "2026-12-29T14:52:49.221Z"
+    }
+  ],
+  "ASHLINE_DAY_01_V4_S08_ANOMALY_WIRE_SNAP": [
+    {
+      "sceneId": "ASHLINE_DAY_01_V4_S08_ANOMALY_WIRE_SNAP",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s08_start.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s08_mid.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s08_end.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "72a0ec2d748d56942cc79d0b1ec2145af4bd27133349f3b0215257660ea252f5",
+      "score": 86,
+      "band": "Good",
+      "reason": "Phase 2 QA snapshot (recorded-blind-review-ashline-d1-v4)",
+      "version": 1,
+      "createdAt": "2026-12-29T14:52:49.222Z"
+    }
+  ],
+  "ASHLINE_DAY_01_V4_S09_ANOMALY_CUT_CLOSEUP": [
+    {
+      "sceneId": "ASHLINE_DAY_01_V4_S09_ANOMALY_CUT_CLOSEUP",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s09_start.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s09_mid.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s09_end.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "72a0ec2d748d56942cc79d0b1ec2145af4bd27133349f3b0215257660ea252f5",
+      "score": 67,
+      "band": "Needs improvement",
+      "reason": "Phase 2 QA snapshot (recorded-blind-review-ashline-d1-v4)",
+      "version": 1,
+      "createdAt": "2026-12-29T14:52:49.222Z"
+    }
+  ],
+  "ASHLINE_DAY_01_V4_S10_ANOMALY_TOWER2_SPLIT": [
+    {
+      "sceneId": "ASHLINE_DAY_01_V4_S10_ANOMALY_TOWER2_SPLIT",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s10_start.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s10_mid.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s10_end.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "72a0ec2d748d56942cc79d0b1ec2145af4bd27133349f3b0215257660ea252f5",
+      "score": 76,
+      "band": "Needs improvement",
+      "reason": "Phase 2 QA snapshot (recorded-blind-review-ashline-d1-v4)",
+      "version": 1,
+      "createdAt": "2026-12-29T14:52:49.223Z"
+    }
+  ],
+  "ASHLINE_DAY_01_V4_S11_DEAD_AIR_CLANG": [
+    {
+      "sceneId": "ASHLINE_DAY_01_V4_S11_DEAD_AIR_CLANG",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s11_start.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s11_mid.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s11_end.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "72a0ec2d748d56942cc79d0b1ec2145af4bd27133349f3b0215257660ea252f5",
+      "score": 98,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-blind-review-ashline-d1-v4)",
+      "version": 1,
+      "createdAt": "2026-12-29T14:52:49.224Z"
+    }
+  ],
+  "ASHLINE_DAY_01_V4_S12_MARGO_CLOSE_TWIST": [
+    {
+      "sceneId": "ASHLINE_DAY_01_V4_S12_MARGO_CLOSE_TWIST",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s12_start.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s12_mid.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s12_end.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "72a0ec2d748d56942cc79d0b1ec2145af4bd27133349f3b0215257660ea252f5",
+      "score": 87,
+      "band": "Good",
+      "reason": "Phase 2 QA snapshot (recorded-blind-review-ashline-d1-v4)",
+      "version": 1,
+      "createdAt": "2026-12-29T14:52:49.224Z"
+    }
+  ],
+  "ASHLINE_DAY_01_V4_S13_NARRATED_DILEMMA": [
+    {
+      "sceneId": "ASHLINE_DAY_01_V4_S13_NARRATED_DILEMMA",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s13_start.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s13_mid.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s13_end.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "72a0ec2d748d56942cc79d0b1ec2145af4bd27133349f3b0215257660ea252f5",
+      "score": 64,
+      "band": "Rejected",
+      "reason": "Phase 2 QA snapshot (recorded-blind-review-ashline-d1-v4)",
+      "version": 1,
+      "createdAt": "2026-12-29T14:52:49.225Z"
+    }
+  ],
+  "ASHLINE_DAY_01_V4_S14_CHOICE_MODAL": [
+    {
+      "sceneId": "ASHLINE_DAY_01_V4_S14_CHOICE_MODAL",
+      "imagePaths": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s14_start.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s14_mid.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s14_end.jpg"
+      ],
+      "promptText": null,
+      "reportHash": "72a0ec2d748d56942cc79d0b1ec2145af4bd27133349f3b0215257660ea252f5",
+      "score": 98,
+      "band": "Excellent",
+      "reason": "Phase 2 QA snapshot (recorded-blind-review-ashline-d1-v4)",
+      "version": 1,
+      "createdAt": "2026-12-29T14:52:49.225Z"
+    }
+  ]
+}

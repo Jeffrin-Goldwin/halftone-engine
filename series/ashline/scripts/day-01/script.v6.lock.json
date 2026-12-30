@@ -1,0 +1,534 @@
+{
+  "slug": "ashline-day-01-v6",
+  "series": "ASHLINE",
+  "episode": "Day 1 / 7 — Bearing 247 (v6 Option C Expressive Narrator + Verbatim Subtitles)",
+  "genre": "rules-horror",
+  "targetDurationSec": 94,
+  "maxReusableSets": 7,
+  "sets": [
+    "valley_sunset_vista",
+    "tower_interior_desk",
+    "osborne_firefinder",
+    "tower_catwalk_wire",
+    "trapdoor_floor_topdown",
+    "tower2_condemned_fullframe"
+  ],
+  "characters": [
+    {
+      "id": "lookout_pov",
+      "name": "You (Tower One Lookout)",
+      "role": "protagonist",
+      "visualNotes": "Rust-amber canvas ranger sleeve, dark-brown leather work glove, heavy work boot toes framing the floor trapdoor view."
+    },
+    {
+      "id": "margo",
+      "name": "Margo (Tower Two)",
+      "role": "radio_neighbor_mystery",
+      "visualNotes": "Unseen on Day 1 — ElevenLabs voice NcWeYO7gk2SYzLw7EAMd (warm tired radio Act 1-2 -> user-provided stability-15 panicked close mic Act 4)."
+    }
+  ],
+  "rules": [
+    {
+      "num": 1,
+      "text": "Log every light on the ridge."
+    },
+    {
+      "num": 2,
+      "text": "Once the sun drops, never open the trapdoor."
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "shotKind": "valley_sunset_open",
+      "speaker": "narrator",
+      "text": "You took a seven-day fire watch to disappear. Nobody mentioned Tower Two.",
+      "emotion": "dry_atmospheric",
+      "pauseAfterSec": 0.9,
+      "hud": {
+        "nightLabel": "DAY 1 / 7",
+        "clock": "7:42 PM",
+        "danger": false
+      },
+      "mustSeeVisual": "3D Three.js Ben-Day halftone Firewatch sunset vista with layered apricot-to-burgundy ridges, X-braced Tower One foreground-right, continuous sagging copper wire dipping across clean dark pine silhouettes to grounded Tower Two far left, wheeling birds below ASHLINE title.",
+      "handPropAgency": false,
+      "forbiddenReveals": [
+        "tower_two_condemned",
+        "copper_wire_cut",
+        "smoke_or_fire_below"
+      ],
+      "sfxCue": "High pine wind + distant crow caw + warm low acoustic drone.",
+      "captionHtml": "YOU TOOK A SEVEN-DAY FIRE WATCH TO DISAPPEAR. NOBODY MENTIONED <span class='hl'>TOWER TWO.</span>",
+      "captionChunks": [
+        {
+          "rawStart": 0.25,
+          "rawEnd": 3.45,
+          "html": "You took a seven-day fire watch to disappear."
+        },
+        {
+          "rawStart": 3.45,
+          "rawEnd": 5.52,
+          "html": "Nobody mentioned <span class='hl'>Tower Two.</span>"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "shotKind": "radio_intro_margo",
+      "speaker": "margo",
+      "text": "Hey, Tower One—you made it up. Left the old pot on; sorry if it's awful.",
+      "ttsText": "Hey, Tower One—you made it up. Left the old pot on... sorry if it's awful.",
+      "emotion": "casual_tired_warm_radio",
+      "pauseAfterSec": 0.75,
+      "hud": {
+        "nightLabel": "DAY 1 / 7",
+        "clock": "7:45 PM",
+        "danger": false
+      },
+      "mustSeeVisual": "Consistent front eye-level tower window bay bathed in sunset amber: yellow forestry radio w/ live waveform, connected coiled mic cord & resting handset, enamel mug, red FLARE 1 / 1 tube on right sill, front cabinet apron & brass drawer pulls below.",
+      "handPropAgency": false,
+      "forbiddenReveals": [
+        "tower_two_condemned",
+        "copper_wire_cut",
+        "smoke_or_fire_below"
+      ],
+      "sfxCue": "Analog radio squelch -> warm tired ElevenLabs voice -> soft mug clink.",
+      "captionHtml": "“Hey, Tower One—you made it up. Left the old pot on… <span class='hl'>sorry if it’s awful.</span>”",
+      "captionChunks": [
+        {
+          "rawStart": 0.12,
+          "rawEnd": 3.6,
+          "html": "“Hey, Tower One—you made it up.”"
+        },
+        {
+          "rawStart": 3.6,
+          "rawEnd": 6.96,
+          "html": "“Left the old pot on… <span class='hl'>sorry if it’s awful.</span>”"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "shotKind": "firefinder_rule1",
+      "speaker": "narrator",
+      "text": "Two rules. Rule one: log every light on the ridge.",
+      "emotion": "measured",
+      "pauseAfterSec": 0.55,
+      "hud": {
+        "nightLabel": "DAY 1 / 7",
+        "clock": "7:48 PM",
+        "danger": false
+      },
+      "mustSeeVisual": "Top-down macro on brass Osborne Fire Finder in bolted metal housing over topo map: pulsing amber TOWER 2 light dot at true 247 deg WSW bisected by brass crosshair, degree ticks and N/E/S/W on outer bezel, curved gloved hand pinching vernier knob.",
+      "handPropAgency": "Curved gloved hand pinches brass vernier knob rotating ring onto 247 deg.",
+      "forbiddenReveals": [
+        "tower_two_condemned",
+        "copper_wire_cut",
+        "smoke_or_fire_below"
+      ],
+      "sfxCue": "Crisp brass azimuth gear ticks.",
+      "captionHtml": "Two rules. Rule one: log <span class='hl'>every light</span> on the ridge.",
+      "captionChunks": [
+        {
+          "rawStart": 0.3,
+          "rawEnd": 1.9,
+          "html": "Two rules."
+        },
+        {
+          "rawStart": 1.9,
+          "rawEnd": 5.52,
+          "html": "Rule one: log <span class='hl'>every light</span> on the ridge."
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "shotKind": "trapdoor_rule2",
+      "speaker": "narrator",
+      "text": "Rule two: once the sun drops, never open the trapdoor.",
+      "emotion": "steady_ominous",
+      "pauseAfterSec": 0.6,
+      "hud": {
+        "nightLabel": "DAY 1 / 7",
+        "clock": "7:51 PM",
+        "danger": false
+      },
+      "mustSeeVisual": "Unambiguous high-angle top-down wooden cabin FLOOR (wall baseboard top, laced boots + olive pant cuffs bottom, feathered sunset light across planks): recessed floor trapdoor flush in frame, curved gloved hand reaching from mid-right sliding bolt across seam with lock-slide arrow & LOCKED stamp.",
+      "handPropAgency": "Curved gloved hand slides heavy iron bolt across trapdoor-to-floor seam.",
+      "forbiddenReveals": [
+        "tower_two_condemned",
+        "copper_wire_cut",
+        "smoke_or_fire_below"
+      ],
+      "sfxCue": "Heavy iron bolt CLACK + low timber gust.",
+      "captionHtml": "Rule two: once the sun drops, <span class='red'>never open the trapdoor.</span>",
+      "captionChunks": [
+        {
+          "rawStart": 0.45,
+          "rawEnd": 5.28,
+          "html": "Rule two: once the sun drops, <span class='red'>never open the trapdoor.</span>"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "shotKind": "dusk_wire_shot",
+      "speaker": "narrator",
+      "text": "That single copper wire is your only backup phone if the radio dies.",
+      "emotion": "calm_observant",
+      "pauseAfterSec": 0.65,
+      "hud": {
+        "nightLabel": "DAY 1 / 7",
+        "clock": "8:02 PM",
+        "danger": false
+      },
+      "mustSeeVisual": "Exterior catwalk corner sweeping along tapered copper utility wire from vertical glass pin insulator across crimson grounded evergreen ridges to Tower Two's lit cabin window.",
+      "handPropAgency": false,
+      "forbiddenReveals": [
+        "tower_two_condemned",
+        "copper_wire_cut",
+        "smoke_or_fire_below"
+      ],
+      "sfxCue": "Taut metallic wind hum along copper wire.",
+      "captionHtml": "That single <span class='hl'>copper wire</span> is your only backup phone if the radio dies.",
+      "captionChunks": [
+        {
+          "rawStart": 0.25,
+          "rawEnd": 4.96,
+          "html": "That single <span class='hl'>copper wire</span> is your only backup phone if the radio dies."
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "shotKind": "ritual_montage",
+      "speaker": "narrator",
+      "text": "Shutters down. Log the bearing. Two-four-seven. Kill the lamp.",
+      "ttsText": "Shutters down. Log the bearing. Two four seven. Kill the lamp.",
+      "emotion": "calm_crisp",
+      "pauseAfterSec": 1,
+      "hud": {
+        "nightLabel": "DAY 1 / 7",
+        "clock": "8:18 PM",
+        "danger": false
+      },
+      "mustSeeVisual": "3-cut ritual montage: (1) solid cabin walls framing sunset window while curved gloved hand pulls wooden shutter down; (2) curved gloved hand gripping yellow pencil touching active stroke of '247° — LIT' on 8:18 PM spiral watch log beside teal mug on coaster; (3) brass camp lantern on wooden tabletop w/ night pine window behind clicked off.",
+      "handPropAgency": "Curved gloved hand pulls shutter bar, grips pencil writing '247° - LIT', flips lantern switch off.",
+      "forbiddenReveals": [
+        "tower_two_condemned",
+        "copper_wire_cut",
+        "smoke_or_fire_below"
+      ],
+      "sfxCue": "Shutter ratchet -> crisp pencil scratch -> lantern switch CLICK.",
+      "captionHtml": "Shutters down. Log the bearing. <span class='hl'>Two-four-seven.</span> Kill the lamp.",
+      "captionChunks": [
+        {
+          "rawStart": 0,
+          "rawEnd": 1.12,
+          "html": "Shutters down."
+        },
+        {
+          "rawStart": 1.12,
+          "rawEnd": 2.48,
+          "html": "Log the bearing."
+        },
+        {
+          "rawStart": 2.48,
+          "rawEnd": 3.88,
+          "html": "<span class='hl'>Two-four-seven.</span>"
+        },
+        {
+          "rawStart": 3.88,
+          "rawEnd": 5.12,
+          "html": "Kill the lamp."
+        }
+      ]
+    },
+    {
+      "id": "b07",
+      "shotKind": "ritual_lamp_signal",
+      "speaker": "margo",
+      "text": "Alright, I'm turning in. Get some rest—I'll catch you at sunrise.",
+      "ttsText": "Alright, I'm turning in. Get some rest... I'll catch you at sunrise.",
+      "emotion": "warm_quiet_radio",
+      "pauseAfterSec": 1.4,
+      "hud": {
+        "nightLabel": "DAY 1 / 7",
+        "clock": "11:48 PM",
+        "danger": false
+      },
+      "mustSeeVisual": "Moonlit window sill: far across starry indigo ridge Tower Two sits grounded glowing warm amber on double blink; gloved hand shines dual-cone flashlight blink toward window.",
+      "handPropAgency": "Curved gloved hand aims flashlight toward window.",
+      "forbiddenReveals": [
+        "tower_two_condemned",
+        "copper_wire_cut",
+        "smoke_or_fire_below"
+      ],
+      "sfxCue": "Soft analog radio click + crickets + gentle mountain wind.",
+      "captionHtml": "“Alright, I’m turning in. Get some rest… <span class='hl'>I’ll catch you at sunrise.</span>”",
+      "captionChunks": [
+        {
+          "rawStart": 0.08,
+          "rawEnd": 2.04,
+          "html": "“Alright, I’m turning in.”"
+        },
+        {
+          "rawStart": 2.04,
+          "rawEnd": 4.72,
+          "html": "“Get some rest… <span class='hl'>I’ll catch you at sunrise.</span>”"
+        }
+      ]
+    },
+    {
+      "id": "b08",
+      "shotKind": "anomaly_wire_snap",
+      "speaker": "narrator",
+      "text": "Two fourteen AM. Something sparks. The copper wire whips loose.",
+      "ttsText": "Two fourteen a.m. Something sparks. The copper wire whips loose.",
+      "emotion": "tense_drop",
+      "pauseAfterSec": 0.65,
+      "hud": {
+        "nightLabel": "DAY 1 / 7",
+        "clock": "2:14 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "Right utility pole matching s05 w/ dual cyan pin insulators: spark burst -> 5-frame coral posterized impact flash -> thin curving whipping copper wire with bold CMY SNAP!.",
+      "handPropAgency": false,
+      "forbiddenReveals": [
+        "tower_two_condemned"
+      ],
+      "sfxCue": "Hard music drop -> electrical spark pop -> sharp metallic whip-crack TWANG!",
+      "captionHtml": "<span class='red'>Two fourteen AM.</span> Something sparks. The copper wire <span class='red'>whips loose.</span>",
+      "captionChunks": [
+        {
+          "rawStart": 0.2,
+          "rawEnd": 2,
+          "html": "<span class='red'>Two fourteen AM.</span>"
+        },
+        {
+          "rawStart": 2,
+          "rawEnd": 3.58,
+          "html": "Something sparks."
+        },
+        {
+          "rawStart": 3.58,
+          "rawEnd": 5.76,
+          "html": "The copper wire <span class='red'>whips loose.</span>"
+        }
+      ]
+    },
+    {
+      "id": "b09",
+      "shotKind": "anomaly_cut_closeup",
+      "speaker": "narrator",
+      "text": "You pull the dead end in. Not burned. Cut clean through.",
+      "emotion": "ice_cold",
+      "pauseAfterSec": 0.8,
+      "hud": {
+        "nightLabel": "DAY 1 / 7",
+        "clock": "2:14 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "Night catwalk macro over grounded ember pines: continuous dangling thin tan-copper wire trailing off upper-right frame edge into curved gloved hand, exposing 45 deg diagonal shear cut + crisp circular magnifier inset.",
+      "handPropAgency": "Curved gloved hand holds dangling cut copper wire end for inspection.",
+      "forbiddenReveals": [
+        "tower_two_condemned"
+      ],
+      "sfxCue": "Cable clink against rail + crackling rising wildfire bed below.",
+      "captionHtml": "You pull the dead end in. Not burned. <span class='red'>Cut clean through.</span>",
+      "captionChunks": [
+        {
+          "rawStart": 0,
+          "rawEnd": 1.66,
+          "html": "You pull the dead end in."
+        },
+        {
+          "rawStart": 1.66,
+          "rawEnd": 3.16,
+          "html": "Not burned."
+        },
+        {
+          "rawStart": 3.16,
+          "rawEnd": 4.56,
+          "html": "<span class='red'>Cut clean through.</span>"
+        }
+      ]
+    },
+    {
+      "id": "b10",
+      "shotKind": "anomaly_tower2_split",
+      "speaker": "narrator",
+      "text": "You lift the binoculars. Wait... condemned since ninety-eight? Then who the hell called?",
+      "ttsText": "You lift the binoculars. Wait... condemned since ninety-eight? Then who the hell called?",
+      "emotion": "shocked_disbelief_low_bite",
+      "pauseAfterSec": 0.45,
+      "hud": {
+        "nightLabel": "DAY 1 / 7",
+        "clock": "2:15 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "Brief binocular lift POV -> SINGLE FULL-FRAME 9:16 dramatic ember-night shot of condemned Tower Two firmly grounded on ridge mound with X-boarded dark cab, riveted CONDEMNED 1998 sign, crisp upper-right zoomed circular magnifier inset, and full sky/foreground balance (NO cramped top/bottom split!).",
+      "handPropAgency": "Curved gloved hands lift rubber binocular barrels up to frame.",
+      "forbiddenReveals": [],
+      "sfxCue": "Sharp breath inhale + hollow sub-bass thump on reveal.",
+      "captionHtml": "You lift the binoculars. Wait… <span class='red'>condemned since ninety-eight?</span> Then <span class='red'>who the hell called?</span>",
+      "captionChunks": [
+        {
+          "rawStart": 0,
+          "rawEnd": 1.85,
+          "html": "You lift the binoculars."
+        },
+        {
+          "rawStart": 1.85,
+          "rawEnd": 4.95,
+          "html": "Wait… <span class='red'>condemned since ninety-eight?</span>"
+        },
+        {
+          "rawStart": 4.95,
+          "rawEnd": 6.98,
+          "html": "Then <span class='red'>who the hell called?</span>"
+        }
+      ]
+    },
+    {
+      "id": "b11",
+      "shotKind": "dead_air_clang",
+      "speaker": "silence",
+      "text": "",
+      "silenceDurationSec": 3.8,
+      "pauseAfterSec": 0,
+      "hud": {
+        "nightLabel": "DAY 1 / 7",
+        "clock": "2:15 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "High-angle wooden cabin FLOOR in cool moonlight: wispy smoke + flickering orange underglow leaking up around floor trapdoor cracks; sharp CLANG. cracks vibrate clear of pull ring and bolt at end of silence.",
+      "handPropAgency": false,
+      "forbiddenReveals": [],
+      "sfxCue": "Pure dead silence (<= -55 dB) -> metallic stair-rung CLANG.",
+      "captionHtml": ""
+    },
+    {
+      "id": "b12",
+      "shotKind": "margo_close_twist",
+      "speaker": "margo",
+      "text": "Hey! The line just went down and smoke's everywhere! Please... open the hatch.",
+      "ttsText": "Hey! The line just went down and smoke's everywhere! Please... open the hatch.",
+      "emotion": "urgent_scared_human_close",
+      "pauseAfterSec": 0.9,
+      "hud": {
+        "nightLabel": "DAY 1 / 7",
+        "clock": "2:15 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "Urgent 1.06x push on high-angle cabin FLOOR: docked yellow comms badge upper-right w/ active green voice wave ('NO STATIC · CLOSE'), wispy smoke + orange underglow, hatch shaking w/ THUD! cracks & flying dust puffs on knock1/knock2.",
+      "handPropAgency": false,
+      "forbiddenReveals": [],
+      "sfxCue": "Clean dry close-mic click -> user-provided stability-15 panicked breathless Margo plea -> muffled cough -> two knocks under floorboards.",
+      "captionHtml": "“Hey! The line just went down and <span class='red'>smoke’s everywhere!</span> Please… <span class='red'>open the hatch.</span>”",
+      "captionChunks": [
+        {
+          "rawStart": 0.05,
+          "rawEnd": 3.54,
+          "html": "“Hey! The line just went down and <span class='red'>smoke’s everywhere!</span>”"
+        },
+        {
+          "rawStart": 3.54,
+          "rawEnd": 5.642,
+          "html": "“Please… <span class='red'>open the hatch.</span>”"
+        }
+      ]
+    },
+    {
+      "id": "b13",
+      "shotKind": "narrated_dilemma",
+      "speaker": "narrator",
+      "text": "Nothing's lived in that cab for decades. You have one flare left. And someone's coughing under your floor.",
+      "emotion": "cold_final",
+      "pauseAfterSec": 0.65,
+      "hud": {
+        "nightLabel": "DAY 1 / 7",
+        "clock": "2:16 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "Dread pull on high-angle cabin FLOOR: trembling smoke-leaking trapdoor center, laced boots stepping back lower-left, curved gloved forearm gripping glowing red FLARE 1 / 1 tube unobstructed beside the bolt.",
+      "handPropAgency": "Curved gloved hand holds glowing red FLARE 1 / 1 tube ready.",
+      "forbiddenReveals": [],
+      "sfxCue": "Deep sub-bass swell + climbing fire roar + faint wheeze under floorboards.",
+      "captionHtml": "Nothing’s lived in that cab <span class='red'>for decades.</span> You have <span class='hl'>one flare</span> left. And someone’s <span class='red'>coughing under your floor.</span>",
+      "captionChunks": [
+        {
+          "rawStart": 0,
+          "rawEnd": 2.85,
+          "html": "Nothing’s lived in that cab <span class='red'>for decades.</span>"
+        },
+        {
+          "rawStart": 2.85,
+          "rawEnd": 4.63,
+          "html": "You have <span class='hl'>one flare</span> left."
+        },
+        {
+          "rawStart": 4.63,
+          "rawEnd": 6.98,
+          "html": "And someone’s <span class='red'>coughing under your floor.</span>"
+        }
+      ]
+    },
+    {
+      "id": "b14",
+      "shotKind": "choice_modal",
+      "speaker": "ui",
+      "text": "",
+      "pauseAfterSec": 4.9,
+      "hud": {
+        "nightLabel": "DAY 1 / 7",
+        "clock": "2:16 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "High-stakes binary comic modal over brighter ember-lit 3D tower silhouette (zero pine shards): A · OPEN THE TRAPDOOR (COST · RULE 2 BROKEN · LET IT IN) vs B · BRACE IT & POP FLARE (COST · LAST FLARE 1 -> 0) + delayed yellow FOLLOW FOR DAY 2 pill.",
+      "handPropAgency": false,
+      "forbiddenReveals": [],
+      "sfxCue": "Deep sub thud on modal pop + crisp chime on follow pill.",
+      "captionHtml": ""
+    }
+  ],
+  "endingChoice": {
+    "ruleReminderEyebrow": "2:16 AM · WIRE CUT · TOWER TWO CONDEMNED",
+    "ruleReminderCards": [
+      {
+        "title": "RULE 2 · TRAPDOOR",
+        "body": "Once the sun drops, never open the trapdoor."
+      },
+      {
+        "title": "LAST FLARE · 1 / 1",
+        "body": "Calls rescue — and lights up your exact position."
+      }
+    ],
+    "question": "WHAT DO YOU DO?",
+    "optionA": {
+      "label": "A · OPEN THE TRAPDOOR",
+      "costBadge": "COST · RULE 2 BROKEN · LET IT IN",
+      "hudScar": "RULE 2 BROKEN"
+    },
+    "optionB": {
+      "label": "B · BRACE IT & POP FLARE",
+      "costBadge": "COST · LAST FLARE (1 -> 0)",
+      "hudScar": "FLARE: 0 / 1"
+    },
+    "footer": "COMMENT A OR B · MOST COMMENTS DECIDE",
+    "followPill": "FOLLOW FOR DAY 2"
+  },
+  "lock": {
+    "status": "LOCKED",
+    "lockedAt": "2026-12-29T17:18:45.799Z",
+    "sha256": "13b27e679c78a15039918d5d729190acb04d0a21c4fd7c66e756c59ba40f3967",
+    "metrics": {
+      "beatCount": 14,
+      "spokenLineCount": 12,
+      "spokenWords": 145,
+      "estimatedSpokenSec": 65.91,
+      "estimatedVoiceDensityPct": 70.1,
+      "maxSingleSilenceSec": 4.9
+    }
+  }
+}

@@ -1,0 +1,408 @@
+{
+  "slug": "ashline-day-02b",
+  "series": "ASHLINE",
+  "episode": "Day 2 / 7 (Branch B) — The Light You Sent",
+  "genre": "rules-horror",
+  "targetDurationSec": 82,
+  "maxReusableSets": 7,
+  "sets": [
+    "trapdoor_floor_topdown",
+    "flare_sky_valley",
+    "tower_interior_desk",
+    "catwalk_flare_shell",
+    "valley_dawn_ash",
+    "tower2_condemned_fullframe"
+  ],
+  "characters": [
+    {
+      "id": "lookout_pov",
+      "name": "You (Tower One Lookout)",
+      "role": "protagonist",
+      "visualNotes": "Rust-amber canvas ranger sleeve, dark-brown leather glove, boots; HUD scar FLARE: 0/1."
+    },
+    {
+      "id": "margo",
+      "name": "Margo",
+      "role": "radio_neighbor_mystery",
+      "visualNotes": "ElevenLabs voice NcWeYO7gk2SYzLw7EAMd — urgent warning after flare echo, unsettling twist at dawn."
+    }
+  ],
+  "rules": [
+    {
+      "num": 1,
+      "text": "Log every light on the ridge."
+    },
+    {
+      "num": 2,
+      "text": "Once the sun drops, never open the trapdoor."
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "shotKind": "branch_b_fire_flare",
+      "speaker": "narrator",
+      "text": "You kept the trapdoor bolted. You fired your last flare into the night.",
+      "emotion": "cold_payoff",
+      "pauseAfterSec": 0.65,
+      "hud": {
+        "nightLabel": "DAY 2 / 7 · FLARE: 0 / 1",
+        "clock": "2:17 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "Gloved hand outside cabin window firing blazing crimson-magenta signal flare high into starry indigo sky; bright flare arc paints dark pine ridges red.",
+      "handPropAgency": "Curved gloved hand fires last red FLARE 1/1 canister upward.",
+      "forbiddenReveals": [
+        "second_flare",
+        "screws_loose",
+        "bait_flare"
+      ],
+      "sfxCue": "Loud flare STRIKE hiss -> whistling upward arc.",
+      "captionHtml": "You kept the trapdoor bolted. You fired your <span class='red'>last flare</span> into the night.",
+      "captionChunks": [
+        {
+          "rawStart": 0.44,
+          "rawEnd": 2.38,
+          "html": "You kept the trapdoor bolted."
+        },
+        {
+          "rawStart": 2.73,
+          "rawEnd": 5.04,
+          "html": "You fired your <span class='red'>last flare</span> into the night."
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "shotKind": "second_flare_echo",
+      "speaker": "narrator",
+      "text": "The knocking stopped. Two seconds later—a second red flare shot up from the trees.",
+      "ttsText": "The knocking stopped. Two seconds later—a second red flare shot up from the trees.",
+      "emotion": "shocked_disbelief_low_bite",
+      "pauseAfterSec": 0.85,
+      "hud": {
+        "nightLabel": "DAY 2 / 7 · FLARE: 0 / 1",
+        "clock": "2:18 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "Wide dramatic night valley shot: your dying red flare high overhead left, and an IDENTICAL screaming crimson flare rocketing up much closer from the dark treeline right!",
+      "handPropAgency": false,
+      "forbiddenReveals": [
+        "screws_loose",
+        "bait_flare"
+      ],
+      "sfxCue": "Sudden silence -> sharp distant flare POP & rising hiss.",
+      "captionHtml": "The knocking stopped. Two seconds later—<span class='red'>a second red flare</span> shot up from the trees.",
+      "captionChunks": [
+        {
+          "rawStart": 0,
+          "rawEnd": 1.4,
+          "html": "The knocking stopped."
+        },
+        {
+          "rawStart": 1.78,
+          "rawEnd": 3,
+          "html": "Two seconds later—"
+        },
+        {
+          "rawStart": 3.27,
+          "rawEnd": 5.68,
+          "html": "<span class='red'>a second red flare</span> shot up from the trees."
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "shotKind": "margo_copy_warning",
+      "speaker": "margo",
+      "text": "No—stay inside! That wasn't rescue. Nobody else has flares up here.",
+      "ttsText": "[panicked] No—stay inside! [gasp] That wasn't rescue. Nobody else has flares up here.",
+      "emotion": "urgent_scared_human_close",
+      "pauseAfterSec": 0.8,
+      "hud": {
+        "nightLabel": "DAY 2 / 7 · FLARE: 0 / 1",
+        "clock": "2:18 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "Red-lit window bay matching s02 illuminated by twin crimson sky glows; yellow CH 2 radio wave spiking frantic.",
+      "handPropAgency": false,
+      "forbiddenReveals": [
+        "screws_loose",
+        "bait_flare"
+      ],
+      "sfxCue": "Dry radio snap -> terrified breathless Margo warning.",
+      "captionHtml": "“No—<span class='red'>stay inside!</span> That wasn’t rescue. Nobody else has flares up here.”",
+      "captionChunks": [
+        {
+          "rawStart": 0,
+          "rawEnd": 1.75,
+          "html": "“No—<span class='red'>stay inside!</span>"
+        },
+        {
+          "rawStart": 2.96,
+          "rawEnd": 4.25,
+          "html": "That wasn’t rescue."
+        },
+        {
+          "rawStart": 4.71,
+          "rawEnd": 6.45,
+          "html": "Nobody else has flares up here.”"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "shotKind": "ash_dawn_empty_sill",
+      "speaker": "narrator",
+      "text": "Dawn comes thick with red ash. Flare slot's empty. Zero left.",
+      "emotion": "weary_atmospheric",
+      "pauseAfterSec": 0.7,
+      "hud": {
+        "nightLabel": "DAY 2 / 7 · FLARE: 0 / 1",
+        "clock": "6:09 AM",
+        "danger": false
+      },
+      "mustSeeVisual": "3D Three.js Ben-Day halftone smoky ash-dawn Firewatch vista (muted crimson-amber-slate sky, drifting circular ash flecks, Tower One right, distant Tower Two left).",
+      "handPropAgency": false,
+      "forbiddenReveals": [
+        "screws_loose",
+        "bait_flare"
+      ],
+      "sfxCue": "Cold morning wind + hollow metal shell rattle.",
+      "captionHtml": "Dawn comes thick with red ash. Flare slot’s empty. <span class='red'>Zero left.</span>",
+      "captionChunks": [
+        {
+          "rawStart": 0,
+          "rawEnd": 2.48,
+          "html": "Dawn comes thick with red ash."
+        },
+        {
+          "rawStart": 2.83,
+          "rawEnd": 4.25,
+          "html": "Flare slot’s empty."
+        },
+        {
+          "rawStart": 4.46,
+          "rawEnd": 5.44,
+          "html": "<span class='red'>Zero left.</span>"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "shotKind": "bolt_screws_turning",
+      "speaker": "narrator",
+      "text": "You check the trapdoor. Fresh scratches line the seam—and the bolt screws are half turned out.",
+      "emotion": "quiet_dread",
+      "pauseAfterSec": 0.8,
+      "hud": {
+        "nightLabel": "DAY 2 / 7 · FLARE: 0 / 1",
+        "clock": "6:14 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "Macro top-down close-up on bolted iron hatch bracket in cold morning light: pale wood scratch marks along seam, two heavy steel screws clearly backed half-way out with tiny metal shavings.",
+      "handPropAgency": "Curved gloved hand gently presses down testing loose bolt plate.",
+      "forbiddenReveals": [
+        "bait_flare"
+      ],
+      "sfxCue": "Metallic screw creak + taut wood strain.",
+      "captionHtml": "You check the trapdoor. Fresh scratches line the seam—and the <span class='red'>bolt screws are half turned out.</span>",
+      "captionChunks": [
+        {
+          "rawStart": 0.56,
+          "rawEnd": 2.18,
+          "html": "You check the trapdoor."
+        },
+        {
+          "rawStart": 2.63,
+          "rawEnd": 6.82,
+          "html": "Fresh scratches line the seam—and the <span class='red'>bolt screws are half turned out.</span>"
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "shotKind": "chalk_canister_clue",
+      "speaker": "narrator",
+      "text": "Down at the base of your stairs sits a spent flare shell. Scrawled in chalk: Day Two.",
+      "emotion": "steady_ominous",
+      "pauseAfterSec": 0.75,
+      "hud": {
+        "nightLabel": "DAY 2 / 7 · FLARE: 0 / 1",
+        "clock": "6:18 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "Full-frame ash-dawn view looking down from Tower One rail onto dark pine base: spent scorched red flare shell + crisp circular magnifier inset reading handwritten white chalk 'DAY 2'.",
+      "handPropAgency": false,
+      "forbiddenReveals": [
+        "bait_flare"
+      ],
+      "sfxCue": "Wind gust + hollow low brass drone.",
+      "captionHtml": "Down at the base of your stairs sits a spent flare shell. Scrawled in chalk: <span class='hl'>Day Two.</span>",
+      "captionChunks": [
+        {
+          "rawStart": 0.52,
+          "rawEnd": 4.48,
+          "html": "Down at the base of your stairs sits a spent flare shell."
+        },
+        {
+          "rawStart": 4.86,
+          "rawEnd": 6.24,
+          "html": "Scrawled in chalk:"
+        },
+        {
+          "rawStart": 6.54,
+          "rawEnd": 7.26,
+          "html": "<span class='hl'>Day Two.</span>"
+        }
+      ]
+    },
+    {
+      "id": "b07",
+      "shotKind": "margo_dispatch_twist",
+      "speaker": "margo",
+      "text": "Wait... Dispatch checked the roster. Nobody's supposed to be in Tower One.",
+      "ttsText": "[hushed] Wait... Dispatch checked the roster. [sigh] Nobody's supposed to be in Tower One.",
+      "emotion": "quiet_dread_radio",
+      "pauseAfterSec": 0.9,
+      "hud": {
+        "nightLabel": "DAY 2 / 7 · FLARE: 0 / 1",
+        "clock": "6:19 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "Consistent s02 cabin window bay in cold ash-dawn light: yellow CH 2 radio green wave flickering, empty flare spot on right sill visibly blank.",
+      "handPropAgency": false,
+      "forbiddenReveals": [
+        "bait_flare"
+      ],
+      "sfxCue": "Soft analog radio click -> shaken hushed Margo twist.",
+      "captionHtml": "“Wait… Dispatch checked the roster. <span class='red'>Nobody’s supposed to be in Tower One.</span>”",
+      "captionChunks": [
+        {
+          "rawStart": 0,
+          "rawEnd": 0.85,
+          "html": "“Wait…"
+        },
+        {
+          "rawStart": 1.29,
+          "rawEnd": 3.05,
+          "html": "Dispatch checked the roster."
+        },
+        {
+          "rawStart": 3.52,
+          "rawEnd": 6.16,
+          "html": "<span class='red'>Nobody’s supposed to be in Tower One.</span>”"
+        }
+      ]
+    },
+    {
+      "id": "b08",
+      "shotKind": "dead_air_tap",
+      "speaker": "silence",
+      "text": "",
+      "silenceDurationSec": 3.5,
+      "pauseAfterSec": 0,
+      "hud": {
+        "nightLabel": "DAY 2 / 7 · FLARE: 0 / 1",
+        "clock": "6:19 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "Window looking out onto empty smoky catwalk railing; silence holds, then two crisp TAP-TAP impact cracks strike outside the window glass.",
+      "handPropAgency": false,
+      "forbiddenReveals": [],
+      "sfxCue": "Pure dead silence (<= -55 dB) -> two crisp glass taps TAP-TAP.",
+      "captionHtml": ""
+    },
+    {
+      "id": "b09",
+      "shotKind": "bait_flare_rail",
+      "speaker": "narrator",
+      "text": "On your catwalk rail sits a brand-new flare. One of one. Still smoking.",
+      "emotion": "cold_final",
+      "pauseAfterSec": 0.7,
+      "hud": {
+        "nightLabel": "DAY 2 / 7 · FLARE: 0 / 1",
+        "clock": "6:20 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "Crisp full-frame exterior sill macro: a soot-smudged red FLARE 1 / 1 tube resting upright on the wooden catwalk rail right outside the locked shutter glass, thin curl of gray warmth rising.",
+      "handPropAgency": "Curved gloved hand stops inches behind locked glass facing the soot-stained flare.",
+      "forbiddenReveals": [],
+      "sfxCue": "Deep sub-bass swell + faint metal tick.",
+      "captionHtml": "On your catwalk rail sits a brand-new flare. <span class='hl'>One of one.</span> Still smoking.",
+      "captionChunks": [
+        {
+          "rawStart": 0.48,
+          "rawEnd": 3.36,
+          "html": "On your catwalk rail sits a brand-new flare."
+        },
+        {
+          "rawStart": 3.68,
+          "rawEnd": 4.5,
+          "html": "<span class='hl'>One of one.</span>"
+        },
+        {
+          "rawStart": 4.72,
+          "rawEnd": 5.62,
+          "html": "Still smoking."
+        }
+      ]
+    },
+    {
+      "id": "b10",
+      "shotKind": "choice_modal",
+      "speaker": "ui",
+      "text": "",
+      "pauseAfterSec": 4.9,
+      "hud": {
+        "nightLabel": "DAY 2 / 7 · FLARE: 0 / 1",
+        "clock": "6:20 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "High-stakes binary comic modal over ash-dawn 3D Tower One silhouette: A · TAKE THE NEW FLARE vs B · OPEN THE LOOSE HATCH + delayed FOLLOW FOR DAY 3 pill.",
+      "handPropAgency": false,
+      "forbiddenReveals": [],
+      "sfxCue": "Deep sub thud -> crisp chime on follow pill.",
+      "captionHtml": ""
+    }
+  ],
+  "endingChoice": {
+    "ruleReminderEyebrow": "6:20 AM · FLARE 0 / 1 · BOLT SCREWS LOOSE",
+    "ruleReminderCards": [
+      {
+        "title": "OUTSIDE RAIL",
+        "body": "A fresh FLARE 1/1 — still smoking — sits outside the glass."
+      },
+      {
+        "title": "TRAPDOOR BOLT",
+        "body": "Screws are already halfway turned out from below."
+      }
+    ],
+    "question": "WHAT DO YOU DO?",
+    "optionA": {
+      "label": "A · TAKE THE NEW FLARE",
+      "costBadge": "COST · UNLOCK GLASS · EXPOSED",
+      "hudScar": "WINDOW OPEN"
+    },
+    "optionB": {
+      "label": "B · UNBOLT & CHECK BELOW",
+      "costBadge": "COST · RULE 2 BROKEN · NO FLARE",
+      "hudScar": "RULE 2 BROKEN"
+    },
+    "footer": "COMMENT A OR B · MOST COMMENTS DECIDE",
+    "followPill": "FOLLOW FOR DAY 3"
+  },
+  "lock": {
+    "status": "LOCKED",
+    "lockedAt": "2026-12-29T18:03:52.692Z",
+    "sha256": "80d695fd1e28d5fe708e80095bad426917ef3b58a9d94220c6fc3246b6565f5f",
+    "metrics": {
+      "beatCount": 10,
+      "spokenLineCount": 8,
+      "spokenWords": 107,
+      "estimatedSpokenSec": 48.64,
+      "estimatedVoiceDensityPct": 59.3,
+      "maxSingleSilenceSec": 4.9
+    }
+  }
+}

@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>ASHLINE — Day 1 / 7: Bearing 247</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1080px; height: 1920px; overflow: hidden;
+      background: #0E0F14; font-family: 'Impact', 'Arial Black', sans-serif;
+    }
+    #gl-canvas { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; }
+    #panel-canvas { position: absolute; inset: 0; width: 1080px; height: 1920px; display: none; z-index: 20; }
+    #scene-dim { position: absolute; inset: 0; z-index: 25; pointer-events: none; opacity: 0; background: rgba(14,10,20,0.88); }
+
+    #gutter-wipe {
+      position: absolute; left: 0; top: -160px; width: 420px; height: 2240px;
+      z-index: 39; pointer-events: none; opacity: 0;
+      background: #0E0F14; border-left: 24px solid #FFD166; border-right: 24px solid #FFD166;
+      transform: skewX(-12deg) translateX(1500px);
+    }
+
+    #halftone-vignette {
+      position: absolute; inset: 0; pointer-events: none; z-index: 42;
+      background-image: radial-gradient(rgba(14,15,20,0.22) 2.0px, transparent 2.2px);
+      background-size: 16px 16px;
+      -webkit-mask-image: radial-gradient(ellipse 74% 74% at 50% 48%, transparent 56%, black 100%);
+      mask-image: radial-gradient(ellipse 74% 74% at 50% 48%, transparent 56%, black 100%);
+      border: 16px solid #0E0F14;
+    }
+
+    /* MINIMAL 2-LINE HUD (Locked 2026-12-29 spec — no loc bar, no status badge row!) */
+    #hud { position: absolute; left: 56px; top: 152px; z-index: 32; color: #F0EAD8; }
+    .hud-night {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: #0E0F14; border: 4px solid #FFD166; padding: 6px 16px;
+      font-family: 'Arial Black', sans-serif; font-size: 22px; letter-spacing: 2px;
+      box-shadow: 5px 5px 0 #0E0F14;
+    }
+    .hud-dot { width: 12px; height: 12px; border-radius: 50%; background: #E63946; }
+    .hud-clock {
+      font-size: 82px; line-height: 0.96; letter-spacing: 1px; margin-top: 8px;
+      color: #F0EAD8; -webkit-text-stroke: 6.5px #0E0F14; paint-order: stroke fill;
+      text-shadow: 6px 6px 0 #0E0F14;
+    }
+    .hud-clock.danger { color: #FF5B52; }
+
+    /* Beat 1 Firewatch CMY-split Title Snap + Yellow Callout Pill — crisp air above AND below! */
+    #title-wrap {
+      position: absolute; left: 96px; right: 32px; top: 300px; z-index: 33;
+      text-align: center; pointer-events: none; opacity: 0;
+    }
+    #title-pill > span {
+      display: inline-block; background: #FFD166; color: #0E0F14;
+      border: 6px solid #0E0F14; padding: 6px 22px;
+      font-family: 'Arial Black', sans-serif; font-size: 23px; letter-spacing: 2.2px;
+      box-shadow: 6px 6px 0 #0E0F14; transform: rotate(1.4deg);
+      margin-bottom: 10px;
+    }
+    .cmy-title {
+      font-size: 132px; line-height: 0.90; letter-spacing: 4px;
+      color: #FFF4E0; -webkit-text-stroke: 11px #0E0F14; paint-order: stroke fill;
+      text-shadow: -9px -3px 0 #FF1E8E, 9px 3px 0 #00E5FF, 0px 10px 0 #0E0F14;
+      transform: rotate(-2.0deg);
+    }
+
+    /* High-Stakes Binary Choice Modal */
+    #choice-modal {
+      position: absolute; left: 72px; right: 72px; top: 410px; z-index: 33;
+      background: #F0EAD8; border: 11px solid #0E0F14; border-radius: 24px;
+      box-shadow: 0 0 0 7px #FFFFFF, 20px 20px 0 #D83A34;
+      padding: 36px 28px 28px; text-align: center; transform: rotate(-1.2deg); opacity: 0;
+    }
+    .vm-eye { font-family: 'Arial Black', sans-serif; font-size: 22px; letter-spacing: 1.8px; color: #D83A34; margin-bottom: 10px; }
+    .vm-q { font-size: 82px; line-height: 0.95; color: #0E0F14; margin-bottom: 26px; }
+    .vm-btns { display: flex; flex-direction: column; gap: 18px; margin-bottom: 22px; }
+    .vm-btn { padding: 20px 16px 18px; border: 8px solid #0E0F14; border-radius: 16px; color: #FFFFFF; box-shadow: 8px 8px 0 #0E0F14; }
+    .vm-btn.a { background: #2A7B6F; }
+    .vm-btn.b { background: #D83A34; }
+    .vm-label { font-size: 45px; letter-spacing: 1.2px; line-height: 1.02; }
+    .vm-cost {
+      display: inline-block; margin-top: 8px; background: #0E0F14; color: #FFD166;
+      border: 3px solid #F0EAD8; border-radius: 6px; padding: 4px 14px;
+      font-family: 'Arial Black', sans-serif; font-size: 19px; letter-spacing: 1.4px;
+    }
+    .vm-foot { font-family: 'Arial Black', sans-serif; font-size: 22px; letter-spacing: 1.4px; color: #263245; }
+
+    #follow-pill { position: absolute; left: 0; right: 0; top: 1126px; z-index: 34; text-align: center; opacity: 0; }
+    #follow-pill > span {
+      display: inline-block; background: #FFD166; color: #0E0F14;
+      border: 8px solid #0E0F14; border-radius: 999px; padding: 13px 40px;
+      font-size: 35px; letter-spacing: 2px;
+      box-shadow: 0 0 0 6px rgba(14,15,20,0.85), 9px 9px 0 #0E0F14;
+      transform: rotate(1.5deg);
+    }
+
+    #speaker-tag { position: absolute; left: 0; right: 0; top: 1152px; z-index: 35; text-align: center; opacity: 0; }
+    #speaker-tag > span {
+      display: inline-block; font-family: 'Arial Black', sans-serif; font-size: 22px; letter-spacing: 2px;
+      padding: 5px 18px; border: 4px solid #0E0F14; background: #E09F3E; color: #0E0F14;
+      box-shadow: 4px 4px 0 #0E0F14;
+    }
+    #speaker-tag > span.alert { background: #D83A34; color: #FFFFFF; }
+
+    #caption-bar { position: absolute; left: 44px; right: 44px; top: 1218px; z-index: 35; text-align: center; opacity: 0; }
+    #caption-bar > span {
+      display: inline-block; font-family: 'Arial Black', 'Impact', sans-serif; font-weight: 900;
+      font-size: 36px; line-height: 1.18; color: #F0EAD8; background: rgba(14,15,20,0.92);
+      padding: 10px 22px; border: 5px solid #0E0F14; border-radius: 10px;
+      box-shadow: 7px 7px 0 #0E0F14; text-transform: uppercase;
+    }
+    #caption-bar .hl  { color: #FFD166; }
+    #caption-bar .red { color: #FF5B52; }
+  </style>
+</head>
+<body>
+  <canvas id="gl-canvas" width="1080" height="1920"></canvas>
+  <canvas id="panel-canvas" width="1080" height="1920"></canvas>
+  <div id="scene-dim"></div>
+  <div id="gutter-wipe"></div>
+  <div id="halftone-vignette"></div>
+
+  <div id="hud">
+    <div class="hud-night"><span class="hud-dot"></span> DAY 1 / 7</div>
+    <div class="hud-clock" id="hud-clock">7:42 PM</div>
+  </div>
+
+  <div id="title-wrap">
+    <div id="title-pill"><span>SHOSHONE PINES · WATCH 1</span></div>
+    <div class="cmy-title" id="cmy-title">ASHLINE</div>
+  </div>
+
+  <div id="choice-modal">
+    <div class="vm-eye">2:16 AM · WIRE CUT · TOWER TWO CONDEMNED</div>
+    <div class="vm-q">WHAT DO YOU DO?</div>
+    <div class="vm-btns">
+      <div class="vm-btn a">
+        <div class="vm-label">A · OPEN THE TRAPDOOR</div>
+        <div class="vm-cost">COST · RULE 2 BROKEN · LET IT IN</div>
+      </div>
+      <div class="vm-btn b">
+        <div class="vm-label">B · BRACE IT &amp; POP FLARE</div>
+        <div class="vm-cost">COST · LAST FLARE (1 → 0)</div>
+      </div>
+    </div>
+    <div class="vm-foot">COMMENT A OR B · MOST COMMENTS DECIDE</div>
+  </div>
+  <div id="follow-pill"><span>FOLLOW FOR DAY 2</span></div>
+
+  <div id="speaker-tag"><span id="speaker-text"></span></div>
+  <div id="caption-bar"><span id="caption-text"></span></div>
+
+  <script src="../../../../engine/vendor/three.min.js"></script>
+  <script src="../../../../engine/qa-probe.js"></script>
+  <script src="../../../../engine/halftone-shader-v2.js"></script>
+  <script src="../../../../engine/comic-fx.js"></script>
+  <script src="src/ashline-sets.js"></script>
+  <script src="src/ashline-panels.js"></script>
+  <script src="src/story-config.js"></script>
+  <script>
+    const W = 1080, H = 1920;
+    const STORY = window.ASHLINE_D1;
+    window.STORY = STORY;
+    const PANELS = window.ASHLINE_PANELS;
+
+    const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('gl-canvas'), antialias: false, preserveDrawingBuffer: true });
+    renderer.setSize(W, H, false); renderer.setPixelRatio(1);
+    renderer.setClearColor('#D94B38', 1);
+
+    const scene = new THREE.Scene();
+    scene.fog = new THREE.Fog('#D94B38', 24, 92);
+    const camera = new THREE.PerspectiveCamera(46, W / H, 0.1, 140);
+
+    const world = window.ASHLINE_WORLD.createValleyWorld();
+    scene.add(world.group);
+
+    if (window.ComicQA) {
+      window.ComicQA.registerSurface('ridgeNear', world.SURFACES.ridgeNear);
+      window.ComicQA.registerSurface('towerTwoPeak', world.SURFACES.towerTwoPeak);
+      window.ComicQA.registerActor('tower_one', world.towerOne.group, { surface: 'ridgeNear', role: 'prop', checkShadow: false, checkCrop: false });
+      window.ComicQA.registerActor('tower_two', world.towerTwo.group, { surface: 'towerTwoPeak', role: 'prop', checkShadow: false, checkCrop: false });
+    }
+
+    const panelCanvas = document.getElementById('panel-canvas');
+    const pCtx = panelCanvas.getContext('2d');
+    const sceneDim = document.getElementById('scene-dim');
+    const gutterWipe = document.getElementById('gutter-wipe');
+    const hud = document.getElementById('hud');
+    const hudClock = document.getElementById('hud-clock');
+    const titleWrap = document.getElementById('title-wrap');
+    const cmyTitle = document.getElementById('cmy-title');
+    const choiceModal = document.getElementById('choice-modal');
+    const followPill = document.getElementById('follow-pill');
+    const speakerTag = document.getElementById('speaker-tag');
+    const speakerText = document.getElementById('speaker-text');
+    const capBar = document.getElementById('caption-bar');
+    const capText = document.getElementById('caption-text');
+
+    const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+    const lerp = (a, b, k) => a + (b - a) * k;
+    const smooth = (k) => k * k * (3 - 2 * k);
+    const easeOutBack = (x) => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+    const stripHtml = (s) => (s || '').replace(/<[^>]+>/g, '');
+
+    function animateGutters(t) {
+      const centers = STORY.wipes || [];
+      for (const c of centers) {
+        if (Math.abs(t - c) < 0.13) {
+          const p = (t - (c - 0.13)) / 0.26;
+          gutterWipe.style.opacity = 1;
+          gutterWipe.style.transform = `skewX(-12deg) translateX(${lerp(1450, -1450, smooth(p))}px)`;
+          return;
+        }
+      }
+      gutterWipe.style.opacity = 0;
+    }
+
+    function renderAt(t) {
+      pCtx.clearRect(0, 0, W, H);
+      panelCanvas.style.display = 'none';
+      sceneDim.style.opacity = 0;
+      titleWrap.style.opacity = 0;
+      choiceModal.style.opacity = 0;
+      followPill.style.opacity = 0;
+      world.group.visible = false;
+      world.fireGlowMesh.material.opacity = 0;
+      world.embers.update(t, 0);
+      animateGutters(t);
+
+      const shot = STORY.shots.find((s) => t >= s.start && t < s.end) || STORY.shots[STORY.shots.length - 1];
+      const lt = t - shot.start;
+      const sd = Math.max(0.01, shot.end - shot.start);
+      const k = clamp(lt / sd, 0, 1);
+      const is3D = shot.kind === 'valley_sunset_open' || shot.kind === 'choice_modal';
+
+      switch (shot.kind) {
+        case 'valley_sunset_open': {
+          world.group.visible = true;
+          const m = world.applyMood('sunset', t);
+          renderer.setClearColor(m.fog, 1);
+          scene.fog.color.set(m.fog); scene.fog.near = m.fogNear; scene.fog.far = m.fogFar;
+          world.birds.group.visible = true;
+          world.birds.update(t);
+          // Sweeping parallax Firewatch vista framing BOTH towers & sagging copper wire with upper sky headroom!
+          camera.position.set(lerp(-1.25, 0.25, smooth(k)), lerp(9.9, 9.4, smooth(k)), lerp(15.6, 13.0, smooth(k)));
+          camera.lookAt(-0.45, 8.9, -9.5);
+          // Snappy CMY-split ASHLINE title pop during 0.15s -> 3.6s!
+          if (lt < 3.6) {
+            const pop = clamp((lt - 0.12) / 0.26, 0, 1);
+            const fadeOut = lt > 3.1 ? clamp(1 - (lt - 3.1) / 0.5, 0, 1) : 1;
+            titleWrap.style.opacity = pop * fadeOut;
+            const sc = easeOutBack(pop);
+            const split = lerp(24, 10, smooth(pop));
+            titleWrap.style.transform = `scale(${sc})`;
+            cmyTitle.style.textShadow = `-${split}px -3px 0 #FF1E8E, ${split}px 3px 0 #00E5FF, 0px 12px 0 #0E0F14`;
+          }
+          break;
+        }
+        case 'radio_intro_margo':     panelCanvas.style.display = 'block'; PANELS.drawRadioDesk(pCtx, W, H, lt, t); break;
+        case 'firefinder_rule1':      panelCanvas.style.display = 'block'; PANELS.drawFireFinder(pCtx, W, H, lt, t); break;
+        case 'trapdoor_rule2':        panelCanvas.style.display = 'block'; PANELS.drawTrapdoorScene(pCtx, W, H, lt, t, 'rule2'); break;
+        case 'dusk_wire_shot':        panelCanvas.style.display = 'block'; PANELS.drawCatwalkWire(pCtx, W, H, lt, t, false); break;
+        case 'ritual_montage':        panelCanvas.style.display = 'block'; PANELS.drawRitualMontage(pCtx, W, H, lt, sd, t); break;
+        case 'ritual_lamp_signal':    panelCanvas.style.display = 'block'; PANELS.drawNightLampSignal(pCtx, W, H, lt, t); break;
+        case 'anomaly_wire_snap':     panelCanvas.style.display = 'block'; PANELS.drawWireSnapImpact(pCtx, W, H, lt, t); break;
+        case 'anomaly_cut_closeup':   panelCanvas.style.display = 'block'; PANELS.drawCatwalkWire(pCtx, W, H, lt, t, true); break;
+        case 'anomaly_tower2_split':  panelCanvas.style.display = 'block'; PANELS.drawBinocularsSplit(pCtx, W, H, lt, t); break;
+        case 'dead_air_clang':        panelCanvas.style.display = 'block'; PANELS.drawTrapdoorScene(pCtx, W, H, lt, t, 'dead_air'); break;
+        case 'margo_close_twist':     panelCanvas.style.display = 'block'; PANELS.drawTrapdoorScene(pCtx, W, H, lt, t, 'twist', sd); break;
+        case 'narrated_dilemma':      panelCanvas.style.display = 'block'; PANELS.drawTrapdoorScene(pCtx, W, H, lt, t, 'dilemma'); break;
+        case 'choice_modal': {
+          world.group.visible = true;
+          const m = world.applyMood('ember', t);
+          renderer.setClearColor(m.fog, 1);
+          scene.fog.color.set(m.fog); scene.fog.near = m.fogNear; scene.fog.far = m.fogFar;
+          world.birds.group.visible = false;
+          world.towerTwo.winMat.color.set('#140812'); // Dead condemned Tower Two!
+          world.fireGlowMesh.material.opacity = 0.72 + 0.24 * Math.sin(t * 7);
+          world.embers.update(t, 0.92);
+          camera.position.set(1.85 + Math.sin(t * 0.6) * 0.22, 9.2, 13.0);
+          camera.lookAt(0.35, 8.2, -9.5);
+          sceneDim.style.opacity = 0.56;
+          const mp = clamp(lt / 0.26, 0, 1);
+          choiceModal.style.opacity = mp;
+          choiceModal.style.transform = `rotate(-1.2deg) scale(${easeOutBack(mp)})`;
+          if (lt >= 1.5) {
+            const fp = clamp((lt - 1.5) / 0.24, 0, 1);
+            followPill.style.opacity = fp;
+            followPill.style.transform = `scale(${easeOutBack(fp)})`;
+          }
+          break;
+        }
+      }
+
+      if (shot.kind !== 'choice_modal') {
+        hud.style.opacity = 1;
+        hudClock.textContent = shot.clock;
+        hudClock.className = 'hud-clock' + (shot.danger ? ' danger' : '');
+      } else {
+        hud.style.opacity = 0;
+      }
+
+      const cap = STORY.captions.find((c) => t >= c.s && t < c.e);
+      if (cap) {
+        capBar.style.opacity = 1;
+        capText.innerHTML = cap.html;
+        if (cap.sp) {
+          speakerTag.style.opacity = 1;
+          speakerText.textContent = cap.sp;
+          speakerText.className = cap.spAlert ? 'alert' : '';
+        } else {
+          speakerTag.style.opacity = 0;
+        }
+      } else {
+        capBar.style.opacity = 0;
+        speakerTag.style.opacity = 0;
+      }
+
+      renderer.render(scene, camera);
+
+      if (window.ComicQA) {
+        window.ComicQA.setFrameState({
+          t, shotId: `s${String(shot.id).padStart(2, '0')}`, label: shot.kind,
+          mode: is3D ? 'threejs_3d' : 'canvas2d_panel', camera, scene,
+          forbiddenVisibleIds: shot.forbiddenVisibleIds || [],
+          captionText: cap ? stripHtml(cap.html) : '',
+          motionDigest: Number((t * 2.17).toFixed(4)),
+        });
+      }
+    }
+
+    window.renderAt = renderAt;
+    window.__ready = true;
+    renderAt(0.8);
+  </script>
+</body>
+</html>

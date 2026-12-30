@@ -1,6 +1,45 @@
 # Session Handoff — Exact Repo State & Next Steps
 
-**Last updated:** `2026-12-29`
+**Last updated:** `2026-12-30`
+
+---
+
+## Latest Milestone — *ASHLINE* Day 1 Launched on Instagram & YouTube Shorts!
+
+- **Instagram (`@thehalftonestudio`):** Uploaded [ashline-day1-v6-voiced.mp4](file:///c:/Users/jeffc/Documents/Projects/VideoGen/halftone-engine/series/ashline/episodes/day1/ashline-day1-v6-voiced.mp4) (`80.92s`, `1080×1920`, `-15.7 LUFS`) with custom grid-safe cover (`reel01-cover.jpg`) and em-dash-free copy.
+- **YouTube Shorts (`@TheHalftoneStudio`):** Uploaded Day 1 v6 as first Short (note minor Customization typo spotted: Instagram link label `"Halfstone Studio"` -> `"Halftone Studio"`).
+- **Local Branding Kit (`series/ashline/branding/`, gitignored):** Square `1024×1024` avatar (`ashline-ig-profile.jpg`), `1080×1920` Reel cover (`reel01-cover.jpg`), 4-slide spoiler-free *ASHLINE* teaser carousel (`post02-slide1..4.jpg`, zero em dashes), and native vector `2560×1440` (`0.52 MB`) YouTube banner (`halftone-studio-youtube-banner.jpg`).
+- **Story & Docs Updated:** Added full plain-English Day 1–7 arc + continuity watchlist ([STORY_GUIDE.md](file:///c:/Users/jeffc/Documents/Projects/VideoGen/halftone-engine/series/ashline/STORY_GUIDE.md)); locked `0.0–2.5s` hook rule, `55–68s` Reels sweet spot, `6.5–7.5s` A/B modal hold, brand visual lock, and no-em-dash copy rule across `docs/script-style-guide.md`, `docs/choice-and-stakes-guide.md`, and `docs/decisions-and-learnings.md`.
+- **ElevenLabs Credit Note:** Current `.env` key lacks `user_read` (cannot query live quota via API); local scripts logged **`646 / 10,000`** chars across Day 1 v4 (`300`) + Day 2A (`171`) + Day 2B (`175`) before any manual UI takes.
+- **Next:** Monitor skip/swipe rates (`72h` window) on Day 1, publish **Post 02** teaser carousel, fix `"Halfstone Studio"` typo on YouTube, tally A vs B votes to drop pre-rendered **Day 2A** or **Day 2B**, and review proposed Days 3–7 in `STORY_GUIDE.md`.
+
+---
+
+## Previous Milestone — *ASHLINE* Day 2A & Day 2B BOTH Complete & Verified!
+
+- **Active *ASHLINE* Day 2A Master — "What Came Up" (`64.54s`, `1080×1920`, `24 fps`, stereo `48 kHz AAC`, `8.76 MB`, `-15.7 LUFS / -1.7 dBFS TP`):** [ashline-day2a-voiced.mp4](file:///c:/Users/jeffc/Documents/Projects/VideoGen/halftone-engine/series/ashline/episodes/day2a/ashline-day2a-voiced.mp4)
+  - HUD scar: **`DAY 2 / 7 · RULE 2 BROKEN`**, `FLARE: 1 / 1` intact. Locked SHA-256: `458fa791a3a2` (`11` shots, `24` verbatim silence-synced `captionChunks`, `2.89s` pure dead-air drop shattered by `CREAK.`).
+  - QA Gate: Deterministic probe `0/0/0`, Fidelity `7/7 PASS`, Critic 4 `PASS` (`91–93/100` Margo), Round 2 Sign-Off **`93/100`** (`0` critical / `0` major).
+- **Active *ASHLINE* Day 2B Master — "The Light You Sent" (`60.50s`, `1080×1920`, `24 fps`, stereo `48 kHz AAC`, `8.81 MB`, `-15.9 LUFS / -1.7 dBFS TP`):** [ashline-day2b-voiced.mp4](file:///c:/Users/jeffc/Documents/Projects/VideoGen/halftone-engine/series/ashline/episodes/day2b/ashline-day2b-voiced.mp4)
+  - HUD scar: **`DAY 2 / 7 · FLARE: 0 / 1`**, Rule 2 kept. Locked SHA-256: `80d695fd1e28` (`10` shots, `22` verbatim silence-synced `captionChunks`, `2.88s` pure dead-air drop shattered by `TAP-TAP.`).
+  - QA Gate: Deterministic probe `0/0/0`, Fidelity `7/7 PASS`, Critic 4 `PASS` (`90–94/100` Margo), Round 2 Sign-Off **`94/100`** (`0` critical / `0` major).
+- **Shared Voice / Credit Tally:** Local Qwen3-TTS `narrator` (`f0558d5b5b11`, 13 Day 2 lines, `$0`); ElevenLabs `eleven_v3` `NcWeYO7gk2SYzLw7EAMd` (4 Day 2 Margo lines = `346` chars; cumulative Day 1 + Day 2 **`~646 / 10,000`** free monthly credits ≈ `6.5%`). Temp `frames_ash2a/` & `frames_ash2b/` cleaned.
+- **Next:** Await user feedback on Day 2A/2B, then draft Day 3 branches based on audience vote (`2A`: Pop Flare & Hold vs Go Down in Daylight; `2B`: Take the New Flare vs Unbolt & Check Below).
+
+---
+
+## Previous Milestone — *ASHLINE* Day 1 / 7 (`v6`) + Generalized 4-Critic Pipeline & Docs!
+
+- **Active *ASHLINE* Day 1 Master (`v6`, `80.92s`, `1080×1920`, `24 fps`, stereo `48 kHz AAC`, `-15.7 LUFS / -1.7 dBFS TP`):** [ashline-day1-v6-voiced.mp4](file:///c:/Users/jeffc/Documents/Projects/VideoGen/halftone-engine/series/ashline/episodes/day1/ashline-day1-v6-voiced.mp4)
+  - **Option C expressive narrator (`b10` + `b13`, 0 ElevenLabs credits):** Seamless dead-silence splice (`b10_t1` `0.50–5.55s` rising disbelief `122 Hz` on *"condemned since ninety-eight?"* + `b10_t4` `4.95–6.88s` `156 Hz` surge on *"Then who the hell called?"*) + `b13_t1` (*"Nothing's lived in that cab for decades..."*), `+2.5 dB @ 3.5 kHz` presence EQ matching `b01.wav` (`script.v6.lock.json`, `SHA-256: 13b27e679c78`).
+  - **Verbatim silence-synced subtitles:** `28` `captionChunks` aligned via `silencedetect` and scaled by `atempo`.
+  - **Full-frame `s10` reveal:** Single grounded ember-night condemned Tower Two shot with riveted `CONDEMNED 1998` magnifier inset.
+  - **Panicked stability-15 Margo `b12`:** Integrated user-provided take alongside untouched `v4` `b02`/`b07` (~`300 / 10,000` free monthly credits).
+  - **Prior cuts preserved untouched:** `ashline-day1-voiced.mp4` (v1), `v2`, `v3`, `v4`, `v5`.
+- **Generalized Pipeline & Auditor Upgrades:**
+  - Added **Critic 4** skill: [dialogue-voice-auditor/SKILL.md](file:///c:/Users/jeffc/Documents/Projects/VideoGen/halftone-engine/skills/production/dialogue-voice-auditor/SKILL.md) (integrated into [comic-qa-review/SKILL.md](file:///c:/Users/jeffc/Documents/Projects/VideoGen/halftone-engine/skills/production/comic-qa-review/SKILL.md) — now a **4-critic gate**).
+  - Generalized Alignment Checker via [generic-series-loader.ts](file:///c:/Users/jeffc/Documents/Projects/VideoGen/halftone-engine/engine/alignment-checker/src/adapters/generic-series-loader.ts) + `check:ashline:d1` (15/15 *Platform Zero* unit/regression tests remain green).
+  - Generalized `docs/README.md`, `docs/comic-video-production-playbook.md`, `docs/comic-animation-guide.md` (added Section 8 First-Pass Canvas2D Anti-Bug Checklist), `docs/choice-and-stakes-guide.md`, and `docs/decisions-and-learnings.md` (Sprint 4 learnings) for **all** Halftone Studio series.
 
 ---
 

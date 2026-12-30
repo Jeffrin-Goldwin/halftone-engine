@@ -16,11 +16,14 @@
 | *Lighthouse Night 2* (`DfSN-evRgcr`) | `96.5s` | **`131`** | `1.36` | `8.0` words | `25%` | 5-word branch payoff (*"You chose to stay silent."*); Harlan's cap guilt trap |
 | *Lighthouse Night 3* (`DfU44xdRZa4`) | `104.7s` | **`139`** | `1.33` | `8.2` words | `33%` | 2-word reveal (*"Harlan knew."*); 1-line twist (*"If that was Moss, nobody is coming for you."*) |
 
-### Hard Target Envelope for Suspense / Mystery Shorts (`90–105s`)
-- **Spoken word budget:** **`125–155` words** (NOT `220+` words! Over-writing destroys silence, dread, and visual storytelling).
+### Hard Target Envelope for Suspense / Mystery Shorts (`90–105s` Reference / `55–68s` Reels Sweet Spot)
+- **Instagram Reels sweet spot (Day 3+ default):** **`55–68s`** tight runtime with the **first anomaly or escalation before `15s`** when the story supports it. Longer `80–95s` cuts (like *ASHLINE* Day 1 at `80.9s` / anomaly at `42.0s`) are allowed when setup pays off, **only** if average watch time and retention justify it.
+- **Spoken word budget:** **`125–155` words** for `90–105s` cuts (**`95–125` words** for `55–68s` cuts) — NOT `220+` words! Over-writing destroys silence, dread, and visual storytelling.
 - **Voice density:** **`28%–42%`** spoken time (let sound design, stillness, and animated action carry the other 60%!).
 - **Sentence length:** **`6–10` words avg**; punch twists in **2–5 words** (*"Eleven keys."*, *"Harlan knew."*).
 - **Dead-air drop:** **≥ `3.5s`** near-silent pause right before the final reveal or scare.
+- **Brand visual lock:** Preserve the **2.5D Ben-Day halftone comic-book aesthetic** across all series and Reels — never dilute visual identity chasing generic feed trends.
+- **Human copy rule (no em dashes):** Avoid em dashes (`—`) in all viewer-facing copy (captions, titles, covers, carousels, bios, and pinned comments) — use crisp periods or commas instead so nothing reads AI-generated.
 
 ---
 
@@ -39,7 +42,7 @@ The Script Agent selects the genre engine **first** before writing a single line
 
 ## 3. Verbatim Craft Rules (From All 3 Reference Transcripts + 9 Skills)
 
-1. **Second-Person Present-Tense Hook (`"You..."`):** Put the viewer *inside* the shoes in line 1 (`"You took a job no one else wanted."`). Never start with slow backstory lore.
+1. **Second-Person Present-Tense Danger/Question Hook (`0.0–2.5s`):** Put the viewer *inside* immediate danger or an intriguing mystery question in line 1 (`"0.0–2.5s"` — never burn the opening 3 seconds on calm job/backstory lore; move setup to beat 2).
 2. **Oral Narration QC (Speak Every Line Aloud):**
    - Zero awkward fragments or missing setups (never say *"Stamped with a zero"* without first introducing the key!).
    - Zero physical logic contradictions (never say *"doors slide open"* while a character knocks on closed glass!).

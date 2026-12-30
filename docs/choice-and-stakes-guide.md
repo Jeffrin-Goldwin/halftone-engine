@@ -1,7 +1,7 @@
 # Choice, Value & Stakes Guide (Interactive Serialized Shorts)
 
-> **Why this doc exists:** Viewers only comment on an A/B poll when **both choices feel dangerous, costly, and personal**. Right now, several *Platform Zero* branches collapse into the same outcome with zero lasting cost (*"illusion of choice"*).
-> **Evidence base:** Verified across **all 21 `@oddhourtales` Reels** (3 complete series: *Seven Nights at the Lighthouse*, *The Last Lookout*, and *Ardmore Bravo*, collected `2026-12-28`) + canon audit of [04_AUDIENCE_VOTING_AND_BRANCHES.md](file:///c:/Users/jeffc/Documents/Projects/VideoGen/Scripts/Platform%20Zero/platform_zero_production_bible/04_AUDIENCE_VOTING_AND_BRANCHES.md).
+> **Why this doc exists:** Across **all Halftone Studio serialized Shorts**, viewers only comment on an A/B poll when **both choices feel dangerous, costly, and personal**. Branches that collapse into the same outcome with zero lasting cost (*"illusion of choice"*) kill engagement.
+> **Evidence base:** Verified across **all 21 `@oddhourtales` Reels** (3 complete series: *Seven Nights at the Lighthouse*, *The Last Lookout*, and *Ardmore Bravo*, collected `2026-12-28`) + case-study audit examples in Section 4.
 
 ---
 
@@ -98,4 +98,5 @@ Across the entire account, **comment velocity tracks choice weight directly**:
 - [ ] **Question (`<= 5` words):** Direct second-person present tense (`WHO DO YOU ANSWER?`, `DO YOU GO DOWN?`).
 - [ ] **Buttons (Green vs Red):** Crisp contrasting 2–4 word verbs, optional **micro-cost badge** (`MIGHT START` vs `99 STEPS UP`).
 - [ ] **Footer:** Single clean poll ask (`COMMENT YOUR CHOICE · MOST COMMENTS DECIDE`) — zero "like + save + share + follow" stacking!
+- [ ] **Ending Modal Hold (`6.5–7.5s`):** Hold the final A/B decision screen long enough to read both option labels and cost badges comfortably on a **first pass** without relying solely on auto-looping (*ASHLINE* Day 1/2A/2B used `4.90s`, which is slightly brisk; Day 3+ defaults to `6.5–7.5s` at zero extra TTS cost).
 - [ ] **Delayed Follow Pill:** Pops **`1.5–1.6s` AFTER** the modal lands (`FOLLOW FOR NIGHT X`), never competing with reading the dilemma.

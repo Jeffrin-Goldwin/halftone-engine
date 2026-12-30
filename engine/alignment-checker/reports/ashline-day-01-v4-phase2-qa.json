@@ -1,0 +1,4070 @@
+{
+  "schemaVersion": "1.0.0",
+  "phase": "phase2_full_alignment",
+  "episodeId": "ashline-day-01-v4",
+  "episodeTitle": "ASHLINE — Day 1 / 7 — Bearing 247 (v4 ElevenLabs Human Dialogue)",
+  "generatedAt": "2026-12-29T14:52:49.211Z",
+  "durationSeconds": 80.506,
+  "fps": 24,
+  "animationCadence": "12 FPS on twos inside 24 FPS output",
+  "inputHashes": {
+    "storyConfigHash": "48d20c70a39131728a828228580d437608dfce6e5217a35f75f2e54a4c2173c8",
+    "narrationManifestHash": "419ba597736a7eb1400870a8c114cd17892060b6d20785394323e5e16b9dcadc"
+  },
+  "summary": {
+    "totalScenes": 14,
+    "totalNarrationSegments": 12,
+    "totalStoryEvents": 24,
+    "averageEffectiveScore": 77,
+    "averageConfidence": 0.843,
+    "bandCounts": {
+      "Excellent": 2,
+      "Good": 3,
+      "Needs improvement": 7,
+      "Rejected": 2
+    },
+    "criticalDefectsCount": 0,
+    "cacheHits": 12,
+    "cacheMisses": 0
+  },
+  "readinessGate": {
+    "readyForRender": true,
+    "blockingReasons": [],
+    "missingCriticalEventIds": [],
+    "unresolvedCriticalVisualDefectIds": [],
+    "criticalContinuityFailureIds": [],
+    "unvalidatedRequiredSceneIds": [],
+    "manualOverridesApplied": []
+  },
+  "narrationAnalysis": {
+    "episodeId": "ashline-day-01-v4",
+    "manifestHash": "42c8558b40e353d66bddac61bd68aeab461896f0875d8351f070abd59b0d66f9",
+    "totalSegments": 12,
+    "totalEvents": 24,
+    "cacheHits": 12,
+    "cacheMisses": 0,
+    "segments": [
+      {
+        "segmentId": "b01",
+        "speaker": "narrator",
+        "start": 0.35,
+        "end": 5.192,
+        "rawText": "You took a seven-day fire watch to disappear. Nobody mentioned Tower Two.",
+        "contentHash": "549432a3848991b33bde4f8ee792f22633c2f1dbc27ffbef56a7b7440766c892",
+        "events": [
+          {
+            "id": "b01_e1",
+            "segmentId": "b01",
+            "eventIndex": 0,
+            "orderIndex": 0,
+            "start": 0.35,
+            "end": 3.578,
+            "text": "You took a seven-day fire watch to disappear.",
+            "summary": "You took a seven-day fire watch to disappear.",
+            "characters": [
+              "noah"
+            ],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "neutral",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "b01_e1_ev1",
+                "category": "character",
+                "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": true
+              },
+              {
+                "id": "b01_e1_ev2",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          },
+          {
+            "id": "b01_e2",
+            "segmentId": "b01",
+            "eventIndex": 1,
+            "orderIndex": 1,
+            "start": 3.578,
+            "end": 5.192,
+            "text": "Nobody mentioned Tower Two.",
+            "summary": "Nobody mentioned Tower Two.",
+            "characters": [],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "neutral",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "b01_e2_ev1",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "b02",
+        "speaker": "margo",
+        "start": 6.252,
+        "end": 13.212,
+        "rawText": "Hey, Tower One—you made it up. Left the old pot on; sorry if it's awful.",
+        "contentHash": "9b7e12da116678e8d80c99235062e5ea58dacf6bd21f3daecbd3263d740835eb",
+        "events": [
+          {
+            "id": "b02_e1",
+            "segmentId": "b02",
+            "eventIndex": 0,
+            "orderIndex": 2,
+            "start": 6.252,
+            "end": 9.036,
+            "text": "Hey, Tower One—you made it up.",
+            "summary": "Hey, Tower One—you made it up.",
+            "characters": [
+              "noah"
+            ],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "neutral",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "b02_e1_ev1",
+                "category": "character",
+                "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": true
+              },
+              {
+                "id": "b02_e1_ev2",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          },
+          {
+            "id": "b02_e2",
+            "segmentId": "b02",
+            "eventIndex": 1,
+            "orderIndex": 3,
+            "start": 9.036,
+            "end": 13.212,
+            "text": "Left the old pot on; sorry if it's awful.",
+            "summary": "Left the old pot on; sorry if it's awful.",
+            "characters": [],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "neutral",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "b02_e2_ev1",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "b03",
+        "speaker": "narrator",
+        "start": 14.122,
+        "end": 18.964,
+        "rawText": "Two rules. Rule one: log every light on the ridge.",
+        "contentHash": "da97b2f97ded671309f36dfe4b9fba6d030d8eb77e203548a3a650aa3c26b602",
+        "events": [
+          {
+            "id": "b03_e1",
+            "segmentId": "b03",
+            "eventIndex": 0,
+            "orderIndex": 4,
+            "start": 14.122,
+            "end": 15.09,
+            "text": "Two rules.",
+            "summary": "Two rules.",
+            "characters": [],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "neutral",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "b03_e1_ev1",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          },
+          {
+            "id": "b03_e2",
+            "segmentId": "b03",
+            "eventIndex": 1,
+            "orderIndex": 5,
+            "start": 15.09,
+            "end": 18.964,
+            "text": "Rule one: log every light on the ridge.",
+            "summary": "Rule one: log every light on the ridge.",
+            "characters": [],
+            "actions": [],
+            "props": [
+              "rule-sheet"
+            ],
+            "environments": [],
+            "emotionalState": "neutral",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "b03_e2_ev1",
+                "category": "prop",
+                "description": "Story prop \"rule-sheet\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "b03_e2_ev2",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "b04",
+        "speaker": "narrator",
+        "start": 19.674,
+        "end": 24.306,
+        "rawText": "Rule two: once the sun drops, never open the trapdoor.",
+        "contentHash": "e421cb117c7459f4d486899f118674e5d55ff37e6a81dbbe185326d4bd0f6516",
+        "events": [
+          {
+            "id": "b04_e1",
+            "segmentId": "b04",
+            "eventIndex": 0,
+            "orderIndex": 6,
+            "start": 19.674,
+            "end": 24.306,
+            "text": "Rule two: once the sun drops, never open the trapdoor.",
+            "summary": "Rule two: once the sun drops, never open the trapdoor.",
+            "characters": [],
+            "actions": [],
+            "props": [
+              "rule-sheet"
+            ],
+            "environments": [],
+            "emotionalState": "neutral",
+            "narrativeImportance": "high",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "b04_e1_ev1",
+                "category": "prop",
+                "description": "Story prop \"rule-sheet\" clearly visible and legible.",
+                "required": true
+              },
+              {
+                "id": "b04_e1_ev2",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "b05",
+        "speaker": "narrator",
+        "start": 25.066,
+        "end": 29.417,
+        "rawText": "That single copper wire is your only backup phone if the radio dies.",
+        "contentHash": "faccf50a0844034a094d15d7b544d8ca99487b5697660bf6200208913f2730af",
+        "events": [
+          {
+            "id": "b05_e1",
+            "segmentId": "b05",
+            "eventIndex": 0,
+            "orderIndex": 7,
+            "start": 25.066,
+            "end": 29.417,
+            "text": "That single copper wire is your only backup phone if the radio dies.",
+            "summary": "That single copper wire is your only backup phone if the radio dies.",
+            "characters": [
+              "noah"
+            ],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "neutral",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "b05_e1_ev1",
+                "category": "character",
+                "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": true
+              },
+              {
+                "id": "b05_e1_ev2",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "b06",
+        "speaker": "narrator",
+        "start": 30.227,
+        "end": 34.718,
+        "rawText": "Shutters down. Log the bearing. Two-four-seven. Kill the lamp.",
+        "contentHash": "aef86f455f8c98c9a53a2286bac02f0d62d96f57e37f08ff6843941c30541740",
+        "events": [
+          {
+            "id": "b06_e1",
+            "segmentId": "b06",
+            "eventIndex": 0,
+            "orderIndex": 8,
+            "start": 30.227,
+            "end": 31.225,
+            "text": "Shutters down.",
+            "summary": "Shutters down.",
+            "characters": [],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "neutral",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "b06_e1_ev1",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          },
+          {
+            "id": "b06_e2",
+            "segmentId": "b06",
+            "eventIndex": 1,
+            "orderIndex": 9,
+            "start": 31.225,
+            "end": 33.221,
+            "text": "Log the bearing. Two-four-seven.",
+            "summary": "Log the bearing. Two-four-seven.",
+            "characters": [],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "neutral",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "b06_e2_ev1",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          },
+          {
+            "id": "b06_e3",
+            "segmentId": "b06",
+            "eventIndex": 2,
+            "orderIndex": 10,
+            "start": 33.221,
+            "end": 34.718,
+            "text": "Kill the lamp.",
+            "summary": "Kill the lamp.",
+            "characters": [],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "neutral",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "b06_e3_ev1",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          }
+        ],
+        "confidence": 0.62,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "b07",
+        "speaker": "margo",
+        "start": 35.878,
+        "end": 40.598,
+        "rawText": "Alright, I'm turning in. Get some rest—I'll catch you at sunrise.",
+        "contentHash": "85a2fb96fc3c146413c7d850f40afe773aa7339dcc5e7483f64a5f5216358cc3",
+        "events": [
+          {
+            "id": "b07_e1",
+            "segmentId": "b07",
+            "eventIndex": 0,
+            "orderIndex": 11,
+            "start": 35.878,
+            "end": 37.594,
+            "text": "Alright, I'm turning in.",
+            "summary": "Alright, I'm turning in.",
+            "characters": [],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "neutral",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "b07_e1_ev1",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          },
+          {
+            "id": "b07_e2",
+            "segmentId": "b07",
+            "eventIndex": 1,
+            "orderIndex": 12,
+            "start": 37.594,
+            "end": 40.598,
+            "text": "Get some rest—I'll catch you at sunrise.",
+            "summary": "Get some rest—I'll catch you at sunrise.",
+            "characters": [
+              "noah"
+            ],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "neutral",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "b07_e2_ev1",
+                "category": "character",
+                "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": true
+              },
+              {
+                "id": "b07_e2_ev2",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "b08",
+        "speaker": "narrator",
+        "start": 42.158,
+        "end": 46.658,
+        "rawText": "Two fourteen AM. Something sparks. The copper wire whips loose.",
+        "contentHash": "a259b3539fa5cf8135974b273093757db71d48ca6a3164518281bb57792285d6",
+        "events": [
+          {
+            "id": "b08_e1",
+            "segmentId": "b08",
+            "eventIndex": 0,
+            "orderIndex": 13,
+            "start": 42.158,
+            "end": 44.408,
+            "text": "Two fourteen AM. Something sparks.",
+            "summary": "Two fourteen AM. Something sparks.",
+            "characters": [],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "neutral",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "b08_e1_ev1",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          },
+          {
+            "id": "b08_e2",
+            "segmentId": "b08",
+            "eventIndex": 1,
+            "orderIndex": 14,
+            "start": 44.408,
+            "end": 46.658,
+            "text": "The copper wire whips loose.",
+            "summary": "The copper wire whips loose.",
+            "characters": [],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "neutral",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "b08_e2_ev1",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          }
+        ],
+        "confidence": 0.62,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "b09",
+        "speaker": "narrator",
+        "start": 47.468,
+        "end": 51.468,
+        "rawText": "You pull the dead end in. Not burned. Cut clean through.",
+        "contentHash": "5204f4cac7a61ac79444eedbf145c3099a9a8ef7b1f07191203b07e12bd57771",
+        "events": [
+          {
+            "id": "b09_e1",
+            "segmentId": "b09",
+            "eventIndex": 0,
+            "orderIndex": 15,
+            "start": 47.468,
+            "end": 50.377,
+            "text": "You pull the dead end in. Not burned.",
+            "summary": "You pull the dead end in. Not burned.",
+            "characters": [
+              "noah"
+            ],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "neutral",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "b09_e1_ev1",
+                "category": "character",
+                "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": true
+              },
+              {
+                "id": "b09_e1_ev2",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          },
+          {
+            "id": "b09_e2",
+            "segmentId": "b09",
+            "eventIndex": 1,
+            "orderIndex": 16,
+            "start": 50.377,
+            "end": 51.468,
+            "text": "Cut clean through.",
+            "summary": "Cut clean through.",
+            "characters": [],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "neutral",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "b09_e2_ev1",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "b10",
+        "speaker": "narrator",
+        "start": 52.428,
+        "end": 57.761,
+        "rawText": "You lift the binoculars. Bearing two-four-seven. Tower Two isn't lit.",
+        "contentHash": "2705abca4285f111e4aa5e988127b62ab5f894a33f05b004c26bca3aa9f03c3d",
+        "events": [
+          {
+            "id": "b10_e1",
+            "segmentId": "b10",
+            "eventIndex": 0,
+            "orderIndex": 17,
+            "start": 52.428,
+            "end": 55.628,
+            "text": "You lift the binoculars. Bearing two-four-seven.",
+            "summary": "You lift the binoculars. Bearing two-four-seven.",
+            "characters": [
+              "noah"
+            ],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "quiet_dread",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "b10_e1_ev1",
+                "category": "character",
+                "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": true
+              },
+              {
+                "id": "b10_e1_ev2",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"quiet_dread\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          },
+          {
+            "id": "b10_e2",
+            "segmentId": "b10",
+            "eventIndex": 1,
+            "orderIndex": 18,
+            "start": 55.628,
+            "end": 57.761,
+            "text": "Tower Two isn't lit.",
+            "summary": "Tower Two isn't lit.",
+            "characters": [],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "quiet_dread",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "b10_e2_ev1",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"quiet_dread\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "b12",
+        "speaker": "margo",
+        "start": 62.171,
+        "end": 67.931,
+        "rawText": "The line's dead—smoke's everywhere. Please... open the hatch.",
+        "contentHash": "e3bd076057693efdf8b72e68c5ed28de68da2bf146b25ca0cdf85e69fd44dfdf",
+        "events": [
+          {
+            "id": "b12_e1",
+            "segmentId": "b12",
+            "eventIndex": 0,
+            "orderIndex": 19,
+            "start": 62.171,
+            "end": 65.771,
+            "text": "The line's dead—smoke's everywhere. Please...",
+            "summary": "The line's dead—smoke's everywhere. Please...",
+            "characters": [],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "neutral",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "b12_e1_ev1",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          },
+          {
+            "id": "b12_e2",
+            "segmentId": "b12",
+            "eventIndex": 1,
+            "orderIndex": 20,
+            "start": 65.771,
+            "end": 67.931,
+            "text": "open the hatch.",
+            "summary": "open the hatch.",
+            "characters": [],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "neutral",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "b12_e2_ev1",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          }
+        ],
+        "confidence": 0.62,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      },
+      {
+        "segmentId": "b13",
+        "speaker": "narrator",
+        "start": 68.991,
+        "end": 74.956,
+        "rawText": "Her tower's been dead since ninety-eight. You have one flare left. And someone's coughing under your floor.",
+        "contentHash": "48f9ec2c8dce333257ff96583a9f6c1786de1cc20db839145e1bfaa13e406d55",
+        "events": [
+          {
+            "id": "b13_e1",
+            "segmentId": "b13",
+            "eventIndex": 0,
+            "orderIndex": 21,
+            "start": 68.991,
+            "end": 71.096,
+            "text": "Her tower's been dead since ninety-eight.",
+            "summary": "Her tower's been dead since ninety-eight.",
+            "characters": [],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "neutral",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "b13_e1_ev1",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          },
+          {
+            "id": "b13_e2",
+            "segmentId": "b13",
+            "eventIndex": 1,
+            "orderIndex": 22,
+            "start": 71.096,
+            "end": 72.85,
+            "text": "You have one flare left.",
+            "summary": "You have one flare left.",
+            "characters": [
+              "noah"
+            ],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "neutral",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "b13_e2_ev1",
+                "category": "character",
+                "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": true
+              },
+              {
+                "id": "b13_e2_ev2",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          },
+          {
+            "id": "b13_e3",
+            "segmentId": "b13",
+            "eventIndex": 2,
+            "orderIndex": 23,
+            "start": 72.85,
+            "end": 74.956,
+            "text": "And someone's coughing under your floor.",
+            "summary": "And someone's coughing under your floor.",
+            "characters": [
+              "noah"
+            ],
+            "actions": [],
+            "props": [],
+            "environments": [],
+            "emotionalState": "neutral",
+            "narrativeImportance": "medium",
+            "isRevelation": false,
+            "requiredVisualEvidence": [
+              {
+                "id": "b13_e3_ev1",
+                "category": "character",
+                "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+                "required": true
+              },
+              {
+                "id": "b13_e3_ev2",
+                "category": "emotion",
+                "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+                "required": false
+              }
+            ],
+            "evidenceModes": [
+              "literal"
+            ]
+          }
+        ],
+        "confidence": 0.78,
+        "analyzerId": "deterministic-rules-v1",
+        "cached": true
+      }
+    ],
+    "events": [
+      {
+        "id": "b01_e1",
+        "segmentId": "b01",
+        "eventIndex": 0,
+        "orderIndex": 0,
+        "start": 0.35,
+        "end": 3.578,
+        "text": "You took a seven-day fire watch to disappear.",
+        "summary": "You took a seven-day fire watch to disappear.",
+        "characters": [
+          "noah"
+        ],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "neutral",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "b01_e1_ev1",
+            "category": "character",
+            "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": true
+          },
+          {
+            "id": "b01_e1_ev2",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "b01_e2",
+        "segmentId": "b01",
+        "eventIndex": 1,
+        "orderIndex": 1,
+        "start": 3.578,
+        "end": 5.192,
+        "text": "Nobody mentioned Tower Two.",
+        "summary": "Nobody mentioned Tower Two.",
+        "characters": [],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "neutral",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "b01_e2_ev1",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "b02_e1",
+        "segmentId": "b02",
+        "eventIndex": 0,
+        "orderIndex": 2,
+        "start": 6.252,
+        "end": 9.036,
+        "text": "Hey, Tower One—you made it up.",
+        "summary": "Hey, Tower One—you made it up.",
+        "characters": [
+          "noah"
+        ],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "neutral",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "b02_e1_ev1",
+            "category": "character",
+            "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": true
+          },
+          {
+            "id": "b02_e1_ev2",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "b02_e2",
+        "segmentId": "b02",
+        "eventIndex": 1,
+        "orderIndex": 3,
+        "start": 9.036,
+        "end": 13.212,
+        "text": "Left the old pot on; sorry if it's awful.",
+        "summary": "Left the old pot on; sorry if it's awful.",
+        "characters": [],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "neutral",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "b02_e2_ev1",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "b03_e1",
+        "segmentId": "b03",
+        "eventIndex": 0,
+        "orderIndex": 4,
+        "start": 14.122,
+        "end": 15.09,
+        "text": "Two rules.",
+        "summary": "Two rules.",
+        "characters": [],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "neutral",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "b03_e1_ev1",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "b03_e2",
+        "segmentId": "b03",
+        "eventIndex": 1,
+        "orderIndex": 5,
+        "start": 15.09,
+        "end": 18.964,
+        "text": "Rule one: log every light on the ridge.",
+        "summary": "Rule one: log every light on the ridge.",
+        "characters": [],
+        "actions": [],
+        "props": [
+          "rule-sheet"
+        ],
+        "environments": [],
+        "emotionalState": "neutral",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "b03_e2_ev1",
+            "category": "prop",
+            "description": "Story prop \"rule-sheet\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "b03_e2_ev2",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "b04_e1",
+        "segmentId": "b04",
+        "eventIndex": 0,
+        "orderIndex": 6,
+        "start": 19.674,
+        "end": 24.306,
+        "text": "Rule two: once the sun drops, never open the trapdoor.",
+        "summary": "Rule two: once the sun drops, never open the trapdoor.",
+        "characters": [],
+        "actions": [],
+        "props": [
+          "rule-sheet"
+        ],
+        "environments": [],
+        "emotionalState": "neutral",
+        "narrativeImportance": "high",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "b04_e1_ev1",
+            "category": "prop",
+            "description": "Story prop \"rule-sheet\" clearly visible and legible.",
+            "required": true
+          },
+          {
+            "id": "b04_e1_ev2",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "b05_e1",
+        "segmentId": "b05",
+        "eventIndex": 0,
+        "orderIndex": 7,
+        "start": 25.066,
+        "end": 29.417,
+        "text": "That single copper wire is your only backup phone if the radio dies.",
+        "summary": "That single copper wire is your only backup phone if the radio dies.",
+        "characters": [
+          "noah"
+        ],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "neutral",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "b05_e1_ev1",
+            "category": "character",
+            "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": true
+          },
+          {
+            "id": "b05_e1_ev2",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "b06_e1",
+        "segmentId": "b06",
+        "eventIndex": 0,
+        "orderIndex": 8,
+        "start": 30.227,
+        "end": 31.225,
+        "text": "Shutters down.",
+        "summary": "Shutters down.",
+        "characters": [],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "neutral",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "b06_e1_ev1",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "b06_e2",
+        "segmentId": "b06",
+        "eventIndex": 1,
+        "orderIndex": 9,
+        "start": 31.225,
+        "end": 33.221,
+        "text": "Log the bearing. Two-four-seven.",
+        "summary": "Log the bearing. Two-four-seven.",
+        "characters": [],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "neutral",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "b06_e2_ev1",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "b06_e3",
+        "segmentId": "b06",
+        "eventIndex": 2,
+        "orderIndex": 10,
+        "start": 33.221,
+        "end": 34.718,
+        "text": "Kill the lamp.",
+        "summary": "Kill the lamp.",
+        "characters": [],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "neutral",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "b06_e3_ev1",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "b07_e1",
+        "segmentId": "b07",
+        "eventIndex": 0,
+        "orderIndex": 11,
+        "start": 35.878,
+        "end": 37.594,
+        "text": "Alright, I'm turning in.",
+        "summary": "Alright, I'm turning in.",
+        "characters": [],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "neutral",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "b07_e1_ev1",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "b07_e2",
+        "segmentId": "b07",
+        "eventIndex": 1,
+        "orderIndex": 12,
+        "start": 37.594,
+        "end": 40.598,
+        "text": "Get some rest—I'll catch you at sunrise.",
+        "summary": "Get some rest—I'll catch you at sunrise.",
+        "characters": [
+          "noah"
+        ],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "neutral",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "b07_e2_ev1",
+            "category": "character",
+            "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": true
+          },
+          {
+            "id": "b07_e2_ev2",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "b08_e1",
+        "segmentId": "b08",
+        "eventIndex": 0,
+        "orderIndex": 13,
+        "start": 42.158,
+        "end": 44.408,
+        "text": "Two fourteen AM. Something sparks.",
+        "summary": "Two fourteen AM. Something sparks.",
+        "characters": [],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "neutral",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "b08_e1_ev1",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "b08_e2",
+        "segmentId": "b08",
+        "eventIndex": 1,
+        "orderIndex": 14,
+        "start": 44.408,
+        "end": 46.658,
+        "text": "The copper wire whips loose.",
+        "summary": "The copper wire whips loose.",
+        "characters": [],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "neutral",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "b08_e2_ev1",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "b09_e1",
+        "segmentId": "b09",
+        "eventIndex": 0,
+        "orderIndex": 15,
+        "start": 47.468,
+        "end": 50.377,
+        "text": "You pull the dead end in. Not burned.",
+        "summary": "You pull the dead end in. Not burned.",
+        "characters": [
+          "noah"
+        ],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "neutral",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "b09_e1_ev1",
+            "category": "character",
+            "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": true
+          },
+          {
+            "id": "b09_e1_ev2",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "b09_e2",
+        "segmentId": "b09",
+        "eventIndex": 1,
+        "orderIndex": 16,
+        "start": 50.377,
+        "end": 51.468,
+        "text": "Cut clean through.",
+        "summary": "Cut clean through.",
+        "characters": [],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "neutral",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "b09_e2_ev1",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "b10_e1",
+        "segmentId": "b10",
+        "eventIndex": 0,
+        "orderIndex": 17,
+        "start": 52.428,
+        "end": 55.628,
+        "text": "You lift the binoculars. Bearing two-four-seven.",
+        "summary": "You lift the binoculars. Bearing two-four-seven.",
+        "characters": [
+          "noah"
+        ],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "quiet_dread",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "b10_e1_ev1",
+            "category": "character",
+            "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": true
+          },
+          {
+            "id": "b10_e1_ev2",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"quiet_dread\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "b10_e2",
+        "segmentId": "b10",
+        "eventIndex": 1,
+        "orderIndex": 18,
+        "start": 55.628,
+        "end": 57.761,
+        "text": "Tower Two isn't lit.",
+        "summary": "Tower Two isn't lit.",
+        "characters": [],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "quiet_dread",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "b10_e2_ev1",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"quiet_dread\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "b12_e1",
+        "segmentId": "b12",
+        "eventIndex": 0,
+        "orderIndex": 19,
+        "start": 62.171,
+        "end": 65.771,
+        "text": "The line's dead—smoke's everywhere. Please...",
+        "summary": "The line's dead—smoke's everywhere. Please...",
+        "characters": [],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "neutral",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "b12_e1_ev1",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "b12_e2",
+        "segmentId": "b12",
+        "eventIndex": 1,
+        "orderIndex": 20,
+        "start": 65.771,
+        "end": 67.931,
+        "text": "open the hatch.",
+        "summary": "open the hatch.",
+        "characters": [],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "neutral",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "b12_e2_ev1",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "b13_e1",
+        "segmentId": "b13",
+        "eventIndex": 0,
+        "orderIndex": 21,
+        "start": 68.991,
+        "end": 71.096,
+        "text": "Her tower's been dead since ninety-eight.",
+        "summary": "Her tower's been dead since ninety-eight.",
+        "characters": [],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "neutral",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "b13_e1_ev1",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "b13_e2",
+        "segmentId": "b13",
+        "eventIndex": 1,
+        "orderIndex": 22,
+        "start": 71.096,
+        "end": 72.85,
+        "text": "You have one flare left.",
+        "summary": "You have one flare left.",
+        "characters": [
+          "noah"
+        ],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "neutral",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "b13_e2_ev1",
+            "category": "character",
+            "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": true
+          },
+          {
+            "id": "b13_e2_ev2",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      },
+      {
+        "id": "b13_e3",
+        "segmentId": "b13",
+        "eventIndex": 2,
+        "orderIndex": 23,
+        "start": 72.85,
+        "end": 74.956,
+        "text": "And someone's coughing under your floor.",
+        "summary": "And someone's coughing under your floor.",
+        "characters": [
+          "noah"
+        ],
+        "actions": [],
+        "props": [],
+        "environments": [],
+        "emotionalState": "neutral",
+        "narrativeImportance": "medium",
+        "isRevelation": false,
+        "requiredVisualEvidence": [
+          {
+            "id": "b13_e3_ev1",
+            "category": "character",
+            "description": "Character \"noah\" visually present or represented (voice/PA/silhouette as appropriate).",
+            "required": true
+          },
+          {
+            "id": "b13_e3_ev2",
+            "category": "emotion",
+            "description": "Lighting, framing, and performance reflect emotional tone \"neutral\".",
+            "required": false
+          }
+        ],
+        "evidenceModes": [
+          "literal"
+        ]
+      }
+    ]
+  },
+  "storyboardValidation": {
+    "episodeId": "ashline-day-01-v4",
+    "totalEvents": 24,
+    "coveredEvents": 14,
+    "partialEvents": 0,
+    "missingEvents": 10,
+    "missingCriticalEventIds": [],
+    "eventLinks": [
+      {
+        "eventId": "b01_e1",
+        "segmentId": "b01",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "ASHLINE_DAY_01_V4_S01_VALLEY_SUNSET_OPEN"
+        ],
+        "primarySceneId": "ASHLINE_DAY_01_V4_S01_VALLEY_SUNSET_OPEN",
+        "coverageScore": 25,
+        "missingCharacters": [
+          "noah"
+        ],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "missing",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "b01_e2",
+        "segmentId": "b01",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "ASHLINE_DAY_01_V4_S01_VALLEY_SUNSET_OPEN"
+        ],
+        "primarySceneId": "ASHLINE_DAY_01_V4_S01_VALLEY_SUNSET_OPEN",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "b02_e1",
+        "segmentId": "b02",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "ASHLINE_DAY_01_V4_S02_RADIO_INTRO_MARGO"
+        ],
+        "primarySceneId": "ASHLINE_DAY_01_V4_S02_RADIO_INTRO_MARGO",
+        "coverageScore": 25,
+        "missingCharacters": [
+          "noah"
+        ],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "missing",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "b02_e2",
+        "segmentId": "b02",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "ASHLINE_DAY_01_V4_S02_RADIO_INTRO_MARGO"
+        ],
+        "primarySceneId": "ASHLINE_DAY_01_V4_S02_RADIO_INTRO_MARGO",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "b03_e1",
+        "segmentId": "b03",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "ASHLINE_DAY_01_V4_S03_FIREFINDER_RULE1"
+        ],
+        "primarySceneId": "ASHLINE_DAY_01_V4_S03_FIREFINDER_RULE1",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "b03_e2",
+        "segmentId": "b03",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "ASHLINE_DAY_01_V4_S03_FIREFINDER_RULE1"
+        ],
+        "primarySceneId": "ASHLINE_DAY_01_V4_S03_FIREFINDER_RULE1",
+        "coverageScore": 25,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [
+          "rule-sheet"
+        ],
+        "missingEnvironments": [],
+        "status": "missing",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "b04_e1",
+        "segmentId": "b04",
+        "importance": "high",
+        "matchedSceneIds": [
+          "ASHLINE_DAY_01_V4_S04_TRAPDOOR_RULE2"
+        ],
+        "primarySceneId": "ASHLINE_DAY_01_V4_S04_TRAPDOOR_RULE2",
+        "coverageScore": 25,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [
+          "rule-sheet"
+        ],
+        "missingEnvironments": [],
+        "status": "missing",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "b05_e1",
+        "segmentId": "b05",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "ASHLINE_DAY_01_V4_S05_DUSK_WIRE_SHOT"
+        ],
+        "primarySceneId": "ASHLINE_DAY_01_V4_S05_DUSK_WIRE_SHOT",
+        "coverageScore": 25,
+        "missingCharacters": [
+          "noah"
+        ],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "missing",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "b06_e1",
+        "segmentId": "b06",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "ASHLINE_DAY_01_V4_S06_RITUAL_MONTAGE"
+        ],
+        "primarySceneId": "ASHLINE_DAY_01_V4_S06_RITUAL_MONTAGE",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "b06_e2",
+        "segmentId": "b06",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "ASHLINE_DAY_01_V4_S06_RITUAL_MONTAGE"
+        ],
+        "primarySceneId": "ASHLINE_DAY_01_V4_S06_RITUAL_MONTAGE",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "b06_e3",
+        "segmentId": "b06",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "ASHLINE_DAY_01_V4_S06_RITUAL_MONTAGE"
+        ],
+        "primarySceneId": "ASHLINE_DAY_01_V4_S06_RITUAL_MONTAGE",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "b07_e1",
+        "segmentId": "b07",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "ASHLINE_DAY_01_V4_S07_RITUAL_LAMP_SIGNAL"
+        ],
+        "primarySceneId": "ASHLINE_DAY_01_V4_S07_RITUAL_LAMP_SIGNAL",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "b07_e2",
+        "segmentId": "b07",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "ASHLINE_DAY_01_V4_S07_RITUAL_LAMP_SIGNAL"
+        ],
+        "primarySceneId": "ASHLINE_DAY_01_V4_S07_RITUAL_LAMP_SIGNAL",
+        "coverageScore": 25,
+        "missingCharacters": [
+          "noah"
+        ],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "missing",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "b08_e1",
+        "segmentId": "b08",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "ASHLINE_DAY_01_V4_S08_ANOMALY_WIRE_SNAP"
+        ],
+        "primarySceneId": "ASHLINE_DAY_01_V4_S08_ANOMALY_WIRE_SNAP",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "b08_e2",
+        "segmentId": "b08",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "ASHLINE_DAY_01_V4_S08_ANOMALY_WIRE_SNAP"
+        ],
+        "primarySceneId": "ASHLINE_DAY_01_V4_S08_ANOMALY_WIRE_SNAP",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "b09_e1",
+        "segmentId": "b09",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "ASHLINE_DAY_01_V4_S09_ANOMALY_CUT_CLOSEUP"
+        ],
+        "primarySceneId": "ASHLINE_DAY_01_V4_S09_ANOMALY_CUT_CLOSEUP",
+        "coverageScore": 25,
+        "missingCharacters": [
+          "noah"
+        ],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "missing",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "b09_e2",
+        "segmentId": "b09",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "ASHLINE_DAY_01_V4_S09_ANOMALY_CUT_CLOSEUP"
+        ],
+        "primarySceneId": "ASHLINE_DAY_01_V4_S09_ANOMALY_CUT_CLOSEUP",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "b10_e1",
+        "segmentId": "b10",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "ASHLINE_DAY_01_V4_S10_ANOMALY_TOWER2_SPLIT"
+        ],
+        "primarySceneId": "ASHLINE_DAY_01_V4_S10_ANOMALY_TOWER2_SPLIT",
+        "coverageScore": 25,
+        "missingCharacters": [
+          "noah"
+        ],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "missing",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "b10_e2",
+        "segmentId": "b10",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "ASHLINE_DAY_01_V4_S10_ANOMALY_TOWER2_SPLIT"
+        ],
+        "primarySceneId": "ASHLINE_DAY_01_V4_S10_ANOMALY_TOWER2_SPLIT",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "b12_e1",
+        "segmentId": "b12",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "ASHLINE_DAY_01_V4_S12_MARGO_CLOSE_TWIST"
+        ],
+        "primarySceneId": "ASHLINE_DAY_01_V4_S12_MARGO_CLOSE_TWIST",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "b12_e2",
+        "segmentId": "b12",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "ASHLINE_DAY_01_V4_S12_MARGO_CLOSE_TWIST"
+        ],
+        "primarySceneId": "ASHLINE_DAY_01_V4_S12_MARGO_CLOSE_TWIST",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "b13_e1",
+        "segmentId": "b13",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "ASHLINE_DAY_01_V4_S13_NARRATED_DILEMMA"
+        ],
+        "primarySceneId": "ASHLINE_DAY_01_V4_S13_NARRATED_DILEMMA",
+        "coverageScore": 100,
+        "missingCharacters": [],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "covered",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "b13_e2",
+        "segmentId": "b13",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "ASHLINE_DAY_01_V4_S13_NARRATED_DILEMMA"
+        ],
+        "primarySceneId": "ASHLINE_DAY_01_V4_S13_NARRATED_DILEMMA",
+        "coverageScore": 25,
+        "missingCharacters": [
+          "noah"
+        ],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "missing",
+        "evidenceModeUsed": "literal"
+      },
+      {
+        "eventId": "b13_e3",
+        "segmentId": "b13",
+        "importance": "medium",
+        "matchedSceneIds": [
+          "ASHLINE_DAY_01_V4_S13_NARRATED_DILEMMA"
+        ],
+        "primarySceneId": "ASHLINE_DAY_01_V4_S13_NARRATED_DILEMMA",
+        "coverageScore": 25,
+        "missingCharacters": [
+          "noah"
+        ],
+        "missingActions": [],
+        "missingProps": [],
+        "missingEnvironments": [],
+        "status": "missing",
+        "evidenceModeUsed": "literal"
+      }
+    ],
+    "sceneEventMap": {
+      "ASHLINE_DAY_01_V4_S01_VALLEY_SUNSET_OPEN": [
+        "b01_e1",
+        "b01_e2"
+      ],
+      "ASHLINE_DAY_01_V4_S02_RADIO_INTRO_MARGO": [
+        "b02_e1",
+        "b02_e2"
+      ],
+      "ASHLINE_DAY_01_V4_S03_FIREFINDER_RULE1": [
+        "b03_e1",
+        "b03_e2"
+      ],
+      "ASHLINE_DAY_01_V4_S04_TRAPDOOR_RULE2": [
+        "b04_e1"
+      ],
+      "ASHLINE_DAY_01_V4_S05_DUSK_WIRE_SHOT": [
+        "b05_e1"
+      ],
+      "ASHLINE_DAY_01_V4_S06_RITUAL_MONTAGE": [
+        "b06_e1",
+        "b06_e2",
+        "b06_e3"
+      ],
+      "ASHLINE_DAY_01_V4_S07_RITUAL_LAMP_SIGNAL": [
+        "b07_e1",
+        "b07_e2"
+      ],
+      "ASHLINE_DAY_01_V4_S08_ANOMALY_WIRE_SNAP": [
+        "b08_e1",
+        "b08_e2"
+      ],
+      "ASHLINE_DAY_01_V4_S09_ANOMALY_CUT_CLOSEUP": [
+        "b09_e1",
+        "b09_e2"
+      ],
+      "ASHLINE_DAY_01_V4_S10_ANOMALY_TOWER2_SPLIT": [
+        "b10_e1",
+        "b10_e2"
+      ],
+      "ASHLINE_DAY_01_V4_S11_DEAD_AIR_CLANG": [],
+      "ASHLINE_DAY_01_V4_S12_MARGO_CLOSE_TWIST": [
+        "b12_e1",
+        "b12_e2"
+      ],
+      "ASHLINE_DAY_01_V4_S13_NARRATED_DILEMMA": [
+        "b13_e1",
+        "b13_e2",
+        "b13_e3"
+      ],
+      "ASHLINE_DAY_01_V4_S14_CHOICE_MODAL": []
+    },
+    "issues": [
+      {
+        "id": "SB_MISS_001",
+        "type": "missing_event",
+        "severity": "minor",
+        "sceneIds": [
+          "ASHLINE_DAY_01_V4_S01_VALLEY_SUNSET_OPEN"
+        ],
+        "eventIds": [
+          "b01_e1"
+        ],
+        "message": "Story event \"You took a seven-day fire watch to disappear.\" has insufficient storyboard coverage (25/100).",
+        "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+        "whatToChange": "Update scene ASHLINE_DAY_01_V4_S01_VALLEY_SUNSET_OPEN storyboard spec (or add a dedicated insert shot) to depict: You took a seven-day fire watch to disappear.",
+        "exempted": false
+      },
+      {
+        "id": "SB_MISS_002",
+        "type": "missing_event",
+        "severity": "minor",
+        "sceneIds": [
+          "ASHLINE_DAY_01_V4_S02_RADIO_INTRO_MARGO"
+        ],
+        "eventIds": [
+          "b02_e1"
+        ],
+        "message": "Story event \"Hey, Tower One—you made it up.\" has insufficient storyboard coverage (25/100).",
+        "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+        "whatToChange": "Update scene ASHLINE_DAY_01_V4_S02_RADIO_INTRO_MARGO storyboard spec (or add a dedicated insert shot) to depict: Hey, Tower One—you made it up.",
+        "exempted": false
+      },
+      {
+        "id": "SB_MISS_003",
+        "type": "missing_event",
+        "severity": "minor",
+        "sceneIds": [
+          "ASHLINE_DAY_01_V4_S03_FIREFINDER_RULE1"
+        ],
+        "eventIds": [
+          "b03_e2"
+        ],
+        "message": "Story event \"Rule one: log every light on the ridge.\" has insufficient storyboard coverage (25/100).",
+        "why": "Missing visual grounding — characters: [none], actions: [none], props: [rule-sheet], env: [none].",
+        "whatToChange": "Update scene ASHLINE_DAY_01_V4_S03_FIREFINDER_RULE1 storyboard spec (or add a dedicated insert shot) to depict: Rule one: log every light on the ridge.",
+        "exempted": false
+      },
+      {
+        "id": "SB_MISS_004",
+        "type": "missing_event",
+        "severity": "major",
+        "sceneIds": [
+          "ASHLINE_DAY_01_V4_S04_TRAPDOOR_RULE2"
+        ],
+        "eventIds": [
+          "b04_e1"
+        ],
+        "message": "Story event \"Rule two: once the sun drops, never open the trapdoor.\" has insufficient storyboard coverage (25/100).",
+        "why": "Missing visual grounding — characters: [none], actions: [none], props: [rule-sheet], env: [none].",
+        "whatToChange": "Update scene ASHLINE_DAY_01_V4_S04_TRAPDOOR_RULE2 storyboard spec (or add a dedicated insert shot) to depict: Rule two: once the sun drops, never open the trapdoor.",
+        "exempted": false
+      },
+      {
+        "id": "SB_MISS_005",
+        "type": "missing_event",
+        "severity": "minor",
+        "sceneIds": [
+          "ASHLINE_DAY_01_V4_S05_DUSK_WIRE_SHOT"
+        ],
+        "eventIds": [
+          "b05_e1"
+        ],
+        "message": "Story event \"That single copper wire is your only backup phone if the radio dies.\" has insufficient storyboard coverage (25/100).",
+        "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+        "whatToChange": "Update scene ASHLINE_DAY_01_V4_S05_DUSK_WIRE_SHOT storyboard spec (or add a dedicated insert shot) to depict: That single copper wire is your only backup phone if the radio dies.",
+        "exempted": false
+      },
+      {
+        "id": "SB_MISS_006",
+        "type": "missing_event",
+        "severity": "minor",
+        "sceneIds": [
+          "ASHLINE_DAY_01_V4_S07_RITUAL_LAMP_SIGNAL"
+        ],
+        "eventIds": [
+          "b07_e2"
+        ],
+        "message": "Story event \"Get some rest—I'll catch you at sunrise.\" has insufficient storyboard coverage (25/100).",
+        "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+        "whatToChange": "Update scene ASHLINE_DAY_01_V4_S07_RITUAL_LAMP_SIGNAL storyboard spec (or add a dedicated insert shot) to depict: Get some rest—I'll catch you at sunrise.",
+        "exempted": false
+      },
+      {
+        "id": "SB_MISS_007",
+        "type": "missing_event",
+        "severity": "minor",
+        "sceneIds": [
+          "ASHLINE_DAY_01_V4_S09_ANOMALY_CUT_CLOSEUP"
+        ],
+        "eventIds": [
+          "b09_e1"
+        ],
+        "message": "Story event \"You pull the dead end in. Not burned.\" has insufficient storyboard coverage (25/100).",
+        "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+        "whatToChange": "Update scene ASHLINE_DAY_01_V4_S09_ANOMALY_CUT_CLOSEUP storyboard spec (or add a dedicated insert shot) to depict: You pull the dead end in. Not burned.",
+        "exempted": false
+      },
+      {
+        "id": "SB_MISS_008",
+        "type": "missing_event",
+        "severity": "minor",
+        "sceneIds": [
+          "ASHLINE_DAY_01_V4_S10_ANOMALY_TOWER2_SPLIT"
+        ],
+        "eventIds": [
+          "b10_e1"
+        ],
+        "message": "Story event \"You lift the binoculars. Bearing two-four-seven.\" has insufficient storyboard coverage (25/100).",
+        "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+        "whatToChange": "Update scene ASHLINE_DAY_01_V4_S10_ANOMALY_TOWER2_SPLIT storyboard spec (or add a dedicated insert shot) to depict: You lift the binoculars. Bearing two-four-seven.",
+        "exempted": false
+      },
+      {
+        "id": "SB_MISS_009",
+        "type": "missing_event",
+        "severity": "minor",
+        "sceneIds": [
+          "ASHLINE_DAY_01_V4_S13_NARRATED_DILEMMA"
+        ],
+        "eventIds": [
+          "b13_e2"
+        ],
+        "message": "Story event \"You have one flare left.\" has insufficient storyboard coverage (25/100).",
+        "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+        "whatToChange": "Update scene ASHLINE_DAY_01_V4_S13_NARRATED_DILEMMA storyboard spec (or add a dedicated insert shot) to depict: You have one flare left.",
+        "exempted": false
+      },
+      {
+        "id": "SB_MISS_010",
+        "type": "missing_event",
+        "severity": "minor",
+        "sceneIds": [
+          "ASHLINE_DAY_01_V4_S13_NARRATED_DILEMMA"
+        ],
+        "eventIds": [
+          "b13_e3"
+        ],
+        "message": "Story event \"And someone's coughing under your floor.\" has insufficient storyboard coverage (25/100).",
+        "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+        "whatToChange": "Update scene ASHLINE_DAY_01_V4_S13_NARRATED_DILEMMA storyboard spec (or add a dedicated insert shot) to depict: And someone's coughing under your floor.",
+        "exempted": false
+      },
+      {
+        "id": "SB_UNMAP_011",
+        "type": "redundant_scene",
+        "severity": "info",
+        "sceneIds": [
+          "ASHLINE_DAY_01_V4_S11_DEAD_AIR_CLANG"
+        ],
+        "eventIds": [],
+        "message": "Scene ASHLINE_DAY_01_V4_S11_DEAD_AIR_CLANG (dead_air_clang) has no directly overlapping narration events.",
+        "why": "Exempted: Deliberate dead-air drop before impact transient.",
+        "whatToChange": "No change required (intentional serialized beat).",
+        "exempted": true,
+        "exemptionReason": "Deliberate dead-air drop before impact transient."
+      },
+      {
+        "id": "SB_UNMAP_012",
+        "type": "redundant_scene",
+        "severity": "info",
+        "sceneIds": [
+          "ASHLINE_DAY_01_V4_S14_CHOICE_MODAL"
+        ],
+        "eventIds": [],
+        "message": "Scene ASHLINE_DAY_01_V4_S14_CHOICE_MODAL (choice_modal) has no directly overlapping narration events.",
+        "why": "Exempted: Interactive serialized choice modal.",
+        "whatToChange": "No change required (intentional serialized beat).",
+        "exempted": true,
+        "exemptionReason": "Interactive serialized choice modal."
+      }
+    ],
+    "exemptedFindingsCount": 2,
+    "metrics": {
+      "eventCoverageRatio": 0.583,
+      "chronologicalOrderValid": true,
+      "uniqueShotKindRatio": 1,
+      "meanShotDurationSec": 5.75,
+      "medianShotDurationSec": 5.6,
+      "revelationCoverageRatio": 1
+    }
+  },
+  "scenes": [
+    {
+      "sceneId": "ASHLINE_DAY_01_V4_S01_VALLEY_SUNSET_OPEN",
+      "shotNumber": 1,
+      "kind": "valley_sunset_open",
+      "timeRange": {
+        "start": 0,
+        "end": 6.092,
+        "duration": 6.092
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "b01_e1",
+        "b01_e2"
+      ],
+      "associatedSegmentIds": [
+        "b01"
+      ],
+      "storyboardIssues": [
+        {
+          "id": "SB_MISS_001",
+          "type": "missing_event",
+          "severity": "minor",
+          "sceneIds": [
+            "ASHLINE_DAY_01_V4_S01_VALLEY_SUNSET_OPEN"
+          ],
+          "eventIds": [
+            "b01_e1"
+          ],
+          "message": "Story event \"You took a seven-day fire watch to disappear.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+          "whatToChange": "Update scene ASHLINE_DAY_01_V4_S01_VALLEY_SUNSET_OPEN storyboard spec (or add a dedicated insert shot) to depict: You took a seven-day fire watch to disappear.",
+          "exempted": false
+        }
+      ],
+      "visualInspection": {
+        "sceneId": "ASHLINE_DAY_01_V4_S01_VALLEY_SUNSET_OPEN",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s01_start.jpg",
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s01_mid.jpg",
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s01_end.jpg"
+        ],
+        "providerId": "recorded-blind-review-ashline-d1-v4",
+        "modelConfidence": 0.94,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 94,
+            "notes": "Sunset vista establishes Tower 1, distant lit Tower 2, sagging copper wire, and ASHLINE title clearly."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 93,
+            "notes": "3D halftone ridges, grounded footing mound, wheeling birds clear of title, continuous copper wire."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 94,
+            "notes": "Clean opening hook for 'Nobody mentioned Tower Two.' Zero forbidden reveals."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [],
+        "observedActions": [
+          "valley_sunset_open"
+        ],
+        "observedProps": [
+          "tower_one",
+          "tower_two",
+          "copper_wire"
+        ],
+        "observedEnvironment": "ashline_lookout",
+        "observedEmotion": "ominous",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "ASHLINE_DAY_01_V4_S01_VALLEY_SUNSET_OPEN",
+        "breakdown": {
+          "narrationRelevance": 78,
+          "actionAccuracy": 97,
+          "characterConsistency": 0,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 0,
+          "visualStorytelling": 82
+        },
+        "rawWeightedScore": 66,
+        "effectiveScore": 66,
+        "rawBand": "Needs improvement",
+        "effectiveBand": "Needs improvement",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.86,
+          "narrationConfidence": 0.78,
+          "visualConfidence": 0.94,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [
+        {
+          "id": "REC_001",
+          "sceneId": "ASHLINE_DAY_01_V4_S01_VALLEY_SUNSET_OPEN",
+          "priority": "p2_medium",
+          "regenerationLevel": 2,
+          "regenerationLabel": "Storyboard correction and visual regeneration",
+          "issueSummary": "Story event \"You took a seven-day fire watch to disappear.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+          "whatToChange": "Update scene ASHLINE_DAY_01_V4_S01_VALLEY_SUNSET_OPEN storyboard spec (or add a dedicated insert shot) to depict: You took a seven-day fire watch to disappear.",
+          "affectedDownstreamSceneIds": []
+        }
+      ],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s01_start.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s01_mid.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s01_end.jpg"
+      ],
+      "referenceAssets": []
+    },
+    {
+      "sceneId": "ASHLINE_DAY_01_V4_S02_RADIO_INTRO_MARGO",
+      "shotNumber": 2,
+      "kind": "radio_intro_margo",
+      "timeRange": {
+        "start": 6.092,
+        "end": 13.962,
+        "duration": 7.87
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "b02_e1",
+        "b02_e2"
+      ],
+      "associatedSegmentIds": [
+        "b02"
+      ],
+      "storyboardIssues": [
+        {
+          "id": "SB_MISS_002",
+          "type": "missing_event",
+          "severity": "minor",
+          "sceneIds": [
+            "ASHLINE_DAY_01_V4_S02_RADIO_INTRO_MARGO"
+          ],
+          "eventIds": [
+            "b02_e1"
+          ],
+          "message": "Story event \"Hey, Tower One—you made it up.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+          "whatToChange": "Update scene ASHLINE_DAY_01_V4_S02_RADIO_INTRO_MARGO storyboard spec (or add a dedicated insert shot) to depict: Hey, Tower One—you made it up.",
+          "exempted": false
+        }
+      ],
+      "visualInspection": {
+        "sceneId": "ASHLINE_DAY_01_V4_S02_RADIO_INTRO_MARGO",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s02_start.jpg",
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s02_mid.jpg",
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s02_end.jpg"
+        ],
+        "providerId": "recorded-blind-review-ashline-d1-v4",
+        "modelConfidence": 0.95,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 94,
+            "notes": "Warm 4-pane window bay plants CH 2 radio, steaming mug, intact wire, and FLARE 1/1."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 95,
+            "notes": "Connected coiled cord, docked handset on side clip, upright flare flush on sill, contact shadows."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 93,
+            "notes": "Direct match for Margo's tired warm welcome and old coffee pot."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [],
+        "observedActions": [
+          "radio_intro_margo"
+        ],
+        "observedProps": [
+          "radio",
+          "mug",
+          "flare_tube",
+          "tower_two"
+        ],
+        "observedEnvironment": "ashline_lookout",
+        "observedEmotion": "calm",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "ASHLINE_DAY_01_V4_S02_RADIO_INTRO_MARGO",
+        "breakdown": {
+          "narrationRelevance": 78,
+          "actionAccuracy": 98,
+          "characterConsistency": 0,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 0,
+          "visualStorytelling": 82
+        },
+        "rawWeightedScore": 66,
+        "effectiveScore": 66,
+        "rawBand": "Needs improvement",
+        "effectiveBand": "Needs improvement",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.865,
+          "narrationConfidence": 0.78,
+          "visualConfidence": 0.95,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [
+        {
+          "id": "REC_002",
+          "sceneId": "ASHLINE_DAY_01_V4_S02_RADIO_INTRO_MARGO",
+          "priority": "p2_medium",
+          "regenerationLevel": 2,
+          "regenerationLabel": "Storyboard correction and visual regeneration",
+          "issueSummary": "Story event \"Hey, Tower One—you made it up.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+          "whatToChange": "Update scene ASHLINE_DAY_01_V4_S02_RADIO_INTRO_MARGO storyboard spec (or add a dedicated insert shot) to depict: Hey, Tower One—you made it up.",
+          "affectedDownstreamSceneIds": []
+        }
+      ],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s02_start.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s02_mid.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s02_end.jpg"
+      ],
+      "referenceAssets": []
+    },
+    {
+      "sceneId": "ASHLINE_DAY_01_V4_S03_FIREFINDER_RULE1",
+      "shotNumber": 3,
+      "kind": "firefinder_rule1",
+      "timeRange": {
+        "start": 13.962,
+        "end": 19.514,
+        "duration": 5.552
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "b03_e1",
+        "b03_e2"
+      ],
+      "associatedSegmentIds": [
+        "b03"
+      ],
+      "storyboardIssues": [
+        {
+          "id": "SB_MISS_003",
+          "type": "missing_event",
+          "severity": "minor",
+          "sceneIds": [
+            "ASHLINE_DAY_01_V4_S03_FIREFINDER_RULE1"
+          ],
+          "eventIds": [
+            "b03_e2"
+          ],
+          "message": "Story event \"Rule one: log every light on the ridge.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [none], actions: [none], props: [rule-sheet], env: [none].",
+          "whatToChange": "Update scene ASHLINE_DAY_01_V4_S03_FIREFINDER_RULE1 storyboard spec (or add a dedicated insert shot) to depict: Rule one: log every light on the ridge.",
+          "exempted": false
+        }
+      ],
+      "visualInspection": {
+        "sceneId": "ASHLINE_DAY_01_V4_S03_FIREFINDER_RULE1",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s03_start.jpg",
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s03_mid.jpg",
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s03_end.jpg"
+        ],
+        "providerId": "recorded-blind-review-ashline-d1-v4",
+        "modelConfidence": 0.92,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 91,
+            "notes": "Top-down Osborne Fire Finder tracks pulsing Tower 2 dot at true 247 deg WSW."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 90,
+            "notes": "All cardinals N/E/S/W, full unclipped 240 deg, brass vernier knob, separated BRG 247 pill and SHOSHONE QUAD plaque."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 91,
+            "notes": "Clearly demonstrates Rule 1: log every light on the ridge."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [
+          "ranger_hand"
+        ],
+        "observedActions": [
+          "firefinder_rule1"
+        ],
+        "observedProps": [
+          "firefinder"
+        ],
+        "observedEnvironment": "ashline_lookout",
+        "observedEmotion": "serious",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "ASHLINE_DAY_01_V4_S03_FIREFINDER_RULE1",
+        "breakdown": {
+          "narrationRelevance": 77,
+          "actionAccuracy": 95,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 0,
+          "visualStorytelling": 68
+        },
+        "rawWeightedScore": 79,
+        "effectiveScore": 79,
+        "rawBand": "Needs improvement",
+        "effectiveBand": "Needs improvement",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.85,
+          "narrationConfidence": 0.78,
+          "visualConfidence": 0.92,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [
+        {
+          "id": "REC_003",
+          "sceneId": "ASHLINE_DAY_01_V4_S03_FIREFINDER_RULE1",
+          "priority": "p2_medium",
+          "regenerationLevel": 2,
+          "regenerationLabel": "Storyboard correction and visual regeneration",
+          "issueSummary": "Story event \"Rule one: log every light on the ridge.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [none], actions: [none], props: [rule-sheet], env: [none].",
+          "whatToChange": "Update scene ASHLINE_DAY_01_V4_S03_FIREFINDER_RULE1 storyboard spec (or add a dedicated insert shot) to depict: Rule one: log every light on the ridge.",
+          "affectedDownstreamSceneIds": []
+        }
+      ],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s03_start.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s03_mid.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s03_end.jpg"
+      ],
+      "referenceAssets": []
+    },
+    {
+      "sceneId": "ASHLINE_DAY_01_V4_S04_TRAPDOOR_RULE2",
+      "shotNumber": 4,
+      "kind": "trapdoor_rule2",
+      "timeRange": {
+        "start": 19.514,
+        "end": 24.906,
+        "duration": 5.392
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "b04_e1"
+      ],
+      "associatedSegmentIds": [
+        "b04"
+      ],
+      "storyboardIssues": [
+        {
+          "id": "SB_MISS_004",
+          "type": "missing_event",
+          "severity": "major",
+          "sceneIds": [
+            "ASHLINE_DAY_01_V4_S04_TRAPDOOR_RULE2"
+          ],
+          "eventIds": [
+            "b04_e1"
+          ],
+          "message": "Story event \"Rule two: once the sun drops, never open the trapdoor.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [none], actions: [none], props: [rule-sheet], env: [none].",
+          "whatToChange": "Update scene ASHLINE_DAY_01_V4_S04_TRAPDOOR_RULE2 storyboard spec (or add a dedicated insert shot) to depict: Rule two: once the sun drops, never open the trapdoor.",
+          "exempted": false
+        }
+      ],
+      "visualInspection": {
+        "sceneId": "ASHLINE_DAY_01_V4_S04_TRAPDOOR_RULE2",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s04_start.jpg",
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s04_mid.jpg",
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s04_end.jpg"
+        ],
+        "providerId": "recorded-blind-review-ashline-d1-v4",
+        "modelConfidence": 0.95,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 95,
+            "notes": "Unambiguous high-angle wooden cabin floor with baseboard, sunset shaft, boots, and bolted hatch."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 94,
+            "notes": "Seamless curved sleeve above caption safe zone, clear bolt slide across seam, lifted LOCKED stamp."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 95,
+            "notes": "Instant literal match for Rule 2: never open the trapdoor."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [
+          "ranger_hand"
+        ],
+        "observedActions": [
+          "trapdoor_rule2"
+        ],
+        "observedProps": [
+          "trapdoor",
+          "iron_bolt"
+        ],
+        "observedEnvironment": "ashline_lookout",
+        "observedEmotion": "ominous",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "ASHLINE_DAY_01_V4_S04_TRAPDOOR_RULE2",
+        "breakdown": {
+          "narrationRelevance": 60,
+          "actionAccuracy": 97,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 0,
+          "visualStorytelling": 68
+        },
+        "rawWeightedScore": 74,
+        "effectiveScore": 74,
+        "rawBand": "Needs improvement",
+        "effectiveBand": "Needs improvement",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.865,
+          "narrationConfidence": 0.78,
+          "visualConfidence": 0.95,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [
+        {
+          "id": "REC_004",
+          "sceneId": "ASHLINE_DAY_01_V4_S04_TRAPDOOR_RULE2",
+          "priority": "p1_high",
+          "regenerationLevel": 2,
+          "regenerationLabel": "Storyboard correction and visual regeneration",
+          "issueSummary": "Story event \"Rule two: once the sun drops, never open the trapdoor.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [none], actions: [none], props: [rule-sheet], env: [none].",
+          "whatToChange": "Update scene ASHLINE_DAY_01_V4_S04_TRAPDOOR_RULE2 storyboard spec (or add a dedicated insert shot) to depict: Rule two: once the sun drops, never open the trapdoor.",
+          "affectedDownstreamSceneIds": []
+        }
+      ],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s04_start.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s04_mid.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s04_end.jpg"
+      ],
+      "referenceAssets": []
+    },
+    {
+      "sceneId": "ASHLINE_DAY_01_V4_S05_DUSK_WIRE_SHOT",
+      "shotNumber": 5,
+      "kind": "dusk_wire_shot",
+      "timeRange": {
+        "start": 24.906,
+        "end": 30.067,
+        "duration": 5.161
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "b05_e1"
+      ],
+      "associatedSegmentIds": [
+        "b05"
+      ],
+      "storyboardIssues": [
+        {
+          "id": "SB_MISS_005",
+          "type": "missing_event",
+          "severity": "minor",
+          "sceneIds": [
+            "ASHLINE_DAY_01_V4_S05_DUSK_WIRE_SHOT"
+          ],
+          "eventIds": [
+            "b05_e1"
+          ],
+          "message": "Story event \"That single copper wire is your only backup phone if the radio dies.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+          "whatToChange": "Update scene ASHLINE_DAY_01_V4_S05_DUSK_WIRE_SHOT storyboard spec (or add a dedicated insert shot) to depict: That single copper wire is your only backup phone if the radio dies.",
+          "exempted": false
+        }
+      ],
+      "visualInspection": {
+        "sceneId": "ASHLINE_DAY_01_V4_S05_DUSK_WIRE_SHOT",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s05_start.jpg",
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s05_mid.jpg",
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s05_end.jpg"
+        ],
+        "providerId": "recorded-blind-review-ashline-d1-v4",
+        "modelConfidence": 0.93,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 93,
+            "notes": "Exterior dusk catwalk visually connects lit Tower 2 to dual cyan pin insulators and right wire span."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 91,
+            "notes": "Firewatch crimson dusk palette, rim-lit foreground rail, knee-braced utility pole."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 93,
+            "notes": "Literal setup for single copper backup wire before s08 snap."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [],
+        "observedActions": [
+          "dusk_wire_shot"
+        ],
+        "observedProps": [
+          "copper_wire",
+          "tower_two",
+          "utility_pole"
+        ],
+        "observedEnvironment": "ashline_lookout",
+        "observedEmotion": "calm",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "ASHLINE_DAY_01_V4_S05_DUSK_WIRE_SHOT",
+        "breakdown": {
+          "narrationRelevance": 59,
+          "actionAccuracy": 96,
+          "characterConsistency": 0,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 0,
+          "visualStorytelling": 82
+        },
+        "rawWeightedScore": 60,
+        "effectiveScore": 60,
+        "rawBand": "Rejected",
+        "effectiveBand": "Rejected",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.855,
+          "narrationConfidence": 0.78,
+          "visualConfidence": 0.93,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [
+        {
+          "id": "REC_005",
+          "sceneId": "ASHLINE_DAY_01_V4_S05_DUSK_WIRE_SHOT",
+          "priority": "p2_medium",
+          "regenerationLevel": 2,
+          "regenerationLabel": "Storyboard correction and visual regeneration",
+          "issueSummary": "Story event \"That single copper wire is your only backup phone if the radio dies.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+          "whatToChange": "Update scene ASHLINE_DAY_01_V4_S05_DUSK_WIRE_SHOT storyboard spec (or add a dedicated insert shot) to depict: That single copper wire is your only backup phone if the radio dies.",
+          "affectedDownstreamSceneIds": []
+        }
+      ],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s05_start.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s05_mid.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s05_end.jpg"
+      ],
+      "referenceAssets": []
+    },
+    {
+      "sceneId": "ASHLINE_DAY_01_V4_S06_RITUAL_MONTAGE",
+      "shotNumber": 6,
+      "kind": "ritual_montage",
+      "timeRange": {
+        "start": 30.067,
+        "end": 35.718,
+        "duration": 5.651
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "b06_e1",
+        "b06_e2",
+        "b06_e3"
+      ],
+      "associatedSegmentIds": [
+        "b06"
+      ],
+      "storyboardIssues": [],
+      "visualInspection": {
+        "sceneId": "ASHLINE_DAY_01_V4_S06_RITUAL_MONTAGE",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s06_start.jpg",
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s06_mid.jpg",
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s06_end.jpg"
+        ],
+        "providerId": "recorded-blind-review-ashline-d1-v4",
+        "modelConfidence": 0.91,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 90,
+            "notes": "3-cut dusk ritual shows shutters down + CLUNK!, spiral log 247 deg pencil write, brass storm lantern CLICK!."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 92,
+            "notes": "4-pane window continuity, s02 sill silhouettes restored, teal mug on coaster, natural mirrored switch finger, no rain streaks."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 90,
+            "notes": "All three narrated ritual beats visually proved with crisp hand agency."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [
+          "ranger_hand"
+        ],
+        "observedActions": [
+          "ritual_montage"
+        ],
+        "observedProps": [
+          "shutters",
+          "watch_log",
+          "brass_lantern"
+        ],
+        "observedEnvironment": "ashline_lookout",
+        "observedEmotion": "calm",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "ASHLINE_DAY_01_V4_S06_RITUAL_MONTAGE",
+        "breakdown": {
+          "narrationRelevance": 95,
+          "actionAccuracy": 96,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 0,
+          "visualStorytelling": 82
+        },
+        "rawWeightedScore": 86,
+        "effectiveScore": 86,
+        "rawBand": "Good",
+        "effectiveBand": "Good",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.765,
+          "narrationConfidence": 0.62,
+          "visualConfidence": 0.91,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s06_start.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s06_mid.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s06_end.jpg"
+      ],
+      "referenceAssets": []
+    },
+    {
+      "sceneId": "ASHLINE_DAY_01_V4_S07_RITUAL_LAMP_SIGNAL",
+      "shotNumber": 7,
+      "kind": "ritual_lamp_signal",
+      "timeRange": {
+        "start": 35.718,
+        "end": 41.998,
+        "duration": 6.28
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "b07_e1",
+        "b07_e2"
+      ],
+      "associatedSegmentIds": [
+        "b07"
+      ],
+      "storyboardIssues": [
+        {
+          "id": "SB_MISS_006",
+          "type": "missing_event",
+          "severity": "minor",
+          "sceneIds": [
+            "ASHLINE_DAY_01_V4_S07_RITUAL_LAMP_SIGNAL"
+          ],
+          "eventIds": [
+            "b07_e2"
+          ],
+          "message": "Story event \"Get some rest—I'll catch you at sunrise.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+          "whatToChange": "Update scene ASHLINE_DAY_01_V4_S07_RITUAL_LAMP_SIGNAL storyboard spec (or add a dedicated insert shot) to depict: Get some rest—I'll catch you at sunrise.",
+          "exempted": false
+        }
+      ],
+      "visualInspection": {
+        "sceneId": "ASHLINE_DAY_01_V4_S07_RITUAL_LAMP_SIGNAL",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s07_start.jpg",
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s07_mid.jpg",
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s07_end.jpg"
+        ],
+        "providerId": "recorded-blind-review-ashline-d1-v4",
+        "modelConfidence": 0.91,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 90,
+            "notes": "Starry 11:48 PM goodnight beat with glowing Tower 2 double-blink and live dual-cone flashlight."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 91,
+            "notes": "Tower 2 firmly grounded on rim-lit night ridge with wire, opaque s02 sill silhouettes with rim bounce."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 90,
+            "notes": "Matches Margo's quiet bedtime sign-off cleanly; zero forbidden reveals."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [
+          "ranger_hand"
+        ],
+        "observedActions": [
+          "ritual_lamp_signal"
+        ],
+        "observedProps": [
+          "flashlight",
+          "tower_two",
+          "copper_wire"
+        ],
+        "observedEnvironment": "ashline_lookout",
+        "observedEmotion": "calm",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "ASHLINE_DAY_01_V4_S07_RITUAL_LAMP_SIGNAL",
+        "breakdown": {
+          "narrationRelevance": 76,
+          "actionAccuracy": 96,
+          "characterConsistency": 0,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 0,
+          "visualStorytelling": 82
+        },
+        "rawWeightedScore": 65,
+        "effectiveScore": 65,
+        "rawBand": "Needs improvement",
+        "effectiveBand": "Needs improvement",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.845,
+          "narrationConfidence": 0.78,
+          "visualConfidence": 0.91,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [
+        {
+          "id": "REC_006",
+          "sceneId": "ASHLINE_DAY_01_V4_S07_RITUAL_LAMP_SIGNAL",
+          "priority": "p2_medium",
+          "regenerationLevel": 2,
+          "regenerationLabel": "Storyboard correction and visual regeneration",
+          "issueSummary": "Story event \"Get some rest—I'll catch you at sunrise.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+          "whatToChange": "Update scene ASHLINE_DAY_01_V4_S07_RITUAL_LAMP_SIGNAL storyboard spec (or add a dedicated insert shot) to depict: Get some rest—I'll catch you at sunrise.",
+          "affectedDownstreamSceneIds": []
+        }
+      ],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s07_start.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s07_mid.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s07_end.jpg"
+      ],
+      "referenceAssets": []
+    },
+    {
+      "sceneId": "ASHLINE_DAY_01_V4_S08_ANOMALY_WIRE_SNAP",
+      "shotNumber": 8,
+      "kind": "anomaly_wire_snap",
+      "timeRange": {
+        "start": 41.998,
+        "end": 47.308,
+        "duration": 5.31
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "b08_e1",
+        "b08_e2"
+      ],
+      "associatedSegmentIds": [
+        "b08"
+      ],
+      "storyboardIssues": [],
+      "visualInspection": {
+        "sceneId": "ASHLINE_DAY_01_V4_S08_ANOMALY_WIRE_SNAP",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s08_start.jpg",
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s08_mid.jpg",
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s08_end.jpg"
+        ],
+        "providerId": "recorded-blind-review-ashline-d1-v4",
+        "modelConfidence": 0.92,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 91,
+            "notes": "Sparking left insulator -> 5f coral SNAP! flash -> thin curving whipping copper wire matching s05 pole."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 91,
+            "notes": "Both cyan insulators clearly visible, right wire intact, laser line and spider-spark eliminated."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 91,
+            "notes": "Instant inciting-incident match for 'Something sparks. The copper wire whips loose.'"
+          }
+        },
+        "defects": [],
+        "observedCharacters": [],
+        "observedActions": [
+          "anomaly_wire_snap"
+        ],
+        "observedProps": [
+          "copper_wire",
+          "utility_pole"
+        ],
+        "observedEnvironment": "ashline_lookout",
+        "observedEmotion": "tense",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "ASHLINE_DAY_01_V4_S08_ANOMALY_WIRE_SNAP",
+        "breakdown": {
+          "narrationRelevance": 96,
+          "actionAccuracy": 96,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 0,
+          "visualStorytelling": 82
+        },
+        "rawWeightedScore": 86,
+        "effectiveScore": 86,
+        "rawBand": "Good",
+        "effectiveBand": "Good",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.77,
+          "narrationConfidence": 0.62,
+          "visualConfidence": 0.92,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s08_start.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s08_mid.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s08_end.jpg"
+      ],
+      "referenceAssets": []
+    },
+    {
+      "sceneId": "ASHLINE_DAY_01_V4_S09_ANOMALY_CUT_CLOSEUP",
+      "shotNumber": 9,
+      "kind": "anomaly_cut_closeup",
+      "timeRange": {
+        "start": 47.308,
+        "end": 52.268,
+        "duration": 4.96
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "b09_e1",
+        "b09_e2"
+      ],
+      "associatedSegmentIds": [
+        "b09"
+      ],
+      "storyboardIssues": [
+        {
+          "id": "SB_MISS_007",
+          "type": "missing_event",
+          "severity": "minor",
+          "sceneIds": [
+            "ASHLINE_DAY_01_V4_S09_ANOMALY_CUT_CLOSEUP"
+          ],
+          "eventIds": [
+            "b09_e1"
+          ],
+          "message": "Story event \"You pull the dead end in. Not burned.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+          "whatToChange": "Update scene ASHLINE_DAY_01_V4_S09_ANOMALY_CUT_CLOSEUP storyboard spec (or add a dedicated insert shot) to depict: You pull the dead end in. Not burned.",
+          "exempted": false
+        }
+      ],
+      "visualInspection": {
+        "sceneId": "ASHLINE_DAY_01_V4_S09_ANOMALY_CUT_CLOSEUP",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s09_start.jpg",
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s09_mid.jpg",
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s09_end.jpg"
+        ],
+        "providerId": "recorded-blind-review-ashline-d1-v4",
+        "modelConfidence": 0.96,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 96,
+            "notes": "Macro forensic proof of clean diagonal cut matching upper-right wire orientation."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 95,
+            "notes": "Thin dangling copper wire, gloved hand behind tip, crisp 45 deg SHEAR CUT circular magnifier inset."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 96,
+            "notes": "Unmistakable literal proof for 'Not burned. Cut clean through.'"
+          }
+        },
+        "defects": [],
+        "observedCharacters": [
+          "ranger_hand"
+        ],
+        "observedActions": [
+          "anomaly_cut_closeup"
+        ],
+        "observedProps": [
+          "copper_wire"
+        ],
+        "observedEnvironment": "ashline_lookout",
+        "observedEmotion": "dread",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "ASHLINE_DAY_01_V4_S09_ANOMALY_CUT_CLOSEUP",
+        "breakdown": {
+          "narrationRelevance": 79,
+          "actionAccuracy": 98,
+          "characterConsistency": 0,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 0,
+          "visualStorytelling": 82
+        },
+        "rawWeightedScore": 67,
+        "effectiveScore": 67,
+        "rawBand": "Needs improvement",
+        "effectiveBand": "Needs improvement",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.87,
+          "narrationConfidence": 0.78,
+          "visualConfidence": 0.96,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [
+        {
+          "id": "REC_007",
+          "sceneId": "ASHLINE_DAY_01_V4_S09_ANOMALY_CUT_CLOSEUP",
+          "priority": "p2_medium",
+          "regenerationLevel": 2,
+          "regenerationLabel": "Storyboard correction and visual regeneration",
+          "issueSummary": "Story event \"You pull the dead end in. Not burned.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+          "whatToChange": "Update scene ASHLINE_DAY_01_V4_S09_ANOMALY_CUT_CLOSEUP storyboard spec (or add a dedicated insert shot) to depict: You pull the dead end in. Not burned.",
+          "affectedDownstreamSceneIds": []
+        }
+      ],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s09_start.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s09_mid.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s09_end.jpg"
+      ],
+      "referenceAssets": []
+    },
+    {
+      "sceneId": "ASHLINE_DAY_01_V4_S10_ANOMALY_TOWER2_SPLIT",
+      "shotNumber": 10,
+      "kind": "anomaly_tower2_split",
+      "timeRange": {
+        "start": 52.268,
+        "end": 58.211,
+        "duration": 5.943
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "b10_e1",
+        "b10_e2"
+      ],
+      "associatedSegmentIds": [
+        "b10"
+      ],
+      "storyboardIssues": [
+        {
+          "id": "SB_MISS_008",
+          "type": "missing_event",
+          "severity": "minor",
+          "sceneIds": [
+            "ASHLINE_DAY_01_V4_S10_ANOMALY_TOWER2_SPLIT"
+          ],
+          "eventIds": [
+            "b10_e1"
+          ],
+          "message": "Story event \"You lift the binoculars. Bearing two-four-seven.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+          "whatToChange": "Update scene ASHLINE_DAY_01_V4_S10_ANOMALY_TOWER2_SPLIT storyboard spec (or add a dedicated insert shot) to depict: You lift the binoculars. Bearing two-four-seven.",
+          "exempted": false
+        }
+      ],
+      "visualInspection": {
+        "sceneId": "ASHLINE_DAY_01_V4_S10_ANOMALY_TOWER2_SPLIT",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s10_start.jpg",
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s10_mid.jpg",
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s10_end.jpg"
+        ],
+        "providerId": "recorded-blind-review-ashline-d1-v4",
+        "modelConfidence": 0.93,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 93,
+            "notes": "Rubber figure-8 binocular POV snaps to stacked LIT vs DEAD split with CONDEMNED 1998 loupe."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 92,
+            "notes": "Offscreen destination-out mask removes overlap artifacts; grounded dark ridge under bottom Tower 2; HUD clock hidden."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 93,
+            "notes": "Elite twist payoff legible completely on mute."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [
+          "ranger_hand"
+        ],
+        "observedActions": [
+          "anomaly_tower2_split"
+        ],
+        "observedProps": [
+          "binoculars",
+          "tower_two"
+        ],
+        "observedEnvironment": "ashline_lookout",
+        "observedEmotion": "quiet_dread",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "ASHLINE_DAY_01_V4_S10_ANOMALY_TOWER2_SPLIT",
+        "breakdown": {
+          "narrationRelevance": 78,
+          "actionAccuracy": 96,
+          "characterConsistency": 0,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 82
+        },
+        "rawWeightedScore": 76,
+        "effectiveScore": 76,
+        "rawBand": "Needs improvement",
+        "effectiveBand": "Needs improvement",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.855,
+          "narrationConfidence": 0.78,
+          "visualConfidence": 0.93,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [
+        {
+          "id": "REC_008",
+          "sceneId": "ASHLINE_DAY_01_V4_S10_ANOMALY_TOWER2_SPLIT",
+          "priority": "p2_medium",
+          "regenerationLevel": 2,
+          "regenerationLabel": "Storyboard correction and visual regeneration",
+          "issueSummary": "Story event \"You lift the binoculars. Bearing two-four-seven.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+          "whatToChange": "Update scene ASHLINE_DAY_01_V4_S10_ANOMALY_TOWER2_SPLIT storyboard spec (or add a dedicated insert shot) to depict: You lift the binoculars. Bearing two-four-seven.",
+          "affectedDownstreamSceneIds": []
+        }
+      ],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s10_start.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s10_mid.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s10_end.jpg"
+      ],
+      "referenceAssets": []
+    },
+    {
+      "sceneId": "ASHLINE_DAY_01_V4_S11_DEAD_AIR_CLANG",
+      "shotNumber": 11,
+      "kind": "dead_air_clang",
+      "timeRange": {
+        "start": 58.211,
+        "end": 62.011,
+        "duration": 3.8
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [],
+      "associatedSegmentIds": [],
+      "storyboardIssues": [
+        {
+          "id": "SB_UNMAP_011",
+          "type": "redundant_scene",
+          "severity": "info",
+          "sceneIds": [
+            "ASHLINE_DAY_01_V4_S11_DEAD_AIR_CLANG"
+          ],
+          "eventIds": [],
+          "message": "Scene ASHLINE_DAY_01_V4_S11_DEAD_AIR_CLANG (dead_air_clang) has no directly overlapping narration events.",
+          "why": "Exempted: Deliberate dead-air drop before impact transient.",
+          "whatToChange": "No change required (intentional serialized beat).",
+          "exempted": true,
+          "exemptionReason": "Deliberate dead-air drop before impact transient."
+        }
+      ],
+      "visualInspection": {
+        "sceneId": "ASHLINE_DAY_01_V4_S11_DEAD_AIR_CLANG",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s11_start.jpg",
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s11_mid.jpg",
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s11_end.jpg"
+        ],
+        "providerId": "recorded-blind-review-ashline-d1-v4",
+        "modelConfidence": 0.95,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 95,
+            "notes": "Deliberate pure-silence beat shattered by metallic CLANG. impact lines."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 93,
+            "notes": "Moonlit cabin floor, wispy smoke & orange seam underglow, CLANG. routed clear of pull ring and bolt."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 96,
+            "notes": "Powerful tension escalation from stillness into immediate threat."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [],
+        "observedActions": [
+          "dead_air_clang"
+        ],
+        "observedProps": [
+          "trapdoor",
+          "iron_bolt"
+        ],
+        "observedEnvironment": "ashline_lookout",
+        "observedEmotion": "quiet_dread",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "ASHLINE_DAY_01_V4_S11_DEAD_AIR_CLANG",
+        "breakdown": {
+          "narrationRelevance": 98,
+          "actionAccuracy": 97,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 98,
+        "effectiveScore": 98,
+        "rawBand": "Excellent",
+        "effectiveBand": "Excellent",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.875,
+          "narrationConfidence": 0.8,
+          "visualConfidence": 0.95,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s11_start.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s11_mid.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s11_end.jpg"
+      ],
+      "referenceAssets": []
+    },
+    {
+      "sceneId": "ASHLINE_DAY_01_V4_S12_MARGO_CLOSE_TWIST",
+      "shotNumber": 12,
+      "kind": "margo_close_twist",
+      "timeRange": {
+        "start": 62.011,
+        "end": 68.831,
+        "duration": 6.82
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "b12_e1",
+        "b12_e2"
+      ],
+      "associatedSegmentIds": [
+        "b12"
+      ],
+      "storyboardIssues": [],
+      "visualInspection": {
+        "sceneId": "ASHLINE_DAY_01_V4_S12_MARGO_CLOSE_TWIST",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s12_start.jpg",
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s12_mid.jpg",
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s12_end.jpg"
+        ],
+        "providerId": "recorded-blind-review-ashline-d1-v4",
+        "modelConfidence": 0.95,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 95,
+            "notes": "Urgent Dutch-tilted push-in with NO STATIC · CLOSE radio badge flipping live wave to flatline."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 95,
+            "notes": "Crisp badge padding (zero overflow), rising ember flecks, wispy seam smoke, clear caption spacing."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 95,
+            "notes": "Instant close-proximity twist match with dry urgent ElevenLabs Margo take."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [],
+        "observedActions": [
+          "margo_close_twist"
+        ],
+        "observedProps": [
+          "trapdoor",
+          "comms_badge"
+        ],
+        "observedEnvironment": "ashline_lookout",
+        "observedEmotion": "urgent",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "ASHLINE_DAY_01_V4_S12_MARGO_CLOSE_TWIST",
+        "breakdown": {
+          "narrationRelevance": 98,
+          "actionAccuracy": 98,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 0,
+          "visualStorytelling": 82
+        },
+        "rawWeightedScore": 87,
+        "effectiveScore": 87,
+        "rawBand": "Good",
+        "effectiveBand": "Good",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.785,
+          "narrationConfidence": 0.62,
+          "visualConfidence": 0.95,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s12_start.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s12_mid.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s12_end.jpg"
+      ],
+      "referenceAssets": []
+    },
+    {
+      "sceneId": "ASHLINE_DAY_01_V4_S13_NARRATED_DILEMMA",
+      "shotNumber": 13,
+      "kind": "narrated_dilemma",
+      "timeRange": {
+        "start": 68.831,
+        "end": 75.606,
+        "duration": 6.775
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [
+        "b13_e1",
+        "b13_e2",
+        "b13_e3"
+      ],
+      "associatedSegmentIds": [
+        "b13"
+      ],
+      "storyboardIssues": [
+        {
+          "id": "SB_MISS_009",
+          "type": "missing_event",
+          "severity": "minor",
+          "sceneIds": [
+            "ASHLINE_DAY_01_V4_S13_NARRATED_DILEMMA"
+          ],
+          "eventIds": [
+            "b13_e2"
+          ],
+          "message": "Story event \"You have one flare left.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+          "whatToChange": "Update scene ASHLINE_DAY_01_V4_S13_NARRATED_DILEMMA storyboard spec (or add a dedicated insert shot) to depict: You have one flare left.",
+          "exempted": false
+        },
+        {
+          "id": "SB_MISS_010",
+          "type": "missing_event",
+          "severity": "minor",
+          "sceneIds": [
+            "ASHLINE_DAY_01_V4_S13_NARRATED_DILEMMA"
+          ],
+          "eventIds": [
+            "b13_e3"
+          ],
+          "message": "Story event \"And someone's coughing under your floor.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+          "whatToChange": "Update scene ASHLINE_DAY_01_V4_S13_NARRATED_DILEMMA storyboard spec (or add a dedicated insert shot) to depict: And someone's coughing under your floor.",
+          "exempted": false
+        }
+      ],
+      "visualInspection": {
+        "sceneId": "ASHLINE_DAY_01_V4_S13_NARRATED_DILEMMA",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s13_start.jpg",
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s13_mid.jpg",
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s13_end.jpg"
+        ],
+        "providerId": "recorded-blind-review-ashline-d1-v4",
+        "modelConfidence": 0.94,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 94,
+            "notes": "Stepped-back boots, smoking locked hatch, and glowing red FLARE 1/1 held clearly beside bolt."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 93,
+            "notes": "Every digit of FLARE 1/1 fully unobstructed, forearm clears caption bar, wispy smoke escalation."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 94,
+            "notes": "Tightly seals the Day 1 dilemma right before the choice modal."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [
+          "ranger_hand"
+        ],
+        "observedActions": [
+          "narrated_dilemma"
+        ],
+        "observedProps": [
+          "trapdoor",
+          "flare_tube"
+        ],
+        "observedEnvironment": "ashline_lookout",
+        "observedEmotion": "dread",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "ASHLINE_DAY_01_V4_S13_NARRATED_DILEMMA",
+        "breakdown": {
+          "narrationRelevance": 72,
+          "actionAccuracy": 97,
+          "characterConsistency": 0,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 0,
+          "visualStorytelling": 82
+        },
+        "rawWeightedScore": 64,
+        "effectiveScore": 64,
+        "rawBand": "Rejected",
+        "effectiveBand": "Rejected",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.86,
+          "narrationConfidence": 0.78,
+          "visualConfidence": 0.94,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [
+        {
+          "id": "REC_009",
+          "sceneId": "ASHLINE_DAY_01_V4_S13_NARRATED_DILEMMA",
+          "priority": "p2_medium",
+          "regenerationLevel": 2,
+          "regenerationLabel": "Storyboard correction and visual regeneration",
+          "issueSummary": "Story event \"You have one flare left.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+          "whatToChange": "Update scene ASHLINE_DAY_01_V4_S13_NARRATED_DILEMMA storyboard spec (or add a dedicated insert shot) to depict: You have one flare left.",
+          "affectedDownstreamSceneIds": []
+        },
+        {
+          "id": "REC_010",
+          "sceneId": "ASHLINE_DAY_01_V4_S13_NARRATED_DILEMMA",
+          "priority": "p2_medium",
+          "regenerationLevel": 2,
+          "regenerationLabel": "Storyboard correction and visual regeneration",
+          "issueSummary": "Story event \"And someone's coughing under your floor.\" has insufficient storyboard coverage (25/100).",
+          "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+          "whatToChange": "Update scene ASHLINE_DAY_01_V4_S13_NARRATED_DILEMMA storyboard spec (or add a dedicated insert shot) to depict: And someone's coughing under your floor.",
+          "affectedDownstreamSceneIds": []
+        }
+      ],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s13_start.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s13_mid.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s13_end.jpg"
+      ],
+      "referenceAssets": []
+    },
+    {
+      "sceneId": "ASHLINE_DAY_01_V4_S14_CHOICE_MODAL",
+      "shotNumber": 14,
+      "kind": "choice_modal",
+      "timeRange": {
+        "start": 75.606,
+        "end": 80.506,
+        "duration": 4.9
+      },
+      "validationStatus": "validated_full",
+      "associatedEventIds": [],
+      "associatedSegmentIds": [],
+      "storyboardIssues": [
+        {
+          "id": "SB_UNMAP_012",
+          "type": "redundant_scene",
+          "severity": "info",
+          "sceneIds": [
+            "ASHLINE_DAY_01_V4_S14_CHOICE_MODAL"
+          ],
+          "eventIds": [],
+          "message": "Scene ASHLINE_DAY_01_V4_S14_CHOICE_MODAL (choice_modal) has no directly overlapping narration events.",
+          "why": "Exempted: Interactive serialized choice modal.",
+          "whatToChange": "No change required (intentional serialized beat).",
+          "exempted": true,
+          "exemptionReason": "Interactive serialized choice modal."
+        }
+      ],
+      "visualInspection": {
+        "sceneId": "ASHLINE_DAY_01_V4_S14_CHOICE_MODAL",
+        "framePaths": [
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s14_start.jpg",
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s14_mid.jpg",
+          "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s14_end.jpg"
+        ],
+        "providerId": "recorded-blind-review-ashline-d1-v4",
+        "modelConfidence": 0.96,
+        "threeWay": {
+          "narrationVsStoryboard": {
+            "aligned": true,
+            "score": 96,
+            "notes": "High-stakes binary A/B comic modal passing Mutual Motive Test with explicit cost badges."
+          },
+          "storyboardVsVisual": {
+            "aligned": true,
+            "score": 95,
+            "notes": "Ember-lit grounded 3D tower silhouette, crisp card legibility, delayed FOLLOW FOR DAY 2 pill."
+          },
+          "narrationVsVisual": {
+            "aligned": true,
+            "score": 96,
+            "notes": "Zero clutter, zero clipping, strong Day 2 hook."
+          }
+        },
+        "defects": [],
+        "observedCharacters": [],
+        "observedActions": [
+          "choice_modal"
+        ],
+        "observedProps": [
+          "choice_card",
+          "tower_one"
+        ],
+        "observedEnvironment": "ashline_lookout",
+        "observedEmotion": "dread",
+        "cached": true
+      },
+      "continuityIssues": [],
+      "score": {
+        "sceneId": "ASHLINE_DAY_01_V4_S14_CHOICE_MODAL",
+        "breakdown": {
+          "narrationRelevance": 98,
+          "actionAccuracy": 98,
+          "characterConsistency": 100,
+          "environmentConsistency": 100,
+          "emotionalAlignment": 100,
+          "visualStorytelling": 92
+        },
+        "rawWeightedScore": 98,
+        "effectiveScore": 98,
+        "rawBand": "Excellent",
+        "effectiveBand": "Excellent",
+        "criticalDefects": [],
+        "overrideApplied": false,
+        "overrideReason": null,
+        "confidence": {
+          "overall": 0.88,
+          "narrationConfidence": 0.8,
+          "visualConfidence": 0.96,
+          "source": "hybrid_phase2",
+          "notes": "Hybrid confidence combining narration analyzer and vision-language model inspection."
+        }
+      },
+      "recommendations": [],
+      "generatedFrames": [
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s14_start.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s14_mid.jpg",
+        "C:\\Users\\jeffc\\Documents\\Projects\\VideoGen\\halftone-engine\\series\\ashline\\episodes\\day1\\qc\\qa_shots\\s14_end.jpg"
+      ],
+      "referenceAssets": []
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "REC_001",
+      "sceneId": "ASHLINE_DAY_01_V4_S01_VALLEY_SUNSET_OPEN",
+      "priority": "p2_medium",
+      "regenerationLevel": 2,
+      "regenerationLabel": "Storyboard correction and visual regeneration",
+      "issueSummary": "Story event \"You took a seven-day fire watch to disappear.\" has insufficient storyboard coverage (25/100).",
+      "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+      "whatToChange": "Update scene ASHLINE_DAY_01_V4_S01_VALLEY_SUNSET_OPEN storyboard spec (or add a dedicated insert shot) to depict: You took a seven-day fire watch to disappear.",
+      "affectedDownstreamSceneIds": []
+    },
+    {
+      "id": "REC_002",
+      "sceneId": "ASHLINE_DAY_01_V4_S02_RADIO_INTRO_MARGO",
+      "priority": "p2_medium",
+      "regenerationLevel": 2,
+      "regenerationLabel": "Storyboard correction and visual regeneration",
+      "issueSummary": "Story event \"Hey, Tower One—you made it up.\" has insufficient storyboard coverage (25/100).",
+      "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+      "whatToChange": "Update scene ASHLINE_DAY_01_V4_S02_RADIO_INTRO_MARGO storyboard spec (or add a dedicated insert shot) to depict: Hey, Tower One—you made it up.",
+      "affectedDownstreamSceneIds": []
+    },
+    {
+      "id": "REC_003",
+      "sceneId": "ASHLINE_DAY_01_V4_S03_FIREFINDER_RULE1",
+      "priority": "p2_medium",
+      "regenerationLevel": 2,
+      "regenerationLabel": "Storyboard correction and visual regeneration",
+      "issueSummary": "Story event \"Rule one: log every light on the ridge.\" has insufficient storyboard coverage (25/100).",
+      "why": "Missing visual grounding — characters: [none], actions: [none], props: [rule-sheet], env: [none].",
+      "whatToChange": "Update scene ASHLINE_DAY_01_V4_S03_FIREFINDER_RULE1 storyboard spec (or add a dedicated insert shot) to depict: Rule one: log every light on the ridge.",
+      "affectedDownstreamSceneIds": []
+    },
+    {
+      "id": "REC_004",
+      "sceneId": "ASHLINE_DAY_01_V4_S04_TRAPDOOR_RULE2",
+      "priority": "p1_high",
+      "regenerationLevel": 2,
+      "regenerationLabel": "Storyboard correction and visual regeneration",
+      "issueSummary": "Story event \"Rule two: once the sun drops, never open the trapdoor.\" has insufficient storyboard coverage (25/100).",
+      "why": "Missing visual grounding — characters: [none], actions: [none], props: [rule-sheet], env: [none].",
+      "whatToChange": "Update scene ASHLINE_DAY_01_V4_S04_TRAPDOOR_RULE2 storyboard spec (or add a dedicated insert shot) to depict: Rule two: once the sun drops, never open the trapdoor.",
+      "affectedDownstreamSceneIds": []
+    },
+    {
+      "id": "REC_005",
+      "sceneId": "ASHLINE_DAY_01_V4_S05_DUSK_WIRE_SHOT",
+      "priority": "p2_medium",
+      "regenerationLevel": 2,
+      "regenerationLabel": "Storyboard correction and visual regeneration",
+      "issueSummary": "Story event \"That single copper wire is your only backup phone if the radio dies.\" has insufficient storyboard coverage (25/100).",
+      "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+      "whatToChange": "Update scene ASHLINE_DAY_01_V4_S05_DUSK_WIRE_SHOT storyboard spec (or add a dedicated insert shot) to depict: That single copper wire is your only backup phone if the radio dies.",
+      "affectedDownstreamSceneIds": []
+    },
+    {
+      "id": "REC_006",
+      "sceneId": "ASHLINE_DAY_01_V4_S07_RITUAL_LAMP_SIGNAL",
+      "priority": "p2_medium",
+      "regenerationLevel": 2,
+      "regenerationLabel": "Storyboard correction and visual regeneration",
+      "issueSummary": "Story event \"Get some rest—I'll catch you at sunrise.\" has insufficient storyboard coverage (25/100).",
+      "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+      "whatToChange": "Update scene ASHLINE_DAY_01_V4_S07_RITUAL_LAMP_SIGNAL storyboard spec (or add a dedicated insert shot) to depict: Get some rest—I'll catch you at sunrise.",
+      "affectedDownstreamSceneIds": []
+    },
+    {
+      "id": "REC_007",
+      "sceneId": "ASHLINE_DAY_01_V4_S09_ANOMALY_CUT_CLOSEUP",
+      "priority": "p2_medium",
+      "regenerationLevel": 2,
+      "regenerationLabel": "Storyboard correction and visual regeneration",
+      "issueSummary": "Story event \"You pull the dead end in. Not burned.\" has insufficient storyboard coverage (25/100).",
+      "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+      "whatToChange": "Update scene ASHLINE_DAY_01_V4_S09_ANOMALY_CUT_CLOSEUP storyboard spec (or add a dedicated insert shot) to depict: You pull the dead end in. Not burned.",
+      "affectedDownstreamSceneIds": []
+    },
+    {
+      "id": "REC_008",
+      "sceneId": "ASHLINE_DAY_01_V4_S10_ANOMALY_TOWER2_SPLIT",
+      "priority": "p2_medium",
+      "regenerationLevel": 2,
+      "regenerationLabel": "Storyboard correction and visual regeneration",
+      "issueSummary": "Story event \"You lift the binoculars. Bearing two-four-seven.\" has insufficient storyboard coverage (25/100).",
+      "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+      "whatToChange": "Update scene ASHLINE_DAY_01_V4_S10_ANOMALY_TOWER2_SPLIT storyboard spec (or add a dedicated insert shot) to depict: You lift the binoculars. Bearing two-four-seven.",
+      "affectedDownstreamSceneIds": []
+    },
+    {
+      "id": "REC_009",
+      "sceneId": "ASHLINE_DAY_01_V4_S13_NARRATED_DILEMMA",
+      "priority": "p2_medium",
+      "regenerationLevel": 2,
+      "regenerationLabel": "Storyboard correction and visual regeneration",
+      "issueSummary": "Story event \"You have one flare left.\" has insufficient storyboard coverage (25/100).",
+      "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+      "whatToChange": "Update scene ASHLINE_DAY_01_V4_S13_NARRATED_DILEMMA storyboard spec (or add a dedicated insert shot) to depict: You have one flare left.",
+      "affectedDownstreamSceneIds": []
+    },
+    {
+      "id": "REC_010",
+      "sceneId": "ASHLINE_DAY_01_V4_S13_NARRATED_DILEMMA",
+      "priority": "p2_medium",
+      "regenerationLevel": 2,
+      "regenerationLabel": "Storyboard correction and visual regeneration",
+      "issueSummary": "Story event \"And someone's coughing under your floor.\" has insufficient storyboard coverage (25/100).",
+      "why": "Missing visual grounding — characters: [noah], actions: [none], props: [none], env: [none].",
+      "whatToChange": "Update scene ASHLINE_DAY_01_V4_S13_NARRATED_DILEMMA storyboard spec (or add a dedicated insert shot) to depict: And someone's coughing under your floor.",
+      "affectedDownstreamSceneIds": []
+    }
+  ]
+}

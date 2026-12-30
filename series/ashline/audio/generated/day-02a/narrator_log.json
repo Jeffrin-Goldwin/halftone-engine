@@ -1,0 +1,58 @@
+{
+  "b01": {
+    "ref_sha256": "f0558d5b5b11",
+    "seed": 1100,
+    "temp": 0.78,
+    "dur_s": 4.4,
+    "sr": 24000,
+    "text": "You chose to open the trapdoor. Rule two is broken."
+  },
+  "b02": {
+    "ref_sha256": "f0558d5b5b11",
+    "seed": 1117,
+    "temp": 0.78,
+    "dur_s": 6.72,
+    "sr": 24000,
+    "text": "Nobody's there. Just a soot-stained yellow jacket on rung three. Stamped ninety-eight."
+  },
+  "b04": {
+    "ref_sha256": "f0558d5b5b11",
+    "seed": 1151,
+    "temp": 0.88,
+    "dur_s": 6.32,
+    "sr": 24000,
+    "text": "You slam the hatch shut. Your own watch is looped on the latch. Stopped at two fourteen."
+  },
+  "b05": {
+    "ref_sha256": "f0558d5b5b11",
+    "seed": 1168,
+    "temp": 0.78,
+    "dur_s": 5.44,
+    "sr": 24000,
+    "text": "Morning breaks cold and gray. Ash drifts across the whole ridge."
+  },
+  "b06": {
+    "ref_sha256": "f0558d5b5b11",
+    "seed": 1185,
+    "temp": 0.78,
+    "dur_s": 5.28,
+    "sr": 24000,
+    "text": "Your watch log's open to today. Fresh pencil. Handwriting you don't own."
+  },
+  "b07": {
+    "ref_sha256": "f0558d5b5b11",
+    "seed": 1202,
+    "temp": 0.78,
+    "dur_s": 6.8,
+    "sr": 24000,
+    "text": "Through the binoculars, Tower Two's shutter is propped open. Smoke curls from its chimney."
+  },
+  "b10": {
+    "ref_sha256": "f0558d5b5b11",
+    "seed": 1253,
+    "temp": 0.78,
+    "dur_s": 6.16,
+    "sr": 24000,
+    "text": "She can't see your floor from four miles away. The sun's up. You still have one flare."
+  }
+}

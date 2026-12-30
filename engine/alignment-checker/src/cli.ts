@@ -6,7 +6,9 @@
 //   node src/cli.ts --episode night-01 --phase 2 --snapshot-versions (preserves scene version history)
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { loadGenericSeriesEpisode } from './adapters/generic-series-loader.ts';
 import { loadPlatformZeroEpisode, resolvePlatformZeroRoot } from './adapters/platform-zero-loader.ts';
+import { ASHLINE_DAY_01_CANON, buildAshlineDay01ObservedStates } from './canon/ashline-day-01-canon.ts';
 import { buildNight01ObservedStates, NIGHT_01_CANON } from './canon/night-01-canon.ts';
 import { buildNight01V3ObservedStates, NIGHT_01_V3_CANON } from './canon/night-01-v3-canon.ts';
 import { buildNight01V31ObservedStates, NIGHT_01_V31_CANON } from './canon/night-01-v3.1-canon.ts';
@@ -36,6 +38,7 @@ function getArg(flag: string): string | null {
   return eq ? eq.slice(flag.length + 1) : null;
 }
 
+const seriesName = getArg('--series') ?? 'platform-zero';
 const episodeId = getArg('--episode') ?? 'night-01';
 const phase = Number.parseInt(getArg('--phase') ?? '1', 10);
 const providerName = getArg('--provider') ?? 'recorded';
@@ -47,7 +50,15 @@ const outPath =
 const cacheDir = path.join(CHECKER_ROOT, '.cache');
 const versionHistoryPath = path.join(CHECKER_ROOT, 'reports', `${episodeId}-version-history.json`);
 
-const loaded = loadPlatformZeroEpisode(PLATFORM_ZERO_ROOT, episodeId);
+const loaded =
+  seriesName === 'platform-zero'
+    ? loadPlatformZeroEpisode(PLATFORM_ZERO_ROOT, episodeId)
+    : loadGenericSeriesEpisode({
+        episodeId,
+        lockPath: getArg('--lock') ?? path.resolve(CHECKER_ROOT, '..', '..', 'series', seriesName, 'scripts', 'day-01', 'script.v2.lock.json'),
+        manifestPath: getArg('--manifest') ?? path.resolve(CHECKER_ROOT, '..', '..', 'series', seriesName, 'audio', 'manifests', `${episodeId}.json`),
+        episodeDir: getArg('--ep-dir') ?? path.resolve(CHECKER_ROOT, '..', '..', 'series', seriesName, 'episodes', 'day1'),
+      });
 const cache = createFileCacheStore(cacheDir);
 
 const narrationAnalysis = await analyzeNarrationManifest(loaded.narrationManifest, {
@@ -98,25 +109,29 @@ if (phase >= 2) {
   };
 
   const canon =
-    episodeId === 'night-03'
-      ? NIGHT_03_CANON
-      : episodeId === 'night-02'
-        ? NIGHT_02_CANON
-        : episodeId === 'night-01-v3.1'
-          ? NIGHT_01_V31_CANON
-          : episodeId === 'night-01-v3'
-            ? NIGHT_01_V3_CANON
-            : NIGHT_01_CANON;
+    seriesName === 'ashline'
+      ? ASHLINE_DAY_01_CANON
+      : episodeId === 'night-03'
+        ? NIGHT_03_CANON
+        : episodeId === 'night-02'
+          ? NIGHT_02_CANON
+          : episodeId === 'night-01-v3.1'
+            ? NIGHT_01_V31_CANON
+            : episodeId === 'night-01-v3'
+              ? NIGHT_01_V3_CANON
+              : NIGHT_01_CANON;
   const observed =
-    episodeId === 'night-03'
-      ? buildNight03ObservedStates()
-      : episodeId === 'night-02'
-        ? buildNight02ObservedStates()
-        : episodeId === 'night-01-v3.1'
-          ? buildNight01V31ObservedStates()
-          : episodeId === 'night-01-v3'
-            ? buildNight01V3ObservedStates()
-            : buildNight01ObservedStates();
+    seriesName === 'ashline'
+      ? buildAshlineDay01ObservedStates(episodeId.toUpperCase().replace(/[^A-Z0-9]/g, '_'))
+      : episodeId === 'night-03'
+        ? buildNight03ObservedStates()
+        : episodeId === 'night-02'
+          ? buildNight02ObservedStates()
+          : episodeId === 'night-01-v3.1'
+            ? buildNight01V31ObservedStates()
+            : episodeId === 'night-01-v3'
+              ? buildNight01V3ObservedStates()
+              : buildNight01ObservedStates();
   const continuity = evaluateContinuity(canon, observed);
   continuityIssuesByScene = continuity.issuesByScene;
   continuityIssueCount = continuity.issues.length;

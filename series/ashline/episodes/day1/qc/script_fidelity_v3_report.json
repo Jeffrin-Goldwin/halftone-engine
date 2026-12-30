@@ -1,0 +1,218 @@
+{
+  "validationMethod": "Deterministic Script-to-Screen Fidelity Check",
+  "scriptSlug": "ashline-day-01-v2",
+  "lockSha256": "3fd97278ef0104d179ff9ee4d566c72cdb6d9df52dcc9b9e9bdd45dd71a046aa",
+  "generatedAt": "2026-12-29T13:22:13.056Z",
+  "overallStatus": "PASS",
+  "counts": {
+    "pass": 6,
+    "warn": 0,
+    "fail": 0
+  },
+  "checks": [
+    {
+      "name": "lock_integrity",
+      "status": "PASS",
+      "detail": "SHA-256 verified (3fd97278ef01)"
+    },
+    {
+      "name": "tts_line_coverage",
+      "status": "PASS",
+      "detail": "All 12/12 spoken lines present"
+    },
+    {
+      "name": "tts_text_parity",
+      "status": "PASS",
+      "detail": "Exact normalized text match on every spoken line"
+    },
+    {
+      "name": "tts_zero_overlaps",
+      "status": "PASS",
+      "detail": "Zero overlaps across 12 lines (tempo=1.14x)"
+    },
+    {
+      "name": "story_shot_coverage",
+      "status": "PASS",
+      "detail": "All 14/14 locked beats mapped to shots"
+    },
+    {
+      "name": "story_forbidden_reveals",
+      "status": "PASS",
+      "detail": "All locked forbiddenReveals enforced in story-config.js"
+    }
+  ],
+  "visualChecklist": [
+    {
+      "beatId": "b01",
+      "shotKind": "valley_sunset_open",
+      "clock": "7:42 PM",
+      "spokenLine": "You took a seven-day fire watch to disappear. Nobody mentioned Tower Two.",
+      "mustSeeVisual": "3D Three.js Ben-Day halftone Firewatch sunset vista with layered apricot-to-burgundy ridges, X-braced Tower One foreground-right, sagging copper wire dipping across pine valley to distant grounded Tower Two far left, wheeling birds, SHOSHONE PINES pill, CMY ASHLINE title clear of roof and clock.",
+      "handPropAgency": false,
+      "forbiddenReveals": [
+        "tower_two_condemned",
+        "copper_wire_cut",
+        "smoke_or_fire_below"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "b02",
+      "shotKind": "radio_intro_margo",
+      "clock": "7:45 PM",
+      "spokenLine": "Hey, Tower One? You're up. I forgot to dump the old pot—sorry if the coffee's awful.",
+      "mustSeeVisual": "Tower interior wooden desk flooded with sunset amber: yellow forestry radio dial flickering with live waveform (Channel 2), connected coiled mic cord & resting handset, chipped enamel mug, red FLARE 1 / 1 tube cleanly on right windowsill.",
+      "handPropAgency": false,
+      "forbiddenReveals": [
+        "tower_two_condemned",
+        "copper_wire_cut",
+        "smoke_or_fire_below"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "b03",
+      "shotKind": "firefinder_rule1",
+      "clock": "7:48 PM",
+      "spokenLine": "Two rules. Rule one: log every light on the ridge.",
+      "mustSeeVisual": "Top-down macro on brass Osborne Fire Finder over topographic map: gloved ranger hand rotates brass ring until sighting crosshair physically bisects red TOWER 2 dot at true bearing 247 deg WSW.",
+      "handPropAgency": "Gloved hand pinches brass vernier knob rotating ring onto 247 deg.",
+      "forbiddenReveals": [
+        "tower_two_condemned",
+        "copper_wire_cut",
+        "smoke_or_fire_below"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "b04",
+      "shotKind": "trapdoor_rule2",
+      "clock": "7:51 PM",
+      "spokenLine": "Rule two: once the sun drops, never open the trapdoor.",
+      "mustSeeVisual": "Unambiguous high-angle top-down view looking DOWN onto the wooden plank lookout cabin floor (wall baseboard at very top, NO horizon trees, NO mystery rectangles): warm angled sunset light across planks, recessed timber floor trapdoor flush inside mitered frame, gloved hand sliding heavy iron deadbolt across seam into frame strike keeper, ranger's own boot toes grounding scale at lower edge.",
+      "handPropAgency": "Gloved hand slides heavy iron bolt across trapdoor-to-floor seam.",
+      "forbiddenReveals": [
+        "tower_two_condemned",
+        "copper_wire_cut",
+        "smoke_or_fire_below"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "b05",
+      "shotKind": "dusk_wire_shot",
+      "clock": "8:02 PM",
+      "spokenLine": "That single copper wire is your only backup phone if the radio dies.",
+      "mustSeeVisual": "Exterior catwalk corner sweeping along sagging copper utility wire from wooden crossarm glass pin insulator across crimson evergreen ridges to Tower Two's tiny glowing window.",
+      "handPropAgency": false,
+      "forbiddenReveals": [
+        "tower_two_condemned",
+        "copper_wire_cut",
+        "smoke_or_fire_below"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "b06",
+      "shotKind": "ritual_montage",
+      "clock": "8:18 PM",
+      "spokenLine": "Shutters down. Log the bearing. Two-four-seven. Kill the lamp.",
+      "mustSeeVisual": "3-cut ritual montage: (1) solid interior cabin walls framing window while gloved hand pulls slatted wooden shutter down; (2) gloved hand gripping yellow pencil logging '247° — LIT' on spiral watch log over wood desk; (3) gloved finger flips brass camp lantern toggle off to indigo moonlight.",
+      "handPropAgency": "Gloved hand pulls shutter bar, grips pencil writing '247° - LIT', flips lantern switch off.",
+      "forbiddenReveals": [
+        "tower_two_condemned",
+        "copper_wire_cut",
+        "smoke_or_fire_below"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "b07",
+      "shotKind": "ritual_lamp_signal",
+      "clock": "11:48 PM",
+      "spokenLine": "Alright, I'm turning in. Get some rest—I'll catch you at sunrise.",
+      "mustSeeVisual": "Moonlit window sill: far across starry indigo valley Tower Two glows warm amber on double blink; gloved hand aims flashlight straight at Tower Two emitting crisp yellow beam from front lens.",
+      "handPropAgency": "Gloved hand aims flashlight straight at Tower Two.",
+      "forbiddenReveals": [
+        "tower_two_condemned",
+        "copper_wire_cut",
+        "smoke_or_fire_below"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "b08",
+      "shotKind": "anomaly_wire_snap",
+      "clock": "2:14 AM",
+      "spokenLine": "Two fourteen AM. Something sparks. The copper wire whips loose.",
+      "mustSeeVisual": "Soft ember glow at base of dark utility pole inside pines, 5-frame coral posterized impact flash, then clean gravity-recoiling copper wire anchored to right balcony with tiny drifting spark flecks and bold CMY SNAP! (no smear tube).",
+      "handPropAgency": false,
+      "forbiddenReveals": [
+        "tower_two_condemned"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "b09",
+      "shotKind": "anomaly_cut_closeup",
+      "clock": "2:14 AM",
+      "spokenLine": "You pull the dead end in. Not burned. Cut clean through.",
+      "mustSeeVisual": "Night catwalk macro over glowing ember horizon: gloved hand holds insulated copper cable pulled up above rail showing razor-flat 45 deg diagonal wire-cutter shear exposing bright uncharred braided copper strands (zero fire sparks), clear above caption bar.",
+      "handPropAgency": "Gloved hand holds dangling cut wire end for inspection.",
+      "forbiddenReveals": [
+        "tower_two_condemned"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "b10",
+      "shotKind": "anomaly_tower2_split",
+      "clock": "2:15 AM",
+      "spokenLine": "You lift the binoculars. Bearing two-four-seven. Tower Two isn't lit.",
+      "mustSeeVisual": "Shaded matte-black binoculars hoist -> crisp labeled comparison split (conflicting top-left HUD hidden): 'EARLIER TONIGHT · 7:48 PM · LIT' above, white-gutter pill 'SAME TOWER · BRG 247°', 'RIGHT NOW · 2:15 AM · DEAD' below showing rim-lit boarded ruin with riveted CONDEMNED 1998 sign.",
+      "handPropAgency": "Gloved hands lift shaded binoculars up to frame.",
+      "forbiddenReveals": [],
+      "visualVerified": false
+    },
+    {
+      "beatId": "b11",
+      "shotKind": "dead_air_clang",
+      "clock": "2:15 AM",
+      "spokenLine": "",
+      "mustSeeVisual": "High-angle top-down wooden cabin FLOOR in cool moonlight (same exact space as b04 — baseboard top, boot toes foreground, ZERO trees/mystery boxes): bright flickering orange firelight & thin smoke wisps leak strictly UP through the recessed trapdoor crack seams; sharp CLANG. cracks vibrate straight from hinges/bolt at end of silence.",
+      "handPropAgency": false,
+      "forbiddenReveals": [],
+      "visualVerified": false
+    },
+    {
+      "beatId": "b12",
+      "shotKind": "margo_close_twist",
+      "clock": "2:15 AM",
+      "spokenLine": "Hey—the line just went down and smoke's everywhere. Please, open the hatch.",
+      "mustSeeVisual": "Exact same high-angle cabin FLOOR view: yellow forestry radio rests SOLIDLY on the upper-right floor planks with contact shadow (calm green carrier line + crisp white-on-crimson 'NO STATIC' strip — NOT floating!), orange fire glow & curling smoke rise from trapdoor seams, boot toes brace slightly back, frame-exact THUD! cracks hit on knock1/knock2.",
+      "handPropAgency": false,
+      "forbiddenReveals": [],
+      "visualVerified": false
+    },
+    {
+      "beatId": "b13",
+      "shotKind": "narrated_dilemma",
+      "clock": "2:16 AM",
+      "spokenLine": "Her tower's been dead since ninety-eight. You have one flare left. And someone's coughing under your floor.",
+      "mustSeeVisual": "Exact same high-angle cabin FLOOR view: locked trembling floor trapdoor leaking orange smoke center-frame, ranger's boot toes stepping slightly back at lower-left, red FLARE 1 / 1 resting flat on a floorboard corner mat beside right wall/hatch with contact shadow, yellow radio upper-right.",
+      "handPropAgency": false,
+      "forbiddenReveals": [],
+      "visualVerified": false
+    },
+    {
+      "beatId": "b14",
+      "shotKind": "choice_modal",
+      "clock": "2:16 AM",
+      "spokenLine": "",
+      "mustSeeVisual": "High-stakes binary comic modal over dimmed ember-lit 3D tower vista: A · OPEN THE TRAPDOOR (COST · RULE 2 BROKEN · LET IT IN) vs B · SEAL IT & POP FLARE (COST · LAST FLARE 1 -> 0) + delayed yellow FOLLOW FOR DAY 2 pill.",
+      "handPropAgency": false,
+      "forbiddenReveals": [],
+      "visualVerified": false
+    }
+  ]
+}

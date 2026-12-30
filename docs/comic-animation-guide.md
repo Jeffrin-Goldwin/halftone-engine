@@ -1,7 +1,7 @@
 # Comic-Book 2.5D Three.js Animation Guide
 
-> **Canonical Engineering & Animation Spec** for building vertical `9:16` (`1080×1920`, `24 fps`) serialized 2.5D comic-book videos in this repository.
-> Pair with [style-and-fx-guide.md](file:///c:/Users/jeffc/Documents/Projects/VideoGen/docs/style-and-fx-guide.md) (color tokens, CSS FX recipes, UI kit) and [comic-video-production-playbook.md](file:///c:/Users/jeffc/Documents/Projects/VideoGen/docs/comic-video-production-playbook.md) (7-stage pipeline, TTS/FFmpeg mastering).
+> **Canonical Engineering & Animation Spec** for building vertical `9:16` (`1080×1920`, `24 fps`) serialized 2.5D comic-book videos in **Halftone Engine**.
+> Pair with [style-and-fx-guide.md](file:///c:/Users/jeffc/Documents/Projects/VideoGen/halftone-engine/docs/style-and-fx-guide.md) (color tokens, CSS FX recipes, UI kit) and [comic-video-production-playbook.md](file:///c:/Users/jeffc/Documents/Projects/VideoGen/halftone-engine/docs/comic-video-production-playbook.md) (7-stage pipeline, TTS/FFmpeg mastering).
 
 ---
 
@@ -176,14 +176,34 @@ window.ComicQA.setFrameState({
 });
 ```
 
-For full-frame **Canvas2D panel episodes** (like *Platform Zero* Night 3), pass `mode: 'canvas2d_panel'` — the probe still verifies DOM HUD/caption overlaps, transition cleanliness, motion delta across `t → t + 0.25s`, and captures **3 crisp frames per shot** (`start`, `mid`, `end`) for the multi-agent visual critics!
+For full-frame **Canvas2D panel episodes**, pass `mode: 'canvas2d_panel'` — the probe still verifies DOM HUD/caption overlaps, transition cleanliness, motion delta across `t → t + 0.25s`, and captures **3 crisp frames per shot** (`start`, `mid`, `end`) for the multi-agent visual critics!
 
 ---
 
 ## 7. Pre-Render QA Gate (Bounded 2-Round Loop)
 
 Never go straight from writing code to `render.mjs --workers=8`:
-1. Run `node Trial/shared/run-qa-probe.mjs --dir <episodeDir>` → inspect `qc/qa_probe_report.json` + labeled `qc/qa_grid_*.jpg`.
-2. Fix any **hard deterministic failures** (`floating_character`, `sinking_character`, `hud_or_caption_overlap`, `out_of_frame_crop`, `premature_reveal`, `frozen_frame`).
-3. Activate **`comic-qa-review`** to run the **3 parallel read-only critic subagents** (Spatial & Art · Blind Story & Narration Alignment · Audio & Continuity).
-4. Fix all `critical` / `major` defects in failing shots only, re-probe (**max 2 polish loops**), then launch full parallel render + stereo `48 kHz` `-15 LUFS / -1.5 TP` audio mux + `volumedetect` verification!
+1. Run `node engine/run-qa-probe.mjs --dir <episodeDir>` → inspect `qc/qa_probe_report.json` + labeled `qc/qa_grid_mid_*.jpg`.
+2. Run `node engine/verify-script-fidelity.mjs --lock <lock.json> --manifest <manifest.json> --story-config <story-config.js> --probe <probe.json>`.
+3. Fix any **hard deterministic failures** (`floating_character`, `sinking_character`, `hud_or_caption_overlap`, `out_of_frame_crop`, `premature_reveal`, `frozen_frame`).
+4. Activate **`comic-qa-review`** to run the **4 parallel read-only critic subagents** (Spatial & Art · Blind Zero-Hint Alignment · Audio & Continuity · Dialogue & Voice Performance).
+5. Fix all `critical` / `major` defects in failing shots only, re-probe (**max 2 polish loops**), then launch full parallel render + stereo `48 kHz` `-15 LUFS / -1.5 TP` audio mux + `volumedetect` verification!
+
+---
+
+## 8. First-Pass Canvas2D Anti-Bug Checklist (Saves Multiple Critic Rounds!)
+
+`qa-probe.js` skips anatomy and occlusion inside `canvas2d_panel` shots (`actorCount: 0`). Check **every single item below while coding**, before Round 1 QA:
+
+1. **Clear panel canvas every frame:** Call `pCtx.clearRect(0, 0, W, H)` at the top of `renderAt(t)` so pixels from shot `N-1` never bleed into masked/transparent shot `N`.
+2. **Continuous curved arms (no puppet ball-joints!):** Draw each arm as **one single continuous quadratic-bezier cloth silhouette** from shoulder → elbow → wrist. **Never** stamp a circular elbow cap inside a sleeve. **Mirror `Y` (`ctx.scale(1, -1)`) on left-reaching arms (`cos(fang) < 0`)** so thumbs and pointing index fingers stay naturally on TOP!
+3. **Never cross the caption safe zone:** Arms entering from the screen edge must stay above `y = 1150` (never sliced by `#caption-bar` at `y = 1212..1350`).
+4. **Union mask cutouts via offscreen `destination-out`:** For binocular/dual-circle masks, **never** stroke intersecting full circles or rely on `evenodd` (creates a black overlap almond!). Paint outer rims + bridge on an offscreen canvas, then punch both clear circles with `globalCompositeOperation = 'destination-out'`.
+5. **Prefer full-frame `9:16` reveals over cramped split panels:** Stacked top/bottom splits inside `1080×1920` compress subjects and leave dead black slabs. Show one heroic full-frame reveal with grounded terrain, crisp sky headroom, and a circular zoomed magnifier inset when a small detail/sign must read on mobile.
+6. **Same room = same architecture & props:** Whenever cutting back to the same interior window or desk across shots, keep the **same mullion grid** and **opaque foreground prop silhouettes** (never bare empty sills, never translucent X-ray silhouettes showing trees through a solid radio!).
+7. **Check animation windows against actual shot duration:** Never hardcode narrow `flashOn = lt > 0.35 && lt < 1.25` windows without checking `start` (`0.25s`), `mid` (`dur/2`), and `end` (`dur - 0.25s`).
+8. **Zero hero-prop & bezel text occlusion:** Never park fingers over `FLARE 1/1` digits, never park hero props on top of latches/bolts, never clip bezel degree labels (`240°`) against outer rings, and draw stationary cardinal labels (`N/E/S/W`) **after** rotating hands so nothing covers them.
+9. **Wispy layered smoke > flat oval bubbles:** Render smoke/steam with soft radial wisps + delicate curling edge strokes — never repeating dark-outlined concentric circles/ovals that read like mushrooms or UFOs.
+10. **Match wire/prop gauge across cuts:** When cutting from a wide shot to a snap/macro shot, keep pole hardware (insulators, braces), wire direction (left/right), and line thickness strictly consistent.
+11. **Verbatim silence-synced subtitles:** Split multi-sentence lines into `captionChunks` aligned to `silencedetect` pauses inside each WAV — never paraphrase or truncate what the narrator or character actually says.
+12. **Parse JSON-quoted durations safely:** Always strip `//` comments and use `/"?duration"?\s*:\s*([0-9.]+)/` in `render.mjs` (never fallback silently to a hardcoded duration!).

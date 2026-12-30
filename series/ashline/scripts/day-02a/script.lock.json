@@ -1,0 +1,434 @@
+{
+  "slug": "ashline-day-02a",
+  "series": "ASHLINE",
+  "episode": "Day 2 / 7 (Branch A) — What Came Up",
+  "genre": "rules-horror",
+  "targetDurationSec": 82,
+  "maxReusableSets": 7,
+  "sets": [
+    "trapdoor_floor_topdown",
+    "open_hatch_stairwell",
+    "tower_interior_desk",
+    "watch_log_closeup",
+    "valley_dawn_ash",
+    "tower2_condemned_fullframe"
+  ],
+  "characters": [
+    {
+      "id": "lookout_pov",
+      "name": "You (Tower One Lookout)",
+      "role": "protagonist",
+      "visualNotes": "Rust-amber canvas ranger sleeve, dark-brown leather glove, boots; HUD scar RULE 2 BROKEN, FLARE: 1/1."
+    },
+    {
+      "id": "margo",
+      "name": "Margo",
+      "role": "radio_neighbor_mystery",
+      "visualNotes": "ElevenLabs voice NcWeYO7gk2SYzLw7EAMd — panicked warning on Ch. 2, then unsettlingly calm at dawn."
+    }
+  ],
+  "rules": [
+    {
+      "num": 1,
+      "text": "Log every light on the ridge."
+    },
+    {
+      "num": 2,
+      "text": "Once the sun drops, never open the trapdoor."
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "shotKind": "branch_a_open_hatch",
+      "speaker": "narrator",
+      "text": "You chose to open the trapdoor. Rule two is broken.",
+      "emotion": "cold_payoff",
+      "pauseAfterSec": 0.65,
+      "hud": {
+        "nightLabel": "DAY 2 / 7 · RULE 2 BROKEN",
+        "clock": "2:17 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "High-angle cabin floor matching Day 1 s04/s13: gloved hand pulls iron bolt open and lifts trapdoor ajar; dark smoke curls upward across planks.",
+      "handPropAgency": "Curved gloved hand slides iron bolt open and lifts hatch edge.",
+      "forbiddenReveals": [
+        "watch_stopped",
+        "log_message",
+        "chimney_smoke"
+      ],
+      "sfxCue": "Iron bolt CLACK -> heavy timber creak -> puff of smoky air.",
+      "captionHtml": "You chose to open the trapdoor. <span class='red'>Rule two is broken.</span>",
+      "captionChunks": [
+        {
+          "rawStart": 0.4,
+          "rawEnd": 2.42,
+          "html": "You chose to open the trapdoor."
+        },
+        {
+          "rawStart": 2.88,
+          "rawEnd": 4.4,
+          "html": "<span class='red'>Rule two is broken.</span>"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "shotKind": "empty_stairwell_jacket",
+      "speaker": "narrator",
+      "text": "Nobody's there. Just a soot-stained yellow jacket on rung three. Stamped ninety-eight.",
+      "emotion": "uneasy_discovery",
+      "pauseAfterSec": 0.75,
+      "hud": {
+        "nightLabel": "DAY 2 / 7 · RULE 2 BROKEN",
+        "clock": "2:17 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "Looking straight down into open dark stairwell lit by flashlight beam: empty rungs descending into dark, one soot-streaked vintage 1998 yellow forestry jacket draped over rung three.",
+      "handPropAgency": "Gloved hand aims flashlight down into dark open trapdoor.",
+      "forbiddenReveals": [
+        "log_message",
+        "chimney_smoke"
+      ],
+      "sfxCue": "Hollow stair draft + low cello drone.",
+      "captionHtml": "Nobody’s there. Just a <span class='hl'>soot-stained yellow jacket</span> on rung three. Stamped ninety-eight.",
+      "captionChunks": [
+        {
+          "rawStart": 0,
+          "rawEnd": 1.32,
+          "html": "Nobody’s there."
+        },
+        {
+          "rawStart": 1.7,
+          "rawEnd": 4.8,
+          "html": "Just a <span class='hl'>soot-stained yellow jacket</span> on rung three."
+        },
+        {
+          "rawStart": 5.32,
+          "rawEnd": 6.72,
+          "html": "Stamped ninety-eight."
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "shotKind": "margo_warning_ch2",
+      "speaker": "margo",
+      "text": "Wait—close it! I'm not in your tower. I never asked you to open it.",
+      "ttsText": "[panicked] Wait—close it! I'm not in your tower. [gasp] I never asked you to open it.",
+      "emotion": "urgent_scared_human_close",
+      "pauseAfterSec": 0.8,
+      "hud": {
+        "nightLabel": "DAY 2 / 7 · RULE 2 BROKEN",
+        "clock": "2:18 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "Close on cabin floor + open dark hatch edge; docked yellow CH 2 radio badge flashing live waveform with zero static.",
+      "handPropAgency": false,
+      "forbiddenReveals": [
+        "log_message",
+        "chimney_smoke"
+      ],
+      "sfxCue": "Sharp dry radio click -> panicked breathless Margo warning.",
+      "captionHtml": "“Wait—<span class='red'>close it!</span> I’m not in your tower. I never asked you to open it.”",
+      "captionChunks": [
+        {
+          "rawStart": 0,
+          "rawEnd": 2.86,
+          "html": "“Wait—<span class='red'>close it!</span> I’m not in your tower."
+        },
+        {
+          "rawStart": 3.01,
+          "rawEnd": 4.95,
+          "html": "I never asked you to open it.”"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "shotKind": "stopped_watch_clue",
+      "speaker": "narrator",
+      "text": "You slam the hatch shut. Your own watch is looped on the latch. Stopped at two fourteen.",
+      "ttsText": "You slam the hatch shut. Your own watch is looped on the latch. Stopped at two fourteen.",
+      "emotion": "shocked_disbelief_low_bite",
+      "pauseAfterSec": 0.85,
+      "hud": {
+        "nightLabel": "DAY 2 / 7 · RULE 2 BROKEN",
+        "clock": "2:18 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "Macro on slammed-shut iron bolt: gloved hand touches a cracked silver wristwatch tangled onto the bolt loop reading 2:14.",
+      "handPropAgency": "Curved gloved hand lifts cracked wristwatch hanging from bolt.",
+      "forbiddenReveals": [
+        "log_message",
+        "chimney_smoke"
+      ],
+      "sfxCue": "Heavy timber SLAM -> single crisp watch tick stops.",
+      "captionHtml": "You slam the hatch shut. Your own watch is looped on the latch. <span class='red'>Stopped at two fourteen.</span>",
+      "captionChunks": [
+        {
+          "rawStart": 0.5,
+          "rawEnd": 2.15,
+          "html": "You slam the hatch shut."
+        },
+        {
+          "rawStart": 2.52,
+          "rawEnd": 4.55,
+          "html": "Your own watch is looped on the latch."
+        },
+        {
+          "rawStart": 4.74,
+          "rawEnd": 6.2,
+          "html": "<span class='red'>Stopped at two fourteen.</span>"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "shotKind": "ash_dawn_vista",
+      "speaker": "narrator",
+      "text": "Morning breaks cold and gray. Ash drifts across the whole ridge.",
+      "emotion": "weary_atmospheric",
+      "pauseAfterSec": 0.7,
+      "hud": {
+        "nightLabel": "DAY 2 / 7 · RULE 2 BROKEN",
+        "clock": "6:12 AM",
+        "danger": false
+      },
+      "mustSeeVisual": "3D Three.js Ben-Day halftone smoky ash-dawn Firewatch vista (muted slate-amber-rose sky, drifting soft circular ash specks, X-braced Tower One grounded right, distant Tower Two left).",
+      "handPropAgency": false,
+      "forbiddenReveals": [
+        "log_message"
+      ],
+      "sfxCue": "Cold morning wind + sparse distant bird.",
+      "captionHtml": "Morning breaks cold and gray. <span class='hl'>Ash drifts</span> across the whole ridge.",
+      "captionChunks": [
+        {
+          "rawStart": 0,
+          "rawEnd": 2.5,
+          "html": "Morning breaks cold and gray."
+        },
+        {
+          "rawStart": 3.01,
+          "rawEnd": 5.25,
+          "html": "<span class='hl'>Ash drifts</span> across the whole ridge."
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "shotKind": "watch_log_tampered",
+      "speaker": "narrator",
+      "text": "Your watch log's open to today. Fresh pencil. Handwriting you don't own.",
+      "emotion": "quiet_dread",
+      "pauseAfterSec": 0.75,
+      "hud": {
+        "nightLabel": "DAY 2 / 7 · RULE 2 BROKEN",
+        "clock": "6:14 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "Top-down spiral watch log matching Day 1 s06 beside teal mug on coaster: bold messy pencil line reads 'DAY 2 — THANKS FOR OPENING IT.'",
+      "handPropAgency": "Curved gloved hand hovers over fresh smudged pencil entry.",
+      "forbiddenReveals": [],
+      "sfxCue": "Paper rustle -> low sub-bass tension swell.",
+      "captionHtml": "Your watch log’s open to today. Fresh pencil. <span class='red'>Handwriting you don’t own.</span>",
+      "captionChunks": [
+        {
+          "rawStart": 0,
+          "rawEnd": 2.25,
+          "html": "Your watch log’s open to today."
+        },
+        {
+          "rawStart": 2.47,
+          "rawEnd": 3.55,
+          "html": "Fresh pencil."
+        },
+        {
+          "rawStart": 3.91,
+          "rawEnd": 5.28,
+          "html": "<span class='red'>Handwriting you don’t own.</span>"
+        }
+      ]
+    },
+    {
+      "id": "b07",
+      "shotKind": "tower2_dawn_smoke",
+      "speaker": "narrator",
+      "text": "Through the binoculars, Tower Two's shutter is propped open. Smoke curls from its chimney.",
+      "emotion": "steady_ominous",
+      "pauseAfterSec": 0.75,
+      "hud": {
+        "nightLabel": "DAY 2 / 7 · RULE 2 BROKEN",
+        "clock": "6:18 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "Full-frame 9:16 ash-dawn view of condemned Tower Two grounded on ridge: X-boarded upper plank pried loose, crisp thin column of smoke drifting up from rusted roof pipe, CONDEMNED 1998 sign visible.",
+      "handPropAgency": false,
+      "forbiddenReveals": [],
+      "sfxCue": "High wind gust + distant wooden shutter creak.",
+      "captionHtml": "Through the binoculars, Tower Two’s shutter is propped open. <span class='red'>Smoke curls from its chimney.</span>",
+      "captionChunks": [
+        {
+          "rawStart": 0.51,
+          "rawEnd": 1.82,
+          "html": "Through the binoculars,"
+        },
+        {
+          "rawStart": 2.05,
+          "rawEnd": 4.5,
+          "html": "Tower Two’s shutter is propped open."
+        },
+        {
+          "rawStart": 4.85,
+          "rawEnd": 6.68,
+          "html": "<span class='red'>Smoke curls from its chimney.</span>"
+        }
+      ]
+    },
+    {
+      "id": "b08",
+      "shotKind": "margo_morning_ch2",
+      "speaker": "margo",
+      "text": "Morning, Tower One. Did you sleep alright? ...Your hatch looks unlatched.",
+      "ttsText": "[soft, calm] Morning, Tower One. Did you sleep alright? ...Your hatch looks unlatched.",
+      "emotion": "calm_uncanny_radio",
+      "pauseAfterSec": 0.9,
+      "hud": {
+        "nightLabel": "DAY 2 / 7 · RULE 2 BROKEN",
+        "clock": "6:19 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "Consistent s02 cabin window bay in cold ash-dawn light: yellow CH 2 radio green wave active, mug cold/still, FLARE 1/1 still upright on right sill.",
+      "handPropAgency": false,
+      "forbiddenReveals": [],
+      "sfxCue": "Soft analog squelch -> eerily calm Margo voice.",
+      "captionHtml": "“Morning, Tower One. Did you sleep alright? …<span class='red'>Your hatch looks unlatched.</span>”",
+      "captionChunks": [
+        {
+          "rawStart": 0,
+          "rawEnd": 1.24,
+          "html": "“Morning, Tower One."
+        },
+        {
+          "rawStart": 1.38,
+          "rawEnd": 2.85,
+          "html": "Did you sleep alright?"
+        },
+        {
+          "rawStart": 3.68,
+          "rawEnd": 5.75,
+          "html": "…<span class='red'>Your hatch looks unlatched.</span>”"
+        }
+      ]
+    },
+    {
+      "id": "b09",
+      "shotKind": "dead_air_creak",
+      "speaker": "silence",
+      "text": "",
+      "silenceDurationSec": 3.5,
+      "pauseAfterSec": 0,
+      "hud": {
+        "nightLabel": "DAY 2 / 7 · RULE 2 BROKEN",
+        "clock": "6:19 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "High-angle cabin floor looking down at the shut trapdoor: silence holds, then one board creaks upward with amber glint and dust puff at the seam.",
+      "handPropAgency": false,
+      "forbiddenReveals": [],
+      "sfxCue": "Pure dead silence (<= -55 dB) -> slow heavy wooden CREAK.",
+      "captionHtml": ""
+    },
+    {
+      "id": "b10",
+      "shotKind": "branch_a_dilemma",
+      "speaker": "narrator",
+      "text": "She can't see your floor from four miles away. The sun's up. You still have one flare.",
+      "emotion": "cold_final",
+      "pauseAfterSec": 0.65,
+      "hud": {
+        "nightLabel": "DAY 2 / 7 · RULE 2 BROKEN",
+        "clock": "6:20 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "Dramatic cabin floor angle: gloved hand holds FLARE 1/1 ready while yellow 1998 jacket edge peeks subtly from under the dark hatch seam.",
+      "handPropAgency": "Curved gloved hand holds unused FLARE 1/1 tube.",
+      "forbiddenReveals": [],
+      "sfxCue": "Deep sub-bass pulse + faint floorboard scrape.",
+      "captionHtml": "She can’t see your floor from four miles away. The sun’s up. <span class='hl'>You still have one flare.</span>",
+      "captionChunks": [
+        {
+          "rawStart": 0,
+          "rawEnd": 2.9,
+          "html": "She can’t see your floor from four miles away."
+        },
+        {
+          "rawStart": 3.28,
+          "rawEnd": 4.3,
+          "html": "The sun’s up."
+        },
+        {
+          "rawStart": 4.59,
+          "rawEnd": 5.95,
+          "html": "<span class='hl'>You still have one flare.</span>"
+        }
+      ]
+    },
+    {
+      "id": "b11",
+      "shotKind": "choice_modal",
+      "speaker": "ui",
+      "text": "",
+      "pauseAfterSec": 4.9,
+      "hud": {
+        "nightLabel": "DAY 2 / 7 · RULE 2 BROKEN",
+        "clock": "6:20 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "High-stakes binary comic modal over ash-dawn 3D Tower One silhouette: A · POP FLARE & RUN vs B · GO DOWN & CONFRONT + delayed FOLLOW FOR DAY 3 pill.",
+      "handPropAgency": false,
+      "forbiddenReveals": [],
+      "sfxCue": "Deep sub thud -> crisp chime on follow pill.",
+      "captionHtml": ""
+    }
+  ],
+  "endingChoice": {
+    "ruleReminderEyebrow": "6:20 AM · RULE 2 BROKEN · SHE SEES YOUR FLOOR",
+    "ruleReminderCards": [
+      {
+        "title": "LAST FLARE · 1 / 1",
+        "body": "Draws rescue fast — and leaves you empty."
+      },
+      {
+        "title": "THE STAIRWELL",
+        "body": "Only way off the tower — and it's daylight for now."
+      }
+    ],
+    "question": "WHAT DO YOU DO?",
+    "optionA": {
+      "label": "A · POP FLARE & HOLD",
+      "costBadge": "COST · FLARE 1 -> 0 · EXPOSED",
+      "hudScar": "FLARE: 0 / 1"
+    },
+    "optionB": {
+      "label": "B · GO DOWN IN DAYLIGHT",
+      "costBadge": "COST · BELOW DECK · NO BACKUP",
+      "hudScar": "BELOW DECK"
+    },
+    "footer": "COMMENT A OR B · MOST COMMENTS DECIDE",
+    "followPill": "FOLLOW FOR DAY 3"
+  },
+  "lock": {
+    "status": "LOCKED",
+    "lockedAt": "2026-12-29T18:03:52.628Z",
+    "sha256": "458fa791a3a2848bcba2e594942e470f71f998136b77e9f4dd9ef2167b3cd1bb",
+    "metrics": {
+      "beatCount": 11,
+      "spokenLineCount": 9,
+      "spokenWords": 118,
+      "estimatedSpokenSec": 53.64,
+      "estimatedVoiceDensityPct": 65.4,
+      "maxSingleSilenceSec": 4.9
+    }
+  }
+}

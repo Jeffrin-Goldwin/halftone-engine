@@ -1,0 +1,223 @@
+{
+  "validationMethod": "Deterministic Script-to-Screen Fidelity Check",
+  "scriptSlug": "ashline-day-01-v6",
+  "lockSha256": "13b27e679c78a15039918d5d729190acb04d0a21c4fd7c66e756c59ba40f3967",
+  "generatedAt": "2026-12-29T17:20:10.895Z",
+  "overallStatus": "PASS",
+  "counts": {
+    "pass": 7,
+    "warn": 0,
+    "fail": 0
+  },
+  "checks": [
+    {
+      "name": "lock_integrity",
+      "status": "PASS",
+      "detail": "SHA-256 verified (13b27e679c78)"
+    },
+    {
+      "name": "tts_line_coverage",
+      "status": "PASS",
+      "detail": "All 12/12 spoken lines present"
+    },
+    {
+      "name": "tts_text_parity",
+      "status": "PASS",
+      "detail": "Exact normalized text match on every spoken line"
+    },
+    {
+      "name": "tts_zero_overlaps",
+      "status": "PASS",
+      "detail": "Zero overlaps across 12 lines (tempo=1.14x)"
+    },
+    {
+      "name": "story_shot_coverage",
+      "status": "PASS",
+      "detail": "All 14/14 locked beats mapped to shots"
+    },
+    {
+      "name": "story_forbidden_reveals",
+      "status": "PASS",
+      "detail": "All locked forbiddenReveals enforced in story-config.js"
+    },
+    {
+      "name": "qa_probe_clean",
+      "status": "PASS",
+      "detail": "critical=0, major=0, minor=0"
+    }
+  ],
+  "visualChecklist": [
+    {
+      "beatId": "b01",
+      "shotKind": "valley_sunset_open",
+      "clock": "7:42 PM",
+      "spokenLine": "You took a seven-day fire watch to disappear. Nobody mentioned Tower Two.",
+      "mustSeeVisual": "3D Three.js Ben-Day halftone Firewatch sunset vista with layered apricot-to-burgundy ridges, X-braced Tower One foreground-right, continuous sagging copper wire dipping across clean dark pine silhouettes to grounded Tower Two far left, wheeling birds below ASHLINE title.",
+      "handPropAgency": false,
+      "forbiddenReveals": [
+        "tower_two_condemned",
+        "copper_wire_cut",
+        "smoke_or_fire_below"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "b02",
+      "shotKind": "radio_intro_margo",
+      "clock": "7:45 PM",
+      "spokenLine": "Hey, Tower One—you made it up. Left the old pot on; sorry if it's awful.",
+      "mustSeeVisual": "Consistent front eye-level tower window bay bathed in sunset amber: yellow forestry radio w/ live waveform, connected coiled mic cord & resting handset, enamel mug, red FLARE 1 / 1 tube on right sill, front cabinet apron & brass drawer pulls below.",
+      "handPropAgency": false,
+      "forbiddenReveals": [
+        "tower_two_condemned",
+        "copper_wire_cut",
+        "smoke_or_fire_below"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "b03",
+      "shotKind": "firefinder_rule1",
+      "clock": "7:48 PM",
+      "spokenLine": "Two rules. Rule one: log every light on the ridge.",
+      "mustSeeVisual": "Top-down macro on brass Osborne Fire Finder in bolted metal housing over topo map: pulsing amber TOWER 2 light dot at true 247 deg WSW bisected by brass crosshair, degree ticks and N/E/S/W on outer bezel, curved gloved hand pinching vernier knob.",
+      "handPropAgency": "Curved gloved hand pinches brass vernier knob rotating ring onto 247 deg.",
+      "forbiddenReveals": [
+        "tower_two_condemned",
+        "copper_wire_cut",
+        "smoke_or_fire_below"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "b04",
+      "shotKind": "trapdoor_rule2",
+      "clock": "7:51 PM",
+      "spokenLine": "Rule two: once the sun drops, never open the trapdoor.",
+      "mustSeeVisual": "Unambiguous high-angle top-down wooden cabin FLOOR (wall baseboard top, laced boots + olive pant cuffs bottom, feathered sunset light across planks): recessed floor trapdoor flush in frame, curved gloved hand reaching from mid-right sliding bolt across seam with lock-slide arrow & LOCKED stamp.",
+      "handPropAgency": "Curved gloved hand slides heavy iron bolt across trapdoor-to-floor seam.",
+      "forbiddenReveals": [
+        "tower_two_condemned",
+        "copper_wire_cut",
+        "smoke_or_fire_below"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "b05",
+      "shotKind": "dusk_wire_shot",
+      "clock": "8:02 PM",
+      "spokenLine": "That single copper wire is your only backup phone if the radio dies.",
+      "mustSeeVisual": "Exterior catwalk corner sweeping along tapered copper utility wire from vertical glass pin insulator across crimson grounded evergreen ridges to Tower Two's lit cabin window.",
+      "handPropAgency": false,
+      "forbiddenReveals": [
+        "tower_two_condemned",
+        "copper_wire_cut",
+        "smoke_or_fire_below"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "b06",
+      "shotKind": "ritual_montage",
+      "clock": "8:18 PM",
+      "spokenLine": "Shutters down. Log the bearing. Two-four-seven. Kill the lamp.",
+      "mustSeeVisual": "3-cut ritual montage: (1) solid cabin walls framing sunset window while curved gloved hand pulls wooden shutter down; (2) curved gloved hand gripping yellow pencil touching active stroke of '247° — LIT' on 8:18 PM spiral watch log beside teal mug on coaster; (3) brass camp lantern on wooden tabletop w/ night pine window behind clicked off.",
+      "handPropAgency": "Curved gloved hand pulls shutter bar, grips pencil writing '247° - LIT', flips lantern switch off.",
+      "forbiddenReveals": [
+        "tower_two_condemned",
+        "copper_wire_cut",
+        "smoke_or_fire_below"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "b07",
+      "shotKind": "ritual_lamp_signal",
+      "clock": "11:48 PM",
+      "spokenLine": "Alright, I'm turning in. Get some rest—I'll catch you at sunrise.",
+      "mustSeeVisual": "Moonlit window sill: far across starry indigo ridge Tower Two sits grounded glowing warm amber on double blink; gloved hand shines dual-cone flashlight blink toward window.",
+      "handPropAgency": "Curved gloved hand aims flashlight toward window.",
+      "forbiddenReveals": [
+        "tower_two_condemned",
+        "copper_wire_cut",
+        "smoke_or_fire_below"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "b08",
+      "shotKind": "anomaly_wire_snap",
+      "clock": "2:14 AM",
+      "spokenLine": "Two fourteen AM. Something sparks. The copper wire whips loose.",
+      "mustSeeVisual": "Right utility pole matching s05 w/ dual cyan pin insulators: spark burst -> 5-frame coral posterized impact flash -> thin curving whipping copper wire with bold CMY SNAP!.",
+      "handPropAgency": false,
+      "forbiddenReveals": [
+        "tower_two_condemned"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "b09",
+      "shotKind": "anomaly_cut_closeup",
+      "clock": "2:14 AM",
+      "spokenLine": "You pull the dead end in. Not burned. Cut clean through.",
+      "mustSeeVisual": "Night catwalk macro over grounded ember pines: continuous dangling thin tan-copper wire trailing off upper-right frame edge into curved gloved hand, exposing 45 deg diagonal shear cut + crisp circular magnifier inset.",
+      "handPropAgency": "Curved gloved hand holds dangling cut copper wire end for inspection.",
+      "forbiddenReveals": [
+        "tower_two_condemned"
+      ],
+      "visualVerified": false
+    },
+    {
+      "beatId": "b10",
+      "shotKind": "anomaly_tower2_split",
+      "clock": "2:15 AM",
+      "spokenLine": "You lift the binoculars. Wait... condemned since ninety-eight? Then who the hell called?",
+      "mustSeeVisual": "Brief binocular lift POV -> SINGLE FULL-FRAME 9:16 dramatic ember-night shot of condemned Tower Two firmly grounded on ridge mound with X-boarded dark cab, riveted CONDEMNED 1998 sign, crisp upper-right zoomed circular magnifier inset, and full sky/foreground balance (NO cramped top/bottom split!).",
+      "handPropAgency": "Curved gloved hands lift rubber binocular barrels up to frame.",
+      "forbiddenReveals": [],
+      "visualVerified": false
+    },
+    {
+      "beatId": "b11",
+      "shotKind": "dead_air_clang",
+      "clock": "2:15 AM",
+      "spokenLine": "",
+      "mustSeeVisual": "High-angle wooden cabin FLOOR in cool moonlight: wispy smoke + flickering orange underglow leaking up around floor trapdoor cracks; sharp CLANG. cracks vibrate clear of pull ring and bolt at end of silence.",
+      "handPropAgency": false,
+      "forbiddenReveals": [],
+      "visualVerified": false
+    },
+    {
+      "beatId": "b12",
+      "shotKind": "margo_close_twist",
+      "clock": "2:15 AM",
+      "spokenLine": "Hey! The line just went down and smoke's everywhere! Please... open the hatch.",
+      "mustSeeVisual": "Urgent 1.06x push on high-angle cabin FLOOR: docked yellow comms badge upper-right w/ active green voice wave ('NO STATIC · CLOSE'), wispy smoke + orange underglow, hatch shaking w/ THUD! cracks & flying dust puffs on knock1/knock2.",
+      "handPropAgency": false,
+      "forbiddenReveals": [],
+      "visualVerified": false
+    },
+    {
+      "beatId": "b13",
+      "shotKind": "narrated_dilemma",
+      "clock": "2:16 AM",
+      "spokenLine": "Nothing's lived in that cab for decades. You have one flare left. And someone's coughing under your floor.",
+      "mustSeeVisual": "Dread pull on high-angle cabin FLOOR: trembling smoke-leaking trapdoor center, laced boots stepping back lower-left, curved gloved forearm gripping glowing red FLARE 1 / 1 tube unobstructed beside the bolt.",
+      "handPropAgency": "Curved gloved hand holds glowing red FLARE 1 / 1 tube ready.",
+      "forbiddenReveals": [],
+      "visualVerified": false
+    },
+    {
+      "beatId": "b14",
+      "shotKind": "choice_modal",
+      "clock": "2:16 AM",
+      "spokenLine": "",
+      "mustSeeVisual": "High-stakes binary comic modal over brighter ember-lit 3D tower silhouette (zero pine shards): A · OPEN THE TRAPDOOR (COST · RULE 2 BROKEN · LET IT IN) vs B · BRACE IT & POP FLARE (COST · LAST FLARE 1 -> 0) + delayed yellow FOLLOW FOR DAY 2 pill.",
+      "handPropAgency": false,
+      "forbiddenReveals": [],
+      "visualVerified": false
+    }
+  ]
+}
