@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>ASHLINE — Day 2 / 7 (Branch B v2): The Light You Sent</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1080px; height: 1920px; overflow: hidden;
+      background: #0E0F14; font-family: 'Impact', 'Arial Black', sans-serif;
+    }
+    #gl-canvas { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; }
+    #panel-canvas { position: absolute; inset: 0; width: 1080px; height: 1920px; display: none; z-index: 20; }
+    #scene-dim { position: absolute; inset: 0; z-index: 25; pointer-events: none; opacity: 0; background: rgba(14,10,20,0.88); }
+
+    /* 1B Ember Tower + Red String Evidence Board Overlay */
+    #vote-board {
+      position: absolute; inset: 0; z-index: 28; pointer-events: none; opacity: 0;
+      transform-origin: center center;
+    }
+    #vote-scrim {
+      position: absolute; inset: 0;
+      background: rgba(20,10,12,0.48);
+    }
+    #vote-dots {
+      position: absolute; inset: 0;
+      background-image: radial-gradient(rgba(14,15,20,0.42) 2.5px, transparent 2.7px);
+      background-size: 18px 18px; opacity: 0.45;
+    }
+    #vote-flash {
+      position: absolute; inset: 0; z-index: 31; pointer-events: none; opacity: 0;
+      background: #FFD166;
+      background-image: radial-gradient(rgba(216,58,52,0.45) 4px, transparent 4.5px);
+      background-size: 22px 22px;
+    }
+    #vb-pill {
+      position: absolute; left: 0; right: 0; top: 312px; text-align: center; opacity: 0;
+    }
+    #vb-pill > span {
+      display: inline-block; background: #0E0F14; color: #FFD166;
+      border: 6px solid #FFD166; padding: 8px 26px; transform: rotate(1.2deg);
+      font-family: 'Arial Black', sans-serif; font-size: 25px; letter-spacing: 2.2px;
+      box-shadow: 7px 7px 0 #0E0F14;
+    }
+    #vb-strings { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
+    .vb-card {
+      position: absolute; background: #F0EAD8; border: 8px solid #0E0F14; border-radius: 12px;
+      padding: 18px 22px; box-shadow: 12px 12px 0 #0E0F14; z-index: 5; opacity: 0;
+      transform-origin: center center;
+    }
+    .vb-tack {
+      position: absolute; top: -18px; left: 50%; transform: translateX(-50%);
+      width: 30px; height: 30px; border-radius: 50%; background: #E63946;
+      border: 5px solid #0E0F14; box-shadow: 3px 4px 0 #0E0F14;
+    }
+    .vb-row { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+    .vb-logo { display: block; flex-shrink: 0; }
+    .vb-handle { font-family: 'Arial Black', sans-serif; font-size: 23px; color: #0E0F14; }
+    .vb-likes { margin-left: auto; font-family: 'Arial Black', sans-serif; font-size: 22px; color: #D83A34; }
+    .vb-quote { font-family: Arial, sans-serif; font-weight: 800; font-size: 31px; line-height: 1.2; color: #141720; }
+    .vb-quote.big { font-family: 'Impact', 'Arial Black', sans-serif; font-size: 48px; letter-spacing: 1px; }
+    .vb-tag {
+      display: inline-block; margin-top: 10px; background: #D83A34; color: #FFFFFF;
+      border: 4px solid #0E0F14; padding: 4px 12px; font-family: 'Arial Black', sans-serif;
+      font-size: 18px; letter-spacing: 1.2px;
+    }
+    .vb-tag.a { background: #2A7B6F; }
+    #vb-stamp {
+      position: absolute; left: 68px; right: 68px; top: 1086px; z-index: 12; text-align: center; opacity: 0;
+      transform-origin: center center;
+    }
+    #vb-stamp > span {
+      display: inline-block; background: rgba(216,58,52,0.97); color: #FFF4E0;
+      border: 10px solid #0E0F14; padding: 14px 36px; font-size: 62px; letter-spacing: 3px;
+      box-shadow: 0 0 0 6px #FFD166, 14px 14px 0 #0E0F14;
+    }
+
+    #gutter-wipe {
+      position: absolute; left: 0; top: -160px; width: 420px; height: 2240px;
+      z-index: 39; pointer-events: none; opacity: 0;
+      background: #0E0F14; border-left: 24px solid #FFD166; border-right: 24px solid #FFD166;
+      transform: skewX(-12deg) translateX(1500px);
+    }
+
+    #halftone-vignette {
+      position: absolute; inset: 0; pointer-events: none; z-index: 42;
+      background-image: radial-gradient(rgba(14,15,20,0.22) 2.0px, transparent 2.2px);
+      background-size: 16px 16px;
+      -webkit-mask-image: radial-gradient(ellipse 74% 74% at 50% 48%, transparent 56%, black 100%);
+      mask-image: radial-gradient(ellipse 74% 74% at 50% 48%, transparent 56%, black 100%);
+      border: 16px solid #0E0F14;
+    }
+
+    /* MINIMAL 2-LINE HUD with persistent inline branch scar */
+    #hud { position: absolute; left: 56px; top: 152px; z-index: 32; color: #F0EAD8; }
+    .hud-night {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: #0E0F14; border: 4px solid #FFD166; padding: 6px 16px;
+      font-family: 'Arial Black', sans-serif; font-size: 21px; letter-spacing: 1.8px;
+      box-shadow: 5px 5px 0 #0E0F14;
+    }
+    .hud-dot { width: 12px; height: 12px; border-radius: 50%; background: #E63946; }
+    .hud-scar { color: #FF5B52; }
+    .hud-clock {
+      font-size: 82px; line-height: 0.96; letter-spacing: 1px; margin-top: 8px;
+      color: #F0EAD8; -webkit-text-stroke: 6.5px #0E0F14; paint-order: stroke fill;
+      text-shadow: 6px 6px 0 #0E0F14;
+    }
+    .hud-clock.danger { color: #FF5B52; }
+
+    /* Ash-Dawn CMY-split Title Snap */
+    #title-wrap {
+      position: absolute; left: 48px; right: 48px; top: 318px; z-index: 33;
+      text-align: center; pointer-events: none; opacity: 0;
+    }
+    #title-pill > span {
+      display: inline-block; background: #FFD166; color: #0E0F14;
+      border: 6px solid #0E0F14; padding: 6px 22px;
+      font-family: 'Arial Black', sans-serif; font-size: 22px; letter-spacing: 2.2px;
+      box-shadow: 6px 6px 0 #0E0F14; transform: rotate(1.2deg);
+      margin-bottom: 10px;
+    }
+    .cmy-title {
+      font-size: 98px; line-height: 0.92; letter-spacing: 2.5px;
+      color: #FFF4E0; -webkit-text-stroke: 10px #0E0F14; paint-order: stroke fill;
+      text-shadow: -8px -3px 0 #FF1E8E, 8px 3px 0 #00E5FF, 0px 10px 0 #0E0F14;
+      transform: rotate(-1.8deg);
+    }
+
+    /* High-Stakes Binary Choice Modal */
+    #choice-modal {
+      position: absolute; left: 68px; right: 68px; top: 382px; z-index: 33;
+      background: #F0EAD8; border: 11px solid #0E0F14; border-radius: 24px;
+      box-shadow: 0 0 0 7px #FFFFFF, 20px 20px 0 #D83A34;
+      padding: 32px 26px 26px; text-align: center; transform: rotate(-1.2deg); opacity: 0;
+    }
+    .vm-eye { font-family: 'Arial Black', sans-serif; font-size: 20px; letter-spacing: 1.5px; color: #D83A34; margin-bottom: 10px; }
+    .vm-cards { display: flex; gap: 12px; margin-bottom: 18px; }
+    .vm-card {
+      flex: 1; background: #141720; color: #F0EAD8; border: 5px solid #0E0F14; border-radius: 10px;
+      padding: 10px 12px; text-align: left; font-family: 'Arial Black', sans-serif;
+    }
+    .vm-card-t { font-size: 19px; color: #FFD166; letter-spacing: 0.9px; margin-bottom: 4px; }
+    .vm-card-b { font-family: Arial, sans-serif; font-weight: 700; font-size: 18px; line-height: 1.24; color: #F0EAD8; }
+    .vm-q { font-size: 76px; line-height: 0.95; color: #0E0F14; margin-bottom: 22px; }
+    .vm-btns { display: flex; flex-direction: column; gap: 16px; margin-bottom: 20px; }
+    .vm-btn { padding: 18px 16px 16px; border: 8px solid #0E0F14; border-radius: 16px; color: #FFFFFF; box-shadow: 8px 8px 0 #0E0F14; }
+    .vm-btn.a { background: #2A7B6F; }
+    .vm-btn.b { background: #D83A34; }
+    .vm-label { font-size: 42px; letter-spacing: 1.2px; line-height: 1.02; }
+    .vm-cost {
+      display: inline-block; margin-top: 8px; background: #0E0F14; color: #FFD166;
+      border: 3px solid #F0EAD8; border-radius: 6px; padding: 4px 14px;
+      font-family: 'Arial Black', sans-serif; font-size: 18px; letter-spacing: 1.3px;
+    }
+    .vm-foot { font-family: 'Arial Black', sans-serif; font-size: 21px; letter-spacing: 1.4px; color: #263245; }
+
+    #follow-pill { position: absolute; left: 0; right: 0; top: 1184px; z-index: 34; text-align: center; opacity: 0; }
+    #follow-pill > span {
+      display: inline-block; background: #FFD166; color: #0E0F14;
+      border: 8px solid #0E0F14; border-radius: 999px; padding: 13px 40px;
+      font-size: 34px; letter-spacing: 2px;
+      box-shadow: 0 0 0 6px rgba(14,15,20,0.85), 9px 9px 0 #0E0F14;
+      transform: rotate(1.4deg);
+    }
+
+    #speaker-tag { position: absolute; left: 0; right: 0; top: 1152px; z-index: 35; text-align: center; opacity: 0; }
+    #speaker-tag > span {
+      display: inline-block; font-family: 'Arial Black', sans-serif; font-size: 22px; letter-spacing: 2px;
+      padding: 5px 18px; border: 4px solid #0E0F14; background: #E09F3E; color: #0E0F14;
+      box-shadow: 4px 4px 0 #0E0F14;
+    }
+    #speaker-tag > span.alert { background: #D83A34; color: #FFFFFF; }
+
+    #caption-bar { position: absolute; left: 44px; right: 44px; top: 1218px; z-index: 35; text-align: center; opacity: 0; }
+    #caption-bar > span {
+      display: inline-block; font-family: 'Arial Black', 'Impact', sans-serif; font-weight: 900;
+      font-size: 36px; line-height: 1.18; color: #F0EAD8; background: rgba(14,15,20,0.92);
+      padding: 10px 22px; border: 5px solid #0E0F14; border-radius: 10px;
+      box-shadow: 7px 7px 0 #0E0F14; text-transform: uppercase;
+    }
+    #caption-bar .hl  { color: #FFD166; }
+    #caption-bar .red { color: #FF5B52; }
+  </style>
+</head>
+<body>
+  <canvas id="gl-canvas" width="1080" height="1920"></canvas>
+  <canvas id="panel-canvas" width="1080" height="1920"></canvas>
+  <div id="scene-dim"></div>
+
+  <!-- 1B Ember Tower + Red String Board Overlay -->
+  <div id="vote-board">
+    <div id="vote-scrim"></div>
+    <div id="vote-dots"></div>
+    <div id="vb-pill"><span>CASE FILE · WHO CALLED B?</span></div>
+
+    <svg id="vb-strings" viewBox="0 0 1080 1920">
+      <path id="ys-l-bg" d="M532 414 L316 706 L540 1082" fill="none" stroke="#0E0F14" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="ys-r-bg" d="M532 414 L812 698 L540 1082" fill="none" stroke="#0E0F14" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="ys-m-bg" d="M316 706 L812 698" fill="none" stroke="#0E0F14" stroke-width="10" stroke-linecap="round" />
+      <path id="ys-l" d="M532 414 L316 706 L540 1082" fill="none" stroke="#E63946" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="ys-r" d="M532 414 L812 698 L540 1082" fill="none" stroke="#E63946" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="ys-m" d="M316 706 L812 698" fill="none" stroke="#E63946" stroke-width="4.5" stroke-dasharray="14 8" stroke-linecap="round" />
+    </svg>
+
+    <!-- SLAP 1: Instagram xtojixx -->
+    <div class="vb-card" id="vb-c1" style="left:68px; right:82px; top:416px;">
+      <div class="vb-tack"></div>
+      <div class="vb-row">
+        <svg class="vb-logo" viewBox="0 0 24 24" width="34" height="34" aria-hidden="true">
+          <defs><linearGradient id="igG1" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0%" stop-color="#FEDA75"/><stop offset="28%" stop-color="#FA7E1E"/>
+            <stop offset="55%" stop-color="#D62976"/><stop offset="80%" stop-color="#962FBF"/>
+            <stop offset="100%" stop-color="#4F5BD5"/>
+          </linearGradient></defs>
+          <rect x="1.5" y="1.5" width="21" height="21" rx="5.5" fill="url(#igG1)" stroke="#0E0F14" stroke-width="2.2"/>
+          <circle cx="12" cy="12" r="4.3" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+          <circle cx="17.2" cy="6.8" r="1.35" fill="#FFFFFF"/>
+        </svg>
+        <span class="vb-handle">xtojixx</span>
+        <span class="vb-likes">♥ 8</span>
+      </div>
+      <div class="vb-quote">“Don’t open that door under any circumstance. That’s a cryptid outside”</div>
+      <span class="vb-tag">TOP COMMENT · LEANS B</span>
+    </div>
+
+    <!-- SLAP 2: YouTube @jeffringoldwin9993 -->
+    <div class="vb-card" id="vb-c2" style="left:68px; width:498px; top:706px;">
+      <div class="vb-tack"></div>
+      <div class="vb-row">
+        <svg class="vb-logo" viewBox="0 0 28 20" width="38" height="27" aria-hidden="true">
+          <rect x="1" y="1" width="26" height="18" rx="5" fill="#E62117" stroke="#0E0F14" stroke-width="2.2"/>
+          <polygon points="11.2,6 18.8,10 11.2,14" fill="#FFFFFF"/>
+        </svg>
+        <span class="vb-handle" style="font-size:21px;">@jeffringoldwin9993</span>
+      </div>
+      <div class="vb-quote big">“Easy. B”</div>
+      <span class="vb-tag">VOTE · B</span>
+    </div>
+
+    <!-- SLAP 3: Instagram puuj_08 -->
+    <div class="vb-card" id="vb-c3" style="right:68px; width:392px; top:698px;">
+      <div class="vb-tack"></div>
+      <div class="vb-row">
+        <svg class="vb-logo" viewBox="0 0 24 24" width="34" height="34" aria-hidden="true">
+          <defs><linearGradient id="igG2" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0%" stop-color="#FEDA75"/><stop offset="28%" stop-color="#FA7E1E"/>
+            <stop offset="55%" stop-color="#D62976"/><stop offset="80%" stop-color="#962FBF"/>
+            <stop offset="100%" stop-color="#4F5BD5"/>
+          </linearGradient></defs>
+          <rect x="1.5" y="1.5" width="21" height="21" rx="5.5" fill="url(#igG2)" stroke="#0E0F14" stroke-width="2.2"/>
+          <circle cx="12" cy="12" r="4.3" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+          <circle cx="17.2" cy="6.8" r="1.35" fill="#FFFFFF"/>
+        </svg>
+        <span class="vb-handle">puuj_08</span>
+        <span class="vb-likes">♥ 3</span>
+      </div>
+      <div class="vb-quote big">“B”</div>
+      <span class="vb-tag">VOTE · B</span>
+    </div>
+
+    <!-- Unlinked minority vote: YouTube @aldsbook (nudged down for zero overlap!) -->
+    <div class="vb-card" id="vb-ca" style="right:68px; width:430px; top:960px; padding:12px 18px; border-color:#263245;">
+      <div class="vb-row" style="margin-bottom:4px;">
+        <svg class="vb-logo" viewBox="0 0 28 20" width="32" height="23" aria-hidden="true">
+          <rect x="1" y="1" width="26" height="18" rx="5" fill="#E62117" stroke="#0E0F14" stroke-width="2.2"/>
+          <polygon points="11.2,6 18.8,10 11.2,14" fill="#FFFFFF"/>
+        </svg>
+        <span class="vb-handle" style="font-size:20px;">@aldsbook</span>
+        <span class="vb-tag a" style="margin:0 0 0 auto; font-size:15px;">VOTE · A</span>
+      </div>
+      <div class="vb-quote" style="font-size:22px;">“A” · unlinked minority (1)</div>
+    </div>
+
+    <div id="vb-stamp"><span>MAJORITY: B · BOLT IT</span></div>
+  </div>
+  <div id="vote-flash"></div>
+
+  <div id="gutter-wipe"></div>
+  <div id="halftone-vignette"></div>
+
+  <div id="hud">
+    <div class="hud-night"><span class="hud-dot"></span> DAY 2 / 7 · <span class="hud-scar" id="hud-scar">DAY 1 POLL</span></div>
+    <div class="hud-clock" id="hud-clock">2:17 AM</div>
+  </div>
+
+  <div id="title-wrap">
+    <div id="title-pill"><span>ASHLINE · DAY 2 · BRANCH B</span></div>
+    <div class="cmy-title" id="cmy-title">THE LIGHT YOU SENT</div>
+  </div>
+
+  <div id="choice-modal">
+    <div class="vm-eye" id="vm-eye"></div>
+    <div class="vm-cards" id="vm-cards"></div>
+    <div class="vm-q" id="vm-q"></div>
+    <div class="vm-btns">
+      <div class="vm-btn a">
+        <div class="vm-label" id="vm-a-label"></div>
+        <div class="vm-cost" id="vm-a-cost"></div>
+      </div>
+      <div class="vm-btn b">
+        <div class="vm-label" id="vm-b-label"></div>
+        <div class="vm-cost" id="vm-b-cost"></div>
+      </div>
+    </div>
+    <div class="vm-foot" id="vm-foot"></div>
+  </div>
+  <div id="follow-pill"><span id="follow-text">FOLLOW FOR DAY 3</span></div>
+
+  <div id="speaker-tag"><span id="speaker-text"></span></div>
+  <div id="caption-bar"><span id="caption-text"></span></div>
+
+  <script src="../../../../engine/vendor/three.min.js"></script>
+  <script src="../../../../engine/qa-probe.js"></script>
+  <script src="../../../../engine/halftone-shader-v2.js"></script>
+  <script src="../../../../engine/comic-fx.js"></script>
+  <script src="../day2-shared/ashline-day2-sets.js"></script>
+  <script src="../day2-shared/ashline-day2-panels.js"></script>
+  <script src="src/story-config.js"></script>
+  <script>
+    const W = 1080, H = 1920;
+    const STORY = window.ASHLINE_D2;
+    window.STORY = STORY;
+    const PANELS = window.ASHLINE_D2_PANELS;
+
+    if (STORY.endingChoice) {
+      const ec = STORY.endingChoice;
+      document.getElementById('vm-eye').textContent = ec.ruleReminderEyebrow;
+      document.getElementById('vm-q').textContent = ec.question;
+      document.getElementById('vm-a-label').textContent = ec.optionA.label;
+      document.getElementById('vm-a-cost').textContent = ec.optionA.costBadge.replaceAll('->', '→');
+      document.getElementById('vm-b-label').textContent = ec.optionB.label;
+      document.getElementById('vm-b-cost').textContent = ec.optionB.costBadge.replaceAll('->', '→');
+      document.getElementById('vm-foot').textContent = ec.footer;
+      document.getElementById('follow-text').textContent = ec.followPill;
+      const cardsEl = document.getElementById('vm-cards');
+      cardsEl.innerHTML = (ec.ruleReminderCards || []).map((c) =>
+        `<div class="vm-card"><div class="vm-card-t">${c.title}</div><div class="vm-card-b">${c.body}</div></div>`
+      ).join('');
+    }
+
+    const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('gl-canvas'), antialias: false, preserveDrawingBuffer: true });
+    renderer.setSize(W, H, false); renderer.setPixelRatio(1);
+    renderer.setClearColor('#684A52', 1);
+
+    const scene = new THREE.Scene();
+    scene.fog = new THREE.Fog('#684A52', 22, 86);
+    const camera = new THREE.PerspectiveCamera(46, W / H, 0.1, 140);
+
+    const world = window.ASHLINE_WORLD.createValleyWorld();
+    world.intactWire.visible = false; // Wire cut clean at 2:14 AM in Day 1!
+    scene.add(world.group);
+
+    if (window.ComicQA) {
+      window.ComicQA.registerSurface('ridgeNear', world.SURFACES.ridgeNear);
+      window.ComicQA.registerSurface('towerTwoPeak', world.SURFACES.towerTwoPeak);
+      window.ComicQA.registerActor('tower_one', world.towerOne.group, { surface: 'ridgeNear', role: 'prop', checkShadow: false, checkCrop: false });
+      window.ComicQA.registerActor('tower_two', world.towerTwo.group, { surface: 'towerTwoPeak', role: 'prop', checkShadow: false, checkCrop: false });
+    }
+
+    const panelCanvas = document.getElementById('panel-canvas');
+    const pCtx = panelCanvas.getContext('2d');
+    const sceneDim = document.getElementById('scene-dim');
+    const voteBoard = document.getElementById('vote-board');
+    const voteScrim = document.getElementById('vote-scrim');
+    const voteFlash = document.getElementById('vote-flash');
+    const vbPill = document.getElementById('vb-pill');
+    const vbC1 = document.getElementById('vb-c1');
+    const vbC2 = document.getElementById('vb-c2');
+    const vbC3 = document.getElementById('vb-c3');
+    const vbCA = document.getElementById('vb-ca');
+    const vbStamp = document.getElementById('vb-stamp');
+    const yarnIds = ['ys-l-bg', 'ys-r-bg', 'ys-m-bg', 'ys-l', 'ys-r', 'ys-m'];
+    const yarnEls = yarnIds.map((id) => {
+      const el = document.getElementById(id);
+      const len = el.getTotalLength();
+      el.dataset.len = String(len);
+      return el;
+    });
+    const gutterWipe = document.getElementById('gutter-wipe');
+    const hud = document.getElementById('hud');
+    const hudScar = document.getElementById('hud-scar');
+    const hudClock = document.getElementById('hud-clock');
+    const titleWrap = document.getElementById('title-wrap');
+    const cmyTitle = document.getElementById('cmy-title');
+    const choiceModal = document.getElementById('choice-modal');
+    const followPill = document.getElementById('follow-pill');
+    const speakerTag = document.getElementById('speaker-tag');
+    const speakerText = document.getElementById('speaker-text');
+    const capBar = document.getElementById('caption-bar');
+    const capText = document.getElementById('caption-text');
+
+    const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+    const lerp = (a, b, k) => a + (b - a) * k;
+    const smooth = (k) => k * k * (3 - 2 * k);
+    const easeOutBack = (x) => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+    const stripHtml = (s) => (s || '').replace(/<[^>]+>/g, '');
+
+    function animateSlap(el, lt, at, rotTarget, dur = 0.16, startScale = 1.42) {
+      if (lt < at) { el.style.opacity = 0; return 0; }
+      const p = clamp((lt - at) / dur, 0, 1);
+      const sc = lerp(startScale, 1.0, easeOutBack(p));
+      const rot = lerp(rotTarget - 5.5, rotTarget, smooth(p));
+      el.style.opacity = clamp(p * 3.2, 0, 1);
+      el.style.transform = `rotate(${rot}deg) scale(${sc})`;
+      return p;
+    }
+
+    function animateGutters(t) {
+      const centers = STORY.wipes || [];
+      for (const c of centers) {
+        if (Math.abs(t - c) < 0.13) {
+          const p = (t - (c - 0.13)) / 0.26;
+          gutterWipe.style.opacity = 1;
+          gutterWipe.style.transform = `skewX(-12deg) translateX(${lerp(1450, -1450, smooth(p))}px)`;
+          return;
+        }
+      }
+      gutterWipe.style.opacity = 0;
+    }
+
+    function renderAt(t) {
+      pCtx.clearRect(0, 0, W, H);
+      panelCanvas.style.display = 'none';
+      sceneDim.style.opacity = 0;
+      voteBoard.style.opacity = 0;
+      voteFlash.style.opacity = 0;
+      titleWrap.style.opacity = 0;
+      choiceModal.style.opacity = 0;
+      followPill.style.opacity = 0;
+      world.group.visible = false;
+      world.fireGlowMesh.material.opacity = 0;
+      world.embers.update(t, 0);
+      animateGutters(t);
+
+      const shot = STORY.shots.find((s) => t >= s.start && t < s.end) || STORY.shots[STORY.shots.length - 1];
+      const lt = t - shot.start;
+      const sd = Math.max(0.01, shot.end - shot.start);
+      const k = clamp(lt / sd, 0, 1);
+      const is3D = shot.kind === 'vote_recap_1b' || shot.kind === 'ash_dawn_empty_sill' || shot.kind === 'choice_modal';
+
+      switch (shot.kind) {
+        case 'vote_recap_1b': {
+          // Live 3D Ember-Glow Firewatch Tower behind 1B Red String Board!
+          world.group.visible = true;
+          const m = world.applyMood('ember', t);
+          renderer.setClearColor(m.fog, 1);
+          scene.fog.color.set(m.fog); scene.fog.near = m.fogNear; scene.fog.far = m.fogFar;
+          world.towerTwo.winMat.color.set('#140812');
+          world.birds.group.visible = false;
+          world.embers.update(t, 0.96);
+          camera.position.set(lerp(-1.25, -0.55, smooth(k)), lerp(9.95, 9.6, smooth(k)), lerp(15.6, 14.2, smooth(k)));
+          camera.lookAt(-0.45, 8.85, -9.5);
+
+          voteBoard.style.opacity = 1;
+          // Smooth dim so Firewatch tower pops bright on frame 0 then dims behind cards
+          const dimAmt = lerp(0.14, 0.50, smooth(clamp(lt / 0.28, 0, 1)));
+          voteScrim.style.background = `rgba(20,10,12,${dimAmt.toFixed(3)})`;
+
+          // Micro screen-shake on each slap + stamp thud!
+          let shakeX = 0, shakeY = 0;
+          for (const [ev, mag] of [[0.20, 6], [0.56, 6], [0.88, 6], [1.40, 11]]) {
+            const dt = lt - ev;
+            if (dt >= 0 && dt < 0.14) {
+              const decay = 1 - dt / 0.14;
+              shakeX += Math.sin(dt * 120) * mag * decay;
+              shakeY += Math.cos(dt * 95) * mag * 0.6 * decay;
+            }
+          }
+          voteBoard.style.transform = `translate(${shakeX.toFixed(1)}px, ${shakeY.toFixed(1)}px)`;
+
+          // Top pill pops immediately
+          const pp = clamp((lt - 0.08) / 0.18, 0, 1);
+          vbPill.style.opacity = pp;
+          vbPill.style.transform = `scale(${easeOutBack(pp)})`;
+
+          // Sequential comic slaps synced to SFX!
+          animateSlap(vbC1, lt, 0.20, -1.5, 0.16, 1.44);
+          animateSlap(vbC2, lt, 0.56,  2.2, 0.15, 1.40);
+          animateSlap(vbC3, lt, 0.88, -2.8, 0.15, 1.40);
+
+          // Unlinked minority slides in gently
+          const pa = clamp((lt - 1.08) / 0.20, 0, 1);
+          vbCA.style.opacity = pa * 0.88;
+          vbCA.style.transform = `rotate(1.6deg) translateX(${lerp(56, 0, smooth(pa)).toFixed(1)}px)`;
+
+          // Red detective yarn zips taut across all three B pins!
+          const yp = clamp((lt - 1.18) / 0.26, 0, 1);
+          const ye = smooth(yp);
+          for (const el of yarnEls) {
+            const len = Number(el.dataset.len);
+            if (el.id === 'ys-m' || el.id === 'ys-m-bg') {
+              el.style.opacity = yp > 0 ? 1 : 0;
+              el.style.strokeDashoffset = String(len * (1 - ye));
+            } else {
+              el.style.strokeDasharray = `${len}`;
+              el.style.strokeDashoffset = `${(len * (1 - ye)).toFixed(1)}`;
+              el.style.opacity = yp > 0 ? 1 : 0;
+            }
+          }
+
+          // Heavy rubber stamp slams down!
+          animateSlap(vbStamp, lt, 1.40, -2.8, 0.14, 1.72);
+
+          // 2-frame warm halftone impact flash right on stamp slam
+          if (lt >= 1.40 && lt < 1.49) {
+            voteFlash.style.opacity = ((1 - (lt - 1.40) / 0.09) * 0.52).toFixed(3);
+          }
+          break;
+        }
+        case 'branch_b_fire_flare':     panelCanvas.style.display = 'block'; PANELS.drawFireFlareSky(pCtx, W, H, lt, t); break;
+        case 'second_flare_echo':       panelCanvas.style.display = 'block'; PANELS.drawSecondFlareEcho(pCtx, W, H, lt, t); break;
+        case 'margo_copy_warning':      panelCanvas.style.display = 'block'; PANELS.drawCabinWindowBay(pCtx, W, H, lt, t, { mode: 'red_flare', hasFlare: false, radioAlert: true }); break;
+        case 'ash_dawn_empty_sill': {
+          world.group.visible = true;
+          const m = world.applyMood('dawn', t);
+          renderer.setClearColor(m.fog, 1);
+          scene.fog.color.set(m.fog); scene.fog.near = m.fogNear; scene.fog.far = m.fogFar;
+          world.towerTwo.winMat.color.set('#140812');
+          world.birds.group.visible = true;
+          world.birds.update(t);
+          world.embers.update(t, 0.44);
+          camera.position.set(lerp(-1.15, 0.35, smooth(k)), lerp(9.9, 9.4, smooth(k)), lerp(15.4, 13.0, smooth(k)));
+          camera.lookAt(-0.45, 8.85, -9.5);
+          if (lt < 3.4) {
+            const pop = clamp((lt - 0.12) / 0.26, 0, 1);
+            const fadeOut = lt > 2.9 ? clamp(1 - (lt - 2.9) / 0.5, 0, 1) : 1;
+            titleWrap.style.opacity = pop * fadeOut;
+            const sc = easeOutBack(pop);
+            const split = lerp(22, 8, smooth(pop));
+            titleWrap.style.transform = `scale(${sc})`;
+            cmyTitle.style.textShadow = `-${split}px -3px 0 #FF1E8E, ${split}px 3px 0 #00E5FF, 0px 10px 0 #0E0F14`;
+          }
+          break;
+        }
+        case 'bolt_screws_turning':     panelCanvas.style.display = 'block'; PANELS.drawBoltScrewsTurning(pCtx, W, H, lt, t); break;
+        case 'chalk_canister_clue':     panelCanvas.style.display = 'block'; PANELS.drawChalkCanisterClue(pCtx, W, H, lt, t); break;
+        case 'margo_dispatch_twist':    panelCanvas.style.display = 'block'; PANELS.drawCabinWindowBay(pCtx, W, H, lt, t, { mode: 'dawn', hasFlare: false, priedShutter: false, radioAlert: false }); break;
+        case 'dead_air_tap':            panelCanvas.style.display = 'block'; PANELS.drawWindowTapAndBait(pCtx, W, H, lt, t, false); break;
+        case 'bait_flare_rail':         panelCanvas.style.display = 'block'; PANELS.drawWindowTapAndBait(pCtx, W, H, lt, t, true); break;
+        case 'choice_modal': {
+          world.group.visible = true;
+          const m = world.applyMood('dawn', t);
+          renderer.setClearColor(m.fog, 1);
+          scene.fog.color.set(m.fog); scene.fog.near = m.fogNear; scene.fog.far = m.fogFar;
+          world.birds.group.visible = false;
+          world.towerTwo.winMat.color.set('#140812');
+          world.embers.update(t, 0.50);
+          camera.position.set(1.85 + Math.sin(t * 0.6) * 0.22, 9.2, 13.0);
+          camera.lookAt(0.35, 8.2, -9.5);
+          sceneDim.style.opacity = 0.54;
+          const mp = clamp(lt / 0.26, 0, 1);
+          choiceModal.style.opacity = mp;
+          choiceModal.style.transform = `rotate(-1.2deg) scale(${easeOutBack(mp)})`;
+          if (lt >= 1.5) {
+            const fp = clamp((lt - 1.5) / 0.24, 0, 1);
+            followPill.style.opacity = fp;
+            followPill.style.transform = `scale(${easeOutBack(fp)})`;
+          }
+          break;
+        }
+      }
+
+      if (shot.kind !== 'choice_modal') {
+        hud.style.opacity = 1;
+        hudScar.textContent = shot.hudScar || 'FLARE: 0 / 1';
+        hudClock.textContent = shot.clock;
+        hudClock.className = 'hud-clock' + (shot.danger ? ' danger' : '');
+      } else {
+        hud.style.opacity = 0;
+      }
+
+      const cap = STORY.captions.find((c) => t >= c.s && t < c.e);
+      if (cap) {
+        capBar.style.opacity = 1;
+        capBar.style.top = shot.kind === 'vote_recap_1b' ? '1272px' : '1218px';
+        capText.innerHTML = cap.html;
+        if (cap.sp) {
+          speakerTag.style.opacity = 1;
+          speakerText.textContent = cap.sp;
+          speakerText.className = cap.spAlert ? 'alert' : '';
+        } else {
+          speakerTag.style.opacity = 0;
+        }
+      } else {
+        capBar.style.opacity = 0;
+        speakerTag.style.opacity = 0;
+      }
+
+      renderer.render(scene, camera);
+
+      if (window.ComicQA) {
+        window.ComicQA.setFrameState({
+          t, shotId: `s${String(shot.id).padStart(2, '0')}`, label: shot.kind,
+          mode: is3D ? 'threejs_3d' : 'canvas2d_panel', camera, scene,
+          forbiddenVisibleIds: shot.forbiddenVisibleIds || [],
+          captionText: cap ? stripHtml(cap.html) : '',
+          motionDigest: Number((t * 2.17).toFixed(4)),
+        });
+      }
+    }
+
+    window.renderAt = renderAt;
+    window.__ready = true;
+    renderAt(2.2);
+  </script>
+</body>
+</html>

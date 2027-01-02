@@ -1,0 +1,18 @@
+{
+  "b00_vote_t1": {
+    "ref_sha256": "f0558d5b5b11",
+    "seed": 2100,
+    "temp": 0.72,
+    "dur_s": 3.6,
+    "sr": 24000,
+    "text": "Majority picked B. You kept it bolted."
+  },
+  "b00_vote_t2": {
+    "ref_sha256": "f0558d5b5b11",
+    "seed": 2131,
+    "temp": 0.78,
+    "dur_s": 3.6,
+    "sr": 24000,
+    "text": "Majority picked B. You kept it bolted."
+  }
+}
