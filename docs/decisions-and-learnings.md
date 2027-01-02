@@ -147,3 +147,16 @@ Measured timings from the first shipped Instagram launch batch (*ASHLINE* Day 1 
 4. **Preserve Brand Identity:** Keep the locked **2.5D Ben-Day halftone comic-book aesthetic** across all Reels, covers, and carousels — do not flatten or restyle to chase short-lived feed trends.
 5. **ElevenLabs License Note:** Free-tier ElevenLabs output (used for Margo) carries attribution / non-commercial restrictions; track before monetizing or switching to a paid plan.
 6. **Branded Instagram Asset Pattern:** Render `1080×1920` Reel covers (key title/art inside center `1080×1080` grid square `y=420..1500`) and `1080×1350` (`4:5`) carousels directly via headless Chrome HTML/CSS combining real HUD-free episode crops + locked studio fonts/palette.
+
+---
+
+## 9. Sprint 6 (`2027-01-02`) — Live Launch Diagnostics (*ASHLINE* Day 1 & Day 2)
+
+First real-world audience telemetry pulled from signed-in YouTube Studio and Instagram (`@thehalftonestudio` / `@TheHalftoneStudio`):
+
+- **Baseline Reality:** IG Account Status 100% clean (recommendable). Day 1 hit **`908` IG views** (`96.7%` non-followers, `6` saves, `1` share, `1` repost, **`+9` follows ≈ `1.45%`**, `3` viewer comments); Day 2 hit **`409` IG views** (`92.6%` non-followers, `0` saves, `0` shares, `+2` follows, `2` comments — **`puuj_08` & `xtojixx` returned to vote on both days!**). YT Day 1 hit `37` views (`50%` stayed / `50%` swiped, `0:37` avg / `46.6%`); YT Day 2 hit `4` views (`2` thumbnail impr, `60%` stayed / `40%` swiped).
+- **Verified Root Causes Fixed Going Forward:**
+  1. **Day 1 `0:06–0:24` drop:** YT retention dropped from `~100%` (`0:02–0:05`) to `~41%` (`0:19–0:24`), then climbed to **High** relative retention (`~35%` flat plateau `0:37–1:18`). Causes: `0.00–0.65s` dead start, calm backstory hook, `42s` before anomaly, and **`33.1%` silence (`26.8s / 80.9s`, 9 gaps ≥ `1.0s`)** over sub-bass `55/82 Hz` sine drones inaudible on phone speakers.
+  2. **Day 2 cold-viewer alienation:** Opening line, caption, and dark red night cover assumed Day 1 context (`"You voted to keep the trapdoor bolted"`), killing saves/shares (`0 / 0`) with `92.6%` non-follower viewers. Day 2 IG cover also clipped top `"HALFTONE STUDIO"` header on the `3:4` grid crop.
+  3. **YT metadata bugs:** Day 2 shipped without `Video language` (blocking automatic English subtitles!), both lacked tags, playlist, and mutual `Related video` links, `Upload defaults` were blank, and AI disclosure differed (`Yes` Day 1 vs unselected Day 2).
+  4. **Mobile color tags:** Both MP4s encoded as `yuvj420p` / `bt470bg` — switch Day 3+ FFmpeg encode to **`yuv420p` + `bt709`**.

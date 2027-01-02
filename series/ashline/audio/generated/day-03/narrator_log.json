@@ -1,0 +1,50 @@
+{
+  "b01": {
+    "ref_sha256": "f0558d5b5b11",
+    "seed": 3100,
+    "temp": 0.84,
+    "dur_s": 6.08,
+    "sr": 24000,
+    "text": "This tower's been empty since ninety-eight. So why's there a fresh flare outside your glass?"
+  },
+  "b02": {
+    "ref_sha256": "f0558d5b5b11",
+    "seed": 3123,
+    "temp": 0.78,
+    "dur_s": 8.48,
+    "sr": 24000,
+    "text": "You slid the window open. Cap's still sealed, just warm ash. Scratched right under the rim: nineteen ninety-eight."
+  },
+  "b03": {
+    "ref_sha256": "f0558d5b5b11",
+    "seed": 3146,
+    "temp": 0.78,
+    "dur_s": 6.8,
+    "sr": 24000,
+    "text": "Daylight. You log last night's second flare, Rule one. Then you call Dispatch on channel one."
+  },
+  "b04": {
+    "ref_sha256": "f0558d5b5b11",
+    "seed": 3169,
+    "temp": 0.78,
+    "dur_s": 9.04,
+    "sr": 24000,
+    "text": "Heavy static. Dispatch says Tower Two burned in ninety-eight. And Margo on Tower Three? Hasn't keyed in since last night."
+  },
+  "b05": {
+    "ref_sha256": "f0558d5b5b11",
+    "seed": 3192,
+    "temp": 0.78,
+    "dur_s": 7.68,
+    "sr": 24000,
+    "text": "You check under the radio drawer. Carved into the pine: Rule three. Never answer the voice with no static."
+  },
+  "b08": {
+    "ref_sha256": "f0558d5b5b11",
+    "seed": 3284,
+    "temp": 0.84,
+    "dur_s": 4.32,
+    "sr": 24000,
+    "text": "Same voice. Two channels. One of them is lying."
+  }
+}

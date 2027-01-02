@@ -1,0 +1,404 @@
+{
+  "slug": "ashline-day-03",
+  "series": "ASHLINE",
+  "episode": "Day 3 / 7 (From 2B-A) - Two Voices",
+  "branchSource": "day-02b-option-a-take-new-flare",
+  "genre": "rules-horror",
+  "targetDurationSec": 58,
+  "maxReusableSets": 7,
+  "audioUpgrades": {
+    "bedModule": "series/ashline/audio_scripts/tension_bed_v2.mjs",
+    "phoneAudibleRangeHz": [
+      180,
+      900
+    ],
+    "interShotGapRangeSec": [
+      0.25,
+      0.5
+    ],
+    "frameZeroStartSec": 0.08,
+    "deadAirDropSec": 2.2,
+    "videoEncode": "yuv420p+bt709"
+  },
+  "sets": [
+    "tower_window_dawn_bright",
+    "catwalk_flare_closeup",
+    "firefinder_log_desk",
+    "tower_interior_desk",
+    "desk_drawer_rule3",
+    "dual_radio_split_cab",
+    "valley_ember_daylight"
+  ],
+  "characters": [
+    {
+      "id": "lookout_pov",
+      "name": "You (Tower One Lookout)",
+      "role": "protagonist",
+      "visualNotes": "Rust-amber canvas ranger sleeve, dark-brown leather glove; HUD scar DAY 3 / 7 · FLARE: 1 / 1 (unfired 1998 cache flare)."
+    },
+    {
+      "id": "margo_ch1",
+      "name": "Margo (Real - CH 1, Tower Three)",
+      "role": "radio_ally_distant",
+      "visualNotes": "ElevenLabs voice NcWeYO7gk2SYzLw7EAMd, stability 0.0, FX radio_distant (heavy valley static + 320-3100Hz bandpass + short echo)."
+    },
+    {
+      "id": "margo_ch2",
+      "name": "Margo? (Echo/Mimic - CH 2, Close)",
+      "role": "radio_antagonist_close",
+      "visualNotes": "ElevenLabs voice NcWeYO7gk2SYzLw7EAMd, stability 0.5, FX radio_close_dry (zero static, full bandwidth, uncomfortably dry close-mic)."
+    }
+  ],
+  "rules": [
+    {
+      "num": 1,
+      "text": "Log every light on the ridge."
+    },
+    {
+      "num": 2,
+      "text": "Once the sun drops, never open the trapdoor."
+    },
+    {
+      "num": 3,
+      "text": "Never answer the voice with no static."
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "shotKind": "cold_hook_bright_flare",
+      "speaker": "narrator",
+      "text": "Nobody's supposed to be in Tower One. So why's there a fresh flare outside your glass?",
+      "emotion": "urgent_curious_hook",
+      "pauseAfterSec": 0.35,
+      "hud": {
+        "nightLabel": "DAY 3 / 7 · FLARE: 0 / 1",
+        "clock": "6:21 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "BRIGHT high-contrast amber-apricot morning daylight. Tower One 2-pane window framing UNLIT, SEALED crimson soot-dusted flare grounded flush on the exterior catwalk rail against crisp mountain haze and distant charred Tower Two (labeled T2 · 1998). Metal latch under hand.",
+      "handPropAgency": "Articulated gloved hand poised on metal window latch at frame 0.",
+      "forbiddenReveals": [
+        "rule_3_carved",
+        "ch1_dual_ring",
+        "scratch_1998"
+      ],
+      "sfxCue": "Instant frame-0 glass wind whistle + subtle wood latch creak (0.04s). No dead start!",
+      "captionHtml": "Nobody’s supposed to be in <span class='red'>Tower One.</span> So why’s there a fresh flare outside your glass?",
+      "captionChunks": [
+        {
+          "rawStart": 0,
+          "rawEnd": 2.05,
+          "html": "Nobody’s supposed to be in <span class='red'>Tower One.</span>"
+        },
+        {
+          "rawStart": 2.2,
+          "rawEnd": 4.3,
+          "html": "So why’s there a fresh flare outside your glass?"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "shotKind": "branch_2ba_flare_1998",
+      "speaker": "narrator",
+      "text": "You slide the window open. Cap's still sealed, just warm ash. Scratched right under the rim: nineteen ninety-eight.",
+      "emotion": "taut_discovery",
+      "pauseAfterSec": 0.38,
+      "hud": {
+        "nightLabel": "DAY 3 / 7 · FLARE: 1 / 1",
+        "clock": "6:22 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "Compact top-right vote receipt badge (DAY 2 VOTE: A · TAKE FLARE | puuj_08 · xtojixx) fades in cleanly without blocking art. Gloved hand slides window open, grabs soot-dusted red flare, tilts cap up into macro magnifier inset showing intact rubber seal and faint white scratch: 1998.",
+      "handPropAgency": "Curved gloved hand slides latch open, lifts flare tube, turns cap to reveal 1998 scratch.",
+      "forbiddenReveals": [
+        "rule_3_carved",
+        "ch1_dual_ring"
+      ],
+      "sfxCue": "Window sash slide + dusty cap tap + sharp low sting on 1998.",
+      "captionHtml": "You slide the window open. Cap’s still sealed, just warm ash. Scratched right under the rim: <span class='hl'>nineteen ninety-eight.</span>",
+      "captionChunks": [
+        {
+          "rawStart": 0,
+          "rawEnd": 1.45,
+          "html": "You slide the window open."
+        },
+        {
+          "rawStart": 1.65,
+          "rawEnd": 3.45,
+          "html": "Cap’s still sealed, just warm ash."
+        },
+        {
+          "rawStart": 3.7,
+          "rawEnd": 5.9,
+          "html": "Scratched right under the rim: <span class='hl'>nineteen ninety-eight.</span>"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "shotKind": "log_flare_rule1_payoff",
+      "speaker": "narrator",
+      "text": "Daylight. You log last night's second flare, Rule one. Then you call Dispatch on channel one.",
+      "emotion": "focused_tension",
+      "pauseAfterSec": 0.35,
+      "hud": {
+        "nightLabel": "DAY 3 / 7 · FLARE: 1 / 1",
+        "clock": "7:08 AM",
+        "danger": false
+      },
+      "mustSeeVisual": "Bright morning desk: gloved hand scribbles '2:18 AM - 2ND FLARE (TREES)' inside watch log beside the sealed 1998 flare (Rule 1 payoff!). Hand then clicks brass radio selector dial hard left from CH 2 to CH 1.",
+      "handPropAgency": "Gloved hand holds #2 pencil writing log entry, then turns dial to CH 1.",
+      "forbiddenReveals": [
+        "rule_3_carved",
+        "ch1_dual_ring"
+      ],
+      "sfxCue": "Fast pencil scratch -> heavy rotary dial clunk -> analog squelch.",
+      "captionHtml": "Daylight. You log last night’s second flare, <span class='hl'>Rule one.</span> Then you call Dispatch on <span class='hl'>channel one.</span>",
+      "captionChunks": [
+        {
+          "rawStart": 0,
+          "rawEnd": 2.95,
+          "html": "Daylight. You log last night’s second flare, <span class='hl'>Rule one.</span>"
+        },
+        {
+          "rawStart": 3.2,
+          "rawEnd": 5.2,
+          "html": "Then you call Dispatch on <span class='hl'>channel one.</span>"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "shotKind": "dispatch_silent_margo",
+      "speaker": "narrator",
+      "text": "Heavy static. Tower Two was condemned in ninety-eight. Margo on Tower Three hasn't keyed in since last night. Then who called at six nineteen?",
+      "emotion": "cold_realization",
+      "pauseAfterSec": 0.42,
+      "hud": {
+        "nightLabel": "DAY 3 / 7 · FLARE: 1 / 1",
+        "clock": "7:11 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "Consistent cabin window bay: charred condemned Tower Two 4 miles out (cut wire stub only!), CH 1 yellow radio glowing with heavy jagged static + leader line to T3 NO SIGNAL readout, persistent mug & grounded flare.",
+      "handPropAgency": "Gloved hand holds radio mic switch on CH 1.",
+      "forbiddenReveals": [
+        "rule_3_carved",
+        "ch1_dual_ring"
+      ],
+      "sfxCue": "Distinct heavy AM static bed (420-2400Hz) + faint distant dispatch beep.",
+      "captionHtml": "Heavy static. Tower Two was <span class='hl'>condemned in ninety-eight.</span> Margo on Tower Three hasn’t keyed in since last night. <span class='red'>Then who called at six nineteen?</span>",
+      "captionChunks": [
+        {
+          "rawStart": 0,
+          "rawEnd": 2.95,
+          "html": "Heavy static. Tower Two was <span class='hl'>condemned in ninety-eight.</span>"
+        },
+        {
+          "rawStart": 3.15,
+          "rawEnd": 5.45,
+          "html": "Margo on Tower Three hasn’t keyed in since last night."
+        },
+        {
+          "rawStart": 5.65,
+          "rawEnd": 7.5,
+          "html": "<span class='red'>Then who called at six nineteen?</span>"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "shotKind": "desk_drawer_rule3",
+      "speaker": "narrator",
+      "text": "You check under the radio drawer. Carved into the pine: Rule three. Never answer the voice with no static.",
+      "emotion": "dread_whisper_edge",
+      "pauseAfterSec": 0.25,
+      "hud": {
+        "nightLabel": "DAY 3 / 7 · FLARE: 1 / 1",
+        "clock": "11:44 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "Gloved hand pulls wooden desk drawer all the way open and tilts underside toward daylight. Knife-carved wood letters revealed cleanly in comic macro: 'RULE 3: NEVER ANSWER THE VOICE WITH NO STATIC.'",
+      "handPropAgency": "Curved gloved hand slides drawer out and traces carved wood edge.",
+      "forbiddenReveals": [
+        "ch1_dual_ring"
+      ],
+      "sfxCue": "Dry wooden drawer scrape -> faint tension swell rising into dead-air drop.",
+      "captionHtml": "You check under the radio drawer. Carved into the pine: <span class='red'>Rule three. Never answer the voice with no static.</span>",
+      "captionChunks": [
+        {
+          "rawStart": 0,
+          "rawEnd": 1.95,
+          "html": "You check under the radio drawer."
+        },
+        {
+          "rawStart": 2.2,
+          "rawEnd": 3.4,
+          "html": "Carved into the pine:"
+        },
+        {
+          "rawStart": 3.55,
+          "rawEnd": 5.95,
+          "html": "<span class='red'>Rule three. Never answer the voice with no static.</span>"
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "shotKind": "dead_air_dual_chime",
+      "speaker": "silence",
+      "text": "",
+      "silenceDurationSec": 2.2,
+      "pauseAfterSec": 0,
+      "hud": {
+        "nightLabel": "DAY 3 / 7 · FLARE: 1 / 1",
+        "clock": "11:45 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "Full-frame desk housing both CH 1 (amber/crackly) and CH 2 (dead-black/clean) LEDs. Pure stillness builds, then at 1.65s BOTH indicator lamps snap bright simultaneously with comic pop rings (BZZT-CLICK left + clean CHIME right).",
+      "handPropAgency": false,
+      "forbiddenReveals": [],
+      "sfxCue": "Hard bed drop (<= -55 dB) -> faint wood tick at 0.55s -> overlapping CH 1 static burst + CH 2 crystal chime at 1.65s.",
+      "captionHtml": ""
+    },
+    {
+      "id": "b07a",
+      "shotKind": "dual_radio_ch1_margo",
+      "speaker": "margo_ch1",
+      "text": "Tower One... don't touch channel two!",
+      "ttsText": "[panting] Tower One... don't touch channel two!",
+      "emotion": "urgent_terrified_distant",
+      "pauseAfterSec": 0.25,
+      "hud": {
+        "nightLabel": "DAY 3 / 7 · FLARE: 1 / 1",
+        "clock": "11:45 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "CH 1 speaker glowing amber with jagged heavy-static waveform; thin subtitle pill 'MARGO? · CH 1 · HEAVY STATIC'. Subtle blurred figure reflection barely visible in window corner for pause/rewatch shareability!",
+      "handPropAgency": false,
+      "forbiddenReveals": [],
+      "sfxCue": "Crackly valley static + distant panicked Margo voice.",
+      "captionHtml": "“Tower One… <span class='hl'>don’t touch channel two!</span>”",
+      "captionChunks": [
+        {
+          "rawStart": 0,
+          "rawEnd": 2.6,
+          "html": "“Tower One… <span class='hl'>don’t touch channel two!</span>”"
+        }
+      ]
+    },
+    {
+      "id": "b07b",
+      "shotKind": "dual_radio_ch2_mimic",
+      "speaker": "margo_ch2",
+      "text": "Don't listen to her. Turn off the static.",
+      "ttsText": "[whisper] Don't listen to her. Turn off the static.",
+      "emotion": "calm_close_uncanny_zero_static",
+      "pauseAfterSec": 0.3,
+      "hud": {
+        "nightLabel": "DAY 3 / 7 · FLARE: 1 / 1",
+        "clock": "11:45 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "Camera snaps closer to CH 2 speaker: razor-smooth crimson sine wave with ZERO grain or static noise, pill reads 'MARGO? · CH 2 · NO STATIC · CLOSE'.",
+      "handPropAgency": false,
+      "forbiddenReveals": [],
+      "sfxCue": "Static cuts 100% dead -> eerie dry unnerving close-mic whisper.",
+      "captionHtml": "“Don’t listen to her. <span class='red'>Turn off the static.</span>”",
+      "captionChunks": [
+        {
+          "rawStart": 0,
+          "rawEnd": 2.85,
+          "html": "“Don’t listen to her. <span class='red'>Turn off the static.</span>”"
+        }
+      ]
+    },
+    {
+      "id": "b08",
+      "shotKind": "same_voice_two_channels",
+      "speaker": "narrator",
+      "text": "Same voice. Two channels. One of them is lying.",
+      "emotion": "cold_punch",
+      "pauseAfterSec": 0.25,
+      "hud": {
+        "nightLabel": "DAY 3 / 7 · FLARE: 1 / 1",
+        "clock": "11:46 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "Gloved hand hovers dead center between CH 1 mic (amber static wave) and CH 2 mic (smooth red wave). Tension drone builds straight into modal.",
+      "handPropAgency": "Gloved hand trembles halfway between both microphones.",
+      "forbiddenReveals": [],
+      "sfxCue": "Heartbeat thump x2 + rising filtered midrange string drone.",
+      "captionHtml": "Same voice. Two channels. <span class='red'>One of them is lying.</span>",
+      "captionChunks": [
+        {
+          "rawStart": 0,
+          "rawEnd": 1.85,
+          "html": "Same voice. Two channels."
+        },
+        {
+          "rawStart": 2,
+          "rawEnd": 3.05,
+          "html": "<span class='red'>One of them is lying.</span>"
+        }
+      ]
+    },
+    {
+      "id": "b09",
+      "shotKind": "choice_modal",
+      "speaker": "ui",
+      "text": "",
+      "pauseAfterSec": 7,
+      "hud": {
+        "nightLabel": "DAY 3 / 7 · FLARE: 1 / 1",
+        "clock": "11:46 AM",
+        "danger": true
+      },
+      "mustSeeVisual": "Binary comic modal over bright-ember 3D Tower One silhouette: A · ANSWER CH 1 (FAR) vs B · ANSWER CH 2 (CLEAR), 7.0s readable hold + delayed FOLLOW FOR DAY 4 pill (+1.6s).",
+      "handPropAgency": false,
+      "forbiddenReveals": [],
+      "sfxCue": "Low modal thud + subtle radio carrier hum through 7.0s hold (no cute chime).",
+      "captionHtml": ""
+    }
+  ],
+  "endingChoice": {
+    "ruleReminderEyebrow": "11:46 AM · SAME VOICE · RULE 3: NO STATIC = DO NOT ANSWER",
+    "ruleReminderCards": [
+      {
+        "title": "CH 1 · HEAVY STATIC",
+        "body": "Panicked and distant. Warns you off CH 2."
+      },
+      {
+        "title": "CH 2 · ZERO STATIC",
+        "body": "Crystal clear. Tells you to cut the static."
+      }
+    ],
+    "question": "WHO DO YOU ANSWER?",
+    "optionA": {
+      "label": "A · ANSWER CH 1 (STATIC)",
+      "costBadge": "COST · CH 2 GOES DEAD · LOSE A LEAD",
+      "hudScar": "CH 2: DEAD"
+    },
+    "optionB": {
+      "label": "B · ANSWER CH 2 (CLEAR)",
+      "costBadge": "COST · RULE 3 BROKEN · HEARD",
+      "hudScar": "RULE 3 BROKEN"
+    },
+    "footer": "COMMENT A OR B · MOST COMMENTS DECIDE DAY 4",
+    "followPill": "FOLLOW FOR DAY 4"
+  },
+  "lock": {
+    "status": "LOCKED",
+    "lockedAt": "2027-01-02T10:33:15.088Z",
+    "sha256": "b22b31025d06d1432f872a51a0c740f5d6712921b3388694b86a71e109d514f5",
+    "metrics": {
+      "beatCount": 10,
+      "spokenLineCount": 8,
+      "spokenWords": 116,
+      "estimatedSpokenSec": 52.73,
+      "estimatedVoiceDensityPct": 90.9,
+      "maxSingleSilenceSec": 7
+    }
+  }
+}

@@ -14,7 +14,7 @@
 
 ## One-Paragraph TL;DR
 
-**Halftone Engine** builds **vertical `9:16` (`1080×1920`, `24 fps`) serialized 2.5D comic-book Shorts** — combining **3D Three.js r147 Ben-Day halftone environments** with **2D articulated Canvas2D characters/panels**, **stepped `12 fps` ("on-twos")** acting inside smooth `24 fps` camera motion, **verbatim silence-synced subtitles**, **per-line Qwen3-TTS / ElevenLabs voices** mastered to **`-15 LUFS / -1.5 TP`**, and **4 parallel read-only pre-render critics** (`Spatial & Art`, `Blind Zero-Hint Alignment`, `Audio & Continuity`, `Dialogue & Voice Performance`). Video renders offline via **parallel Node 24 CDP + headless Chrome + FFmpeg** (`8` workers ≈ `6–11 fps`).
+**Halftone Engine** builds **vertical `9:16` (`1080×1920`, `24 fps`) serialized 2.5D comic-book Shorts** — combining **3D Three.js r147 Ben-Day halftone environments** with **2D articulated Canvas2D characters/panels**, **stepped `12 fps` ("on-twos")** acting inside smooth `24 fps` camera motion, **verbatim silence-synced subtitles**, **per-line Qwen3-TTS / ElevenLabs voices** mastered to **`-15 LUFS / -1.5 TP`**, and **5 parallel read-only critics** (`Spatial & Art`, `Blind Zero-Hint Alignment`, `Audio & Continuity`, `Dialogue & Voice Performance`, `Cold-Scroller Critic`) re-run until **all 5 return `PASS`**. Video renders offline via **parallel Node 24 CDP + headless Chrome + FFmpeg** (`8` workers ≈ `6–11 fps`).
 
 ## Copy-Paste Opener for Your Next Chat
 
@@ -22,6 +22,7 @@
 Read AGENTS.md, docs/README.md, docs/comic-video-production-playbook.md,
 docs/comic-animation-guide.md, docs/session-handoff.md, and
 docs/decisions-and-learnings.md. Follow the generalized 7-stage pipeline,
-verbatim captionChunks rule, Canvas2D anti-bug checklist, and 4-critic QA gate.
+verbatim captionChunks rule, Canvas2D anti-bug checklist, and 5-critic QA gate
+(re-run ALL 5 including Cold-Scroller Critic until all give PASS).
 Let's build [series / episode].
 ```

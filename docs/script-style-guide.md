@@ -42,7 +42,9 @@ The Script Agent selects the genre engine **first** before writing a single line
 
 ## 3. Verbatim Craft Rules (From All 3 Reference Transcripts + 9 Skills)
 
-1. **Second-Person Present-Tense Danger/Question Hook (`0.0–2.5s`):** Put the viewer *inside* immediate danger or an intriguing mystery question in line 1 (`"0.0–2.5s"` — never burn the opening 3 seconds on calm job/backstory lore; move setup to beat 2).
+1. **Second-Person Present-Tense Danger/Question Hook (`0.0–2.5s`) — Cold-Viewer Proof:** Put the viewer *inside* immediate danger or an intriguing mystery question in line 1 (`0.0–2.5s`) — never burn the opening 3 seconds on calm job/backstory lore **or** insider prior-episode recaps (*"You voted to keep the trapdoor bolted"* alienates the 92–97% of viewers who are non-followers!). Line 1 + frame 1 must work standalone; move the previous episode's vote payoff to **beat 2 (`2.5–6.0s`)** or a compact non-blocking top-right badge.
+   - **Zero Dead Start:** Start audible sound + opening caption by **`0.0–0.15s`**, over a **bright / high-contrast first frame** (avoid near-black opening walls on mobile feeds).
+   - **Saves & Sends Check:** Plant at least one *"pause/rewatch/share"* clue detail (hidden silhouette, contradicting clue, or readable mystery detail) — saves and shares drive reach far beyond likes/comments alone.
 2. **Oral Narration QC (Speak Every Line Aloud):**
    - Zero awkward fragments or missing setups (never say *"Stamped with a zero"* without first introducing the key!).
    - Zero physical logic contradictions (never say *"doors slide open"* while a character knocks on closed glass!).

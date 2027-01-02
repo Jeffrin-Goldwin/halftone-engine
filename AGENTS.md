@@ -17,7 +17,7 @@ This repository is **Halftone Engine**, the offline 2.5D comic-book video produc
   - `spiderverse-fx-demo/` (FX showcase source)
 - **`skills/`** — Agent skills auto-registered via `.agents/skills.json`:
   - `skills/scripting/` (9 skills: `sw-*` screenwriting craft + `viral-*` short-form packaging)
-  - `skills/production/` (`comic-threejs-animator`, `comic-qa-review`, `dialogue-voice-auditor`)
+  - `skills/production/` (`comic-threejs-animator`, `comic-qa-review`, `dialogue-voice-auditor`, `cold-scroller-critic`)
 - **`series/`** — Per-series canon bibles, locked scripts, voice manifests/profiles (`.txt`/`.json`), audio scripts, and episode animation source code (no media outputs):
   - `series/ashline/`
   - `series/platform-zero/`
@@ -43,10 +43,11 @@ When continuing a series, also read its canon bible (e.g., `series/platform-zero
 3. **Real audio timing first:** Measure exact WAV durations (`ffprobe`) and sentence pauses (`silencedetect=noise=-32dB:d=0.14`) before locking `story-config.js` shot timelines and `captionChunks`. Use pitch-preserved `atempo` (`1.14–1.32`) for brisk pacing.
 4. **Storyboard & Alignment Checker:** Validate scenes across the 5 evidence modes (`literal`, `dramatic`, `symbolic`, `atmospheric`, `informational`) via `engine/alignment-checker/`. Prefer crisp full-frame `9:16` reveals over cramped split panels. Enforce living comic rules: no static document walls, physical hand/sleeve agency on props, literal visual proof of anomalies, restrained mystery clues.
 5. **Modular 2.5D build:** Follow `comic-threejs-animator` and `docs/comic-animation-guide.md` Section 8 Canvas2D Anti-Bug Checklist (`SURFACES`, feet-at-`y=0` pivots, contact shadows, `pCtx.clearRect()` per frame, continuous curved sleeves with mirrored left-reaching thumbs, offscreen `destination-out` union masks, arms clear of captions, room prop persistence, `onTwos`/`onThrees` cadence, minimal 2-line HUD, `window.ComicQA`).
-6. **Mandatory pre-render QA gate (`comic-qa-review`, max 2 fix rounds):**
+6. **Mandatory pre-render & final QA gate (`comic-qa-review` — ALL 5 critics must return `PASS`!):**
    - Run `node engine/run-qa-probe.mjs --dir <episodeDir>` (`qc/qa_probe_report.json` + `qc/qa_grid_mid_1.jpg`).
    - Run `node engine/verify-script-fidelity.mjs --lock <script.lock.json> --manifest <manifest.json> --story-config <story-config.js> --probe <qa_probe_report.json>`.
-   - Fix all deterministic `critical`/`major` issues, then run **4 parallel read-only critics** (`Spatial & Art`, `Blind Zero-Hint Alignment`, `Audio & Continuity`, `Dialogue & Voice Performance`).
+   - Fix all deterministic `critical`/`major` issues, then run **5 parallel read-only critics** (`Spatial & Art`, `Blind Zero-Hint Alignment`, `Audio & Continuity`, `Dialogue & Voice Performance`, **`Cold-Scroller Critic`**).
+   - **Hard green-light rule:** After every fix round, **re-run ALL 5 critics in parallel on the rebuilt build** until **every single critic gives `PASS` / green light** (`0` critical, `0` major). Never stop after Round 1 fixes + builder self-check alone! (If a subjective dispute persists after 3 full rounds, escalate explicitly to the user.)
 7. **Parallel render, FFmpeg master & verify:** Clean temporary `frames*` folders, run `node render.mjs --workers=8`, guard against stale MP4 duration before `--mix`, mix stereo `48 kHz AAC` mastered to **`-15 LUFS / -1.5 TP`**, and verify **every voice line** + silence/SFX peaks with `volumedetect` plus a fresh final MP4 contact grid.
 
 ## Windows / FFmpeg Rules

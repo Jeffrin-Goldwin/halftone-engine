@@ -27,10 +27,11 @@ Never skip straight from raw script to rendering. Every rework cycle comes from 
    - Prefer **one crisp full-frame `9:16` visual reveal** over cramped top/bottom split panels with wasted black bands.
 5. **Build Modular Visuals (Follow `comic-animation-guide.md` Anti-Bug Checklist)**
    - Keep story data (`story-config.js`), 3D sets (`*-sets.js`), articulated rigs (`character-rigs.js`), and Canvas2D panels (`*-panels.js`) cleanly separated.
-6. **Mandatory Pre-Render QA Gate (`comic-qa-review`, Max 2 Rounds)**
+6. **Mandatory Pre-Render & Final QA Gate (`comic-qa-review` — All 5 Critics Must Green-Light!)**
    - Run `node engine/run-qa-probe.mjs --dir <episodeDir>` (`qc/qa_probe_report.json` + `qc/qa_grid_mid_1.jpg`).
    - Run `node engine/verify-script-fidelity.mjs --lock <lock.json> --manifest <manifest.json> --story-config <story-config.js> --probe <probe.json>`.
-   - Fix all deterministic `critical`/`major` issues first, then launch **all 4 parallel read-only critics** (`Spatial & Art`, `Blind Zero-Hint Alignment`, `Audio & Continuity`, `Dialogue & Voice Performance`).
+   - Fix all deterministic `critical`/`major` issues first, then launch **all 5 parallel read-only critics** (`Spatial & Art`, `Blind Zero-Hint Alignment`, `Audio & Continuity`, `Dialogue & Voice Performance`, **`Cold-Scroller Critic`**).
+   - **Hard green-light rule:** After every fix pass, **re-run ALL 5 critics in parallel on the rebuilt build until every single critic returns `PASS` (`0` critical, `0` major)**. Log exact round counts and verdicts!
 7. **Parallel Render → Stale-Guard Audio Mix → Objective Verification**
    - Clean temporary `frames*` folders, run `node render.mjs --workers=8`.
    - **Add a duration guard before `--mix`:** refuse to mux if `ffprobe(sfx.mp4).duration` drifts `> 0.20s` from `story-config.js`.
@@ -85,12 +86,15 @@ Never skip straight from raw script to rendering. Every rework cycle comes from 
 4. **Always export stereo 48 kHz AAC** (`-ar 48000 -ac 2 -c:a aac -b:a 192k`) after resampling all mono voices to `48 kHz` and duplicating cleanly via `pan=stereo|c0=c0|c1=c0`.
 5. **Master to `-15 LUFS / -1.5 TP` with `alimiter=limit=0.84:level=disabled`!**
    - Without `level=disabled`, FFmpeg's default `alimiter` auto-makeup boosts loudness past `-14 LUFS / +0.2 dBFS`! Use: `loudnorm=I=-15:TP=-1.5:LRA=11,volume=-0.2dB,alimiter=limit=0.84:level=disabled`.
-6. **Horror sound design punch > extra VFX:**
-   - Hard **dead-silence drop** (`volume='if(between(t,S,E),0.008,1.0)':eval=frame` dropping bed to **`<= -55 dB`**) before key scares!
+6. **Horror sound design punch > extra VFX (Phone-Audible Bed + Tight Gaps!):**
+   - **Never rely on sub-bass (`50–85 Hz`) sine drones alone** — phone speakers roll off below `150–200 Hz`, leaving pauses sounding like dead dropouts (`33.1%` silence on Day 1, `29.7%` on Day 2B-v3). Layer **phone-audible midrange ambience (`180–900 Hz`)** (subtle pine wind/rain, analog radio hum, low wood creaks, filtered harmonic overtones around `165/220/330 Hz`) around `-30` to `-26 dB` under narration so pauses stay tense and alive.
+   - **Tight inter-shot gaps:** Keep normal spoken shot gaps at **`0.25–0.55s`**, and start frame-0 audio + caption by **`0.0–0.15s`**. Reserve `>= 1.5s` pure dead-air drops (`volume='if(between(t,S,E),0.008,1.0)':eval=frame` down to `<= -55 dB`) **strictly** for the intentional pre-reveal scare!
    - Layer low body + crisp high transient for physical SFX (knocks, metallic clangs, wire snaps) peaking `+45–68 dB` above dead air!
    - Filter diegetic speakers distinctly (`radio_distant`: bandpass + short echo; `radio_close_dry`: open full-bandwidth dry close-mic for twist contrast).
-7. **Never trust audio by eye — measure with `volumedetect` AND listen!**
-   - Check every voice line, silence drop, and SFX window in the **actual final MP4** (`ffmpeg -ss T -to E -i out.mp4 -af volumedetect -f null -`).
+7. **Standard Mobile Color Encoding (`yuv420p` + `bt709`):**
+   - Export H.264 with `-pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709` (avoid JPEG full-range `yuvj420p` / `bt470bg`, which can slightly crush dark shadows on mobile players).
+8. **Never trust audio by eye — measure with `volumedetect` AND listen!**
+   - Check every voice line, silence drop, total silence %, and SFX window in the **actual final MP4** (`ffmpeg -ss T -to E -i out.mp4 -af volumedetect -f null -`).
 
 ---
 
@@ -148,4 +152,10 @@ Located in `engine/alignment-checker/` (zero-dependency Node 24 TypeScript; work
 [ ] 11. Mix stereo 48kHz -15 LUFS (afade BEFORE adelay, normalize=0, dead-silence drop!)
 [ ] 12. Verify final MP4: ffprobe + volumedetect on SFX/silence + final MP4 grid + listen!
 [ ] 13. Run Phase 2 Alignment QA & snapshot version history (separate from prior cuts)
+[ ] 14. Publishing & Metadata Check:
+    - YouTube Shorts: Video language = English (auto-subtitles!), Title/desc language = English,
+      5-9 focused tags, added to series playlist, mutual Related Video link (ep N <-> ep N-1),
+      consistent AI disclosure policy, pinned story-theory comment, peak upload slot (avoid midnight NYE).
+    - Instagram Reels: bright high-contrast cover checked in 3:4 profile grid crop (zero clipped headers!),
+      cold-viewer line 1 caption (zero em dashes!), 4-5 niche hashtags, pinned comment, evergreen bio.
 ```

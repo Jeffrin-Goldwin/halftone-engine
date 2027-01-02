@@ -1,11 +1,11 @@
 ---
 name: comic-qa-review
-description: Run the hybrid pre-render QA gate for Halftone Engine 2.5D comic-book videos — combining the deterministic Three.js spatial/grounding probe (run-qa-probe.mjs), script fidelity verification, the generalized Narration-Visual Alignment Checker, and 4 parallel read-only critic subagents (Spatial & Art, Blind Zero-Hint Alignment, Audio & Continuity, Dialogue & Voice Performance). Use before every full parallel render, when checking for floating characters/clipping/HUD overlaps/subtitle mismatch/uncanny voices, or when auditing a rendered MP4.
+description: Run the hybrid pre-render and final QA gate for Halftone Engine 2.5D comic-book videos — combining the deterministic Three.js spatial/grounding probe (run-qa-probe.mjs), script fidelity verification, the generalized Narration-Visual Alignment Checker, and 5 parallel read-only critic subagents (Spatial & Art, Blind Zero-Hint Alignment, Audio & Continuity, Dialogue & Voice Performance, Cold-Scroller Critic). Re-run ALL 5 critics after every fix pass until every single agent gives the green light (PASS, 0 critical, 0 major).
 ---
 
-# Comic QA Review (Deterministic Probe + 4-Critic Multi-Agent Gate)
+# Comic QA Review (Deterministic Probe + 5-Critic Multi-Agent Gate)
 
-Single-agent self-review misses blind spots ("I know what I meant to draw, so it looks fine"). This skill enforces an **independent, bounded, 2-round pre-render QA gate** before spending time on a full `render.mjs --workers=8` render.
+Single-agent self-review misses blind spots ("I know what I meant to draw, so it looks fine"). This skill enforces an **independent 5-critic gate** — and **every single critic must be re-run after fixes until all 5 return `PASS` (`0` critical, `0` major)** before shipping!
 
 ## Stage 1: Deterministic Pre-Flight Probe (~20s, $0)
 
@@ -24,9 +24,9 @@ Single-agent self-review misses blind spots ("I know what I meant to draw, so it
    ```
 3. **Hard Stop:** Fix every deterministic `critical` / `major` failure (`floating_character`, `sinking_character`, `hud_or_caption_overlap`, `premature_reveal`) **before** launching critics!
 
-## Stage 2: Launch 4 Parallel Read-Only Critics (`invoke_subagent`)
+## Stage 2: Launch 5 Parallel Read-Only Critics (`invoke_subagent`)
 
-Spawn all **4 independent read-only `research` subagents** in parallel (use `TypeName: "research"` so critics cannot edit files behind the builder's back!):
+Spawn all **5 independent read-only `research` subagents** in parallel (use `TypeName: "research"` so critics cannot edit files behind the builder's back!):
 
 ### Critic 1 — Spatial & Comic Art QC
 - **Inputs:** `qc/qa_probe_report.json`, `qc/qa_grid_mid_*.jpg`, and full-res `qc/qa_shots/*.jpg` for flagged or hero/character shots.
@@ -65,14 +65,24 @@ Spawn all **4 independent read-only `research` subagents** in parallel (use `Typ
 - **Pass bar:** Every spoken line scores **`>= 85/100`** on both `writtenScore` and `perfScore` with **`0` critical/uncanny flags**.
 - **Returns:** Compact table: `beatId | speaker | writtenScore/100 | perfScore/100 | playableVerb | severity | evidence | exact fix`.
 
-## Stage 3: Triage & Bounded Fix Loop (Max 2 Rounds)
+### Critic 5 — Cold-Scroller Critic (`cold-scroller-critic`)
+- **Inputs:** **ONLY** viewer-facing artifacts (`qc/final_grid_*.jpg` / `qc/qa_grid_mid_1.jpg`, `s01_start.jpg`, ending modal, rendered MP4 audio clips, and planned YT/IG title/caption/cover). **Do NOT pass builder notes or lore bibles!**
+- **Mandate:** Judge brutally as a zero-context stranger scrolling muted with thumb hovering over swipe:
+  - `0.0–2.5s` scroll-stop hook (bright/high-contrast frame 0, instant sound + caption, zero insider recap barrier!)
+  - Retention/swipe traps (`> 5s` static holds, broken dead-air gaps, cute/out-of-genre chimes breaking dread!)
+  - Pause/rewatch/save/share triggers, `6.5–7.5s` readable A/B modal with zero visual bias, cover `3:4` grid-crop safety, zero em dashes.
+- **Pass bar:** `>= 85/100`, **`0` critical**, **`0` major**.
+- **Returns:** Compact table: `timestamp / surface | severity | swipeRisk | evidence | exact fix` + `Estimated 3s Stay Odds`.
 
-1. Main builder consolidates all **4 critic** reports into one unified defect table (deduplicating overlaps).
-2. Fix **only** the failing shots for all `critical` and `major` items.
-3. Re-run `run-qa-probe.mjs` + re-check changed frames with the relevant critic(s).
-4. **Cap at 2 fix-and-recheck rounds.** After Round 2, escalate any remaining subjective `minor` items to the user rather than looping forever.
-5. **Honesty label:** In every QA summary, explicitly state which checks ran:
+## Stage 3: Triage & Green-Light Re-Run Loop (Mandatory!)
+
+1. Main builder consolidates all **5 critic** reports into one unified defect table (deduplicating overlaps).
+2. Fix **every** `critical` and `major` item across visuals, script, audio, DSP, and packaging.
+3. Re-run `run-qa-probe.mjs` + `verify-script-fidelity.mjs` + **re-run ALL 5 parallel read-only critics** on the rebuilt build!
+4. **Hard Green-Light Rule:** Do **NOT** ship or declare an episode complete until **all 5 critics independently return `PASS` (`0` critical, `0` major)** on the **latest** build. Never rely on builder self-check alone after Round 1 fixes! (If a subjective dispute persists after 3 full rounds, escalate explicitly to the user with exact critic citations.)
+5. **Honesty label:** In every QA summary, explicitly state which checks ran, **how many rounds each critic ran**, and each critic's final verdict/score:
    - `Deterministic Probe` (`run-qa-probe.mjs`)
-   - `Multi-Agent Visual Inspection` (Critics 1–4)
+   - `Script Fidelity` (`verify-script-fidelity.mjs`)
+   - `Multi-Agent Inspection` (Critics 1–5 + round count & final `PASS` scores)
    - `Recorded Fixture` (`alignment-checker --provider recorded`)
    - `Live Gemini Vision` (`GEMINI_API_KEY`) — never claim it ran if unset!

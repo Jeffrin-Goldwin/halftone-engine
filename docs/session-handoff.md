@@ -1,10 +1,32 @@
 # Session Handoff — Exact Repo State & Next Steps
 
-**Last updated:** `2026-12-30`
+**Last updated:** `2027-01-02`
 
 ---
 
-## Latest Milestone — *ASHLINE* Day 1 Launched on Instagram & YouTube Shorts!
+## Latest Milestone — *ASHLINE* Day 3 v3 Live on Instagram & YouTube + 5-Critic Gate Locked!
+
+- **Instagram (`@thehalftonestudio`):** LIVE & Public — `https://www.instagram.com/thehalftonestudio/reel/Dhs0T4jy9No/` with bright, grid-safe `reel03-cover.jpg` (`HALFTONE STUDIO` cleanly inside `3:4` crop, zero em dashes). Bio updated to **`"ASHLINE Day 3 is live. Vote for Day 4."`**
+- **YouTube Shorts (`@TheHalftoneStudio`):** LIVE & Public — `https://youtube.com/shorts/qHWiULDCkWg` (`0:55`, `reel03-cover.jpg` thumbnail, `ASHLINE | 7-Day Interactive Thriller` playlist `PLYqvheDhc05Q`, 9 tags, `English` video + title/desc language, `Yes, AI was used`, `No, it's not made for kids`, zero notices).
+  - *Note on YouTube Feature Eligibility:* Intermediate features **Enabled** (custom thumbnails unlocked!); Advanced features **Pending** (24h ID review — link `Related video` across Days 1 ↔ 2 ↔ 3 once approved).
+- **Final Day 3 v3 Master (`54.33s`, `14.23 MB`, `1080×1920`, `24 fps`, `yuv420p` / `tv` / full `bt709` triad, stereo `48 kHz AAC`, `-15.4 LUFS / -1.5 dBFS TP`):** [ashline-day3-voiced.mp4](file:///c:/Users/jeffc/Documents/Projects/VideoGen/halftone-engine/series/ashline/episodes/day3/ashline-day3-voiced.mp4) · [final_grid_d3_v3.jpg](file:///c:/Users/jeffc/Documents/Projects/VideoGen/halftone-engine/series/ashline/episodes/day3/qc/final_grid_d3_v3.jpg) *(prior `v1` & `v2` cuts preserved; temp `frames_ash3/` cleaned)*.
+- **5/5 Green-Light QA Gate (Round 3 Final):**
+  - Deterministic Probe `0/0/0` · Script Fidelity `7/7 PASS` (`b22b31025d06`)
+  - Critic 1 (`Spatial & Art`) **`94/100 PASS`** *(48 → 79 → 94)*
+  - Critic 2 (`Blind Zero-Hint Alignment`) **`94/100 PASS`** *(54 → 92 → 94)*
+  - Critic 3 (`Audio & Continuity`) **`98/100 PASS`** *(64 → 94 → 98)*
+  - Critic 4 (`Dialogue & Voice Performance`) **`PASS`** *(0 crit / 0 maj)*
+  - Critic 5 (`Cold-Scroller Critic`) **`89/100 PASS`** *(`3s` Stay Odds: **High**)*
+- **Pipeline & Repo Docs Upgraded:**
+  - Created [cold-scroller-critic/SKILL.md](file:///c:/Users/jeffc/Documents/Projects/VideoGen/halftone-engine/skills/production/cold-scroller-critic/SKILL.md) (**Critic 5**) and updated `AGENTS.md`, `comic-qa-review/SKILL.md`, `comic-video-production-playbook.md`, and `docs/README.md` with the **5-critic hard green-light rule** (re-run ALL 5 until every single one returns `PASS`).
+  - Added [tension_bed_v2.mjs](file:///c:/Users/jeffc/Documents/Projects/VideoGen/halftone-engine/series/ashline/audio_scripts/tension_bed_v2.mjs) (phone-audible `180–900 Hz` bed + full `bt709` VUI encode args).
+  - Updated `docs/script-style-guide.md` (Cold-Viewer Hook Rule) and `docs/decisions-and-learnings.md` (Sprint 6 launch diagnostics).
+- **ElevenLabs Credit Tally:** Day 3 spent **`98 chars`** (`b07a` + `b07b`; cumulative logged ~`744 / 10,000` free monthly chars across Days 1–3). Local Qwen3-TTS `f0558d5b5b11` handled all 6 narrator lines (`$0`).
+- **Next:** Close the stale YT upload modal tab, paste the pinned theory comment on Day 3 IG/YT (`"If Margo hasn't keyed in since last night, who called you at 6:19 AM?"`), link `Related video` once YT Advanced features approve, monitor 72h retention/saves/shares (Day 2 YT already ticked `4 → 15 views` / `49.3%` avg viewed), and tally Day 3 `A` vs `B` votes for **Day 4 ("The Cut Line")**.
+
+---
+
+## Previous Milestone — *ASHLINE* Day 1 Launched on Instagram & YouTube Shorts!
 
 - **Instagram (`@thehalftonestudio`):** Uploaded [ashline-day1-v6-voiced.mp4](file:///c:/Users/jeffc/Documents/Projects/VideoGen/halftone-engine/series/ashline/episodes/day1/ashline-day1-v6-voiced.mp4) (`80.92s`, `1080×1920`, `-15.7 LUFS`) with custom grid-safe cover (`reel01-cover.jpg`) and em-dash-free copy.
 - **YouTube Shorts (`@TheHalftoneStudio`):** Uploaded Day 1 v6 as first Short (note minor Customization typo spotted: Instagram link label `"Halfstone Studio"` -> `"Halftone Studio"`).

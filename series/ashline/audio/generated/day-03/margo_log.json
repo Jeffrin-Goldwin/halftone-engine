@@ -1,0 +1,16 @@
+[
+  {
+    "id": "b07a",
+    "dur_s": 3.6,
+    "chars": 47,
+    "stability": 0,
+    "text": "[panting] Tower One... don't touch channel two!"
+  },
+  {
+    "id": "b07b",
+    "dur_s": 2.88,
+    "chars": 51,
+    "stability": 0.5,
+    "text": "[whisper] Don't listen to her. Turn off the static."
+  }
+]
